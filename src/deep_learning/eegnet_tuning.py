@@ -14,7 +14,7 @@ choice. Use --exclude-tuning-from-final to report LOSO only on the
 subjects that were never part of the search, if you want the strictly
 clean number for the paper.
 
-Usage: python eegnet_tuning.py --n-trials 8 --tuning-subjects 10
+Usage: python 14_eegnet_hyperparam_search.py --n-trials 8 --tuning-subjects 10
 """
 
 from __future__ import annotations
