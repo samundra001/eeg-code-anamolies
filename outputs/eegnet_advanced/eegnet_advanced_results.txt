@@ -1,0 +1,28 @@
+======================================================================
+ADVANCED EEGNET RESULTS
+Binary: syntactically_invalid vs well_formed  |  chance=50%
+======================================================================
+
+  Channels      : 34 (all available)
+  Augmentation  : yes
+  Early stopping: patience=20  max_epochs=150
+  Fine-tuning   : yes, 10% of test subject
+
+----------------------------------------------------------------------
+RESULTS
+----------------------------------------------------------------------
+  Mean balanced accuracy : 0.5329  (53.29%)
+  Std across subjects    : 0.0643
+  Above chance by        : +3.29 pp
+  Subjects > chance      : 38/54
+  Recall well_formed     : 49.8%
+  Recall syntactic       : 56.8%
+
+----------------------------------------------------------------------
+SIGNIFICANCE
+----------------------------------------------------------------------
+  Binomial test (raw accuracy vs chance, one-sided):
+    2072/3888 correct (53.29%)  p=2.148e-05
+  Reduced permutation test: not run (--n-permutations 0). Binomial test above is the only significance evidence for this result.
+
+======================================================================

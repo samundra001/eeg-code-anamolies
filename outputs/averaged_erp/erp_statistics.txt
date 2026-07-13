@@ -1,0 +1,86 @@
+======================================================================
+AVERAGED ERP STATISTICAL ANALYSIS
+Replicating Kuo & Prat (2024) approach
+======================================================================
+
+Design    : Within-subject, 54 subjects
+Conditions: well_formed, semantically_implausible, syntactically_invalid
+N400      : mean amplitude at [Fz,FC1,FC2,Cz], 300-500ms post C-event
+P600      : mean amplitude at [Cz,CP1,CP2,Pz], 500-800ms post C-event
+Averaging : 40 trials per condition per subject before amplitude extraction
+
+----------------------------------------------------------------------
+DESCRIPTIVE STATISTICS (mean ± SE across subjects)
+----------------------------------------------------------------------
+  Condition                        N400 mean   N400 SE   P600 mean   P600 SE
+  ------------------------------  ----------  --------  ----------  --------
+  well_formed                        +3.7315    0.3801     +2.6400    0.3551  μV
+  semantically_implausible           +3.4399    0.4949     +2.2014    0.5611  μV
+  syntactically_invalid              +1.7555    0.4582     +1.4603    0.3689  μV
+
+----------------------------------------------------------------------
+N400 EFFECT: semantically_implausible vs well_formed
+Expected: semantic amplitude < well_formed (more negative = N400)
+----------------------------------------------------------------------
+  Mean difference (sem - wf)  : -0.2916 μV
+  SE of difference            : 0.4344 μV
+  95% CI                      : [-1.1628, +0.5796] μV
+  t(53)                     : -0.6713
+  p-value (two-tailed)        : 0.5049
+  Cohen's d                   : -0.0914
+  Significant (p<0.05)        : NO
+  Direction correct (sem<wf)  : YES
+
+  Paper reported b = -1.71 μV for semantic violations.
+  Your estimate    : -0.2916 μV
+  Ratio            : 0.17× the paper's effect
+
+----------------------------------------------------------------------
+P600 EFFECT: syntactically_invalid vs well_formed
+Expected: syntactic amplitude > well_formed (more positive = P600)
+----------------------------------------------------------------------
+  Mean difference (syn - wf)  : -1.1797 μV
+  SE of difference            : 0.4777 μV
+  95% CI                      : [-2.1379, -0.2216] μV
+  t(53)                     : -2.4697
+  p-value (two-tailed)        : 0.0168
+  Cohen's d                   : -0.3361
+  Significant (p<0.05)        : YES
+  Direction correct (syn>wf)  : NO (reversed)
+
+----------------------------------------------------------------------
+CROSS-CHECK: syntactically_invalid vs well_formed on N400
+Should be small/null — syntactic violations should not produce N400
+----------------------------------------------------------------------
+  Mean difference (syn - wf)  : -1.9760 μV
+  t(53)                     : -4.3639
+  p-value                     : 0.0001
+  If significant: syntactic violations also affect the N400 window,
+  suggesting the ERP response is not cleanly separable by condition.
+
+----------------------------------------------------------------------
+CROSS-CHECK: semantically_implausible vs well_formed on P600
+Should be small/null — semantic violations should not drive P600
+----------------------------------------------------------------------
+  Mean difference (sem - wf)  : -0.4386 μV
+  t(53)                     : -0.7041
+  p-value                     : 0.4844
+
+======================================================================
+INTERPRETATION
+======================================================================
+  NO REPLICATION: Neither effect reaches significance. This could mean: (1) the re-analysis dataset differs from the original sample, (2) the averaging approach here differs from the paper's mixed model, or (3) the ERP signal is genuinely absent in these subjects.
+
+----------------------------------------------------------------------
+COMPARISON TO PAPER (Kuo & Prat, 2024)
+----------------------------------------------------------------------
+  Paper: N400 semantic effect  b = -1.71μV  (45 subjects, mixed model)
+  Yours: N400 semantic effect  b = -0.2916μV  (54 subjects, paired t-test)
+
+  Paper: P600 syntactic effect reported (exact value varies by model)
+  Yours: P600 syntactic effect  b = -1.1797μV
+
+  Note: Differences are expected — you are using a subset of subjects,
+  different electrode clusters (FCz/CPz absent from your cap),
+  and a simpler statistical model (paired t-test vs mixed model).
+======================================================================

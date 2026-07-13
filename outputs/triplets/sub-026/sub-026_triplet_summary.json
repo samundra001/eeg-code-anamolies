@@ -1,0 +1,22 @@
+{
+  "subject": "sub-026",
+  "sfreq": 256.0,
+  "n_trials_total": 148,
+  "n_trials_qc_pass": 58,
+  "n_trials_qc_fail": 90,
+  "remainder_epochs": 1,
+  "expected_soa_sec": 1.304688,
+  "qc_fail_reasons": {
+    "pattern_fail|chain_fail": 90
+  },
+  "raw_c_code_counts": {
+    "112": 6,
+    "117": 8,
+    "132": 15,
+    "222": 9,
+    "227": 7,
+    "242": 6,
+    "247": 7
+  },
+  "condition_labeling": "NOT applied in Script 2. Apply configs/verified_codebook.json in Script 3. Codebook must map each C_code to condition name and manipulation type as documented in the experiment files — do not derive from bit patterns."
+}

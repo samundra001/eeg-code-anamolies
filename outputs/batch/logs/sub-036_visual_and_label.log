@@ -1,0 +1,124 @@
+COMMAND: /home/srnepal/miniconda3/envs/mne_stable/bin/python /project/srnepal/eeg-code-anamolies/src/data_processing/visual_and_label.py --subject sub-036 --triplets-dir /project/srnepal/eeg-code-anamolies/outputs/triplets --codebook /project/srnepal/eeg-code-anamolies/configs/c_code_to_condition_verified.json --output-dir /project/srnepal/eeg-code-anamolies/outputs/labeled
+RETURN CODE: 0
+DURATION: 2.9s
+
+=== STDOUT ===
+
+  Subject    : sub-036
+  Codebook   : c_code_to_condition_verified.json
+  Output dir : /project/srnepal/eeg-code-anamolies/outputs/labeled
+
+======================================================================
+  STEP 1 — Load verified codebook
+======================================================================
+  7 C_codes loaded:
+    112 -> well_formed                    manipulation=variable   binary=0  multiclass=0
+    117 -> well_formed                    manipulation=keyword    binary=0  multiclass=0
+    132 -> semantically_implausible       manipulation=variable   binary=1  multiclass=1
+    222 -> syntactically_invalid          manipulation=variable   binary=1  multiclass=2
+    227 -> syntactically_invalid          manipulation=keyword    binary=1  multiclass=2
+    242 -> doubly_anomalous               manipulation=variable   binary=1  multiclass=3
+    247 -> doubly_anomalous               manipulation=keyword    binary=1  multiclass=3
+
+======================================================================
+  STEP 2 — Load trial flow table and apply labels
+======================================================================
+  159 trials labeled
+  WARNING: 72 trials have unknown condition labels
+
+======================================================================
+  STEP 3 — Build final labeled trial table
+======================================================================
+  [SAVED] sub-036_labeled_trial_table.csv  (159 rows)
+
+======================================================================
+  STEP 4 — Label sanity report
+======================================================================
+============================================================
+LABEL SANITY REPORT — sub-036
+============================================================
+
+Total trials        : 159
+QC passing trials   : 87
+Unknown condition   : 72
+
+WARNING: Unknown C_codes found — add to verified_codebook.json:
+
+Condition counts:
+------------------------------------------------------------
+  well_formed                      23  ███████████████████████
+  semantically_implausible         21  █████████████████████
+  syntactically_invalid            20  ████████████████████
+  doubly_anomalous                 23  ███████████████████████
+  unknown                          72  ████████████████████████████████████████
+
+Manipulation split per condition:
+------------------------------------------------------------
+  well_formed                     variable=12  keyword=11  unknown=0
+  semantically_implausible        variable=21  keyword=0  unknown=0
+  syntactically_invalid           variable=10  keyword=10  unknown=0
+  doubly_anomalous                variable=12  keyword=11  unknown=0
+
+Binary label counts (0=well_formed, 1=anomalous):
+------------------------------------------------------------
+  0 (negative / well_formed   ) : 23
+  1 (positive / anomalous     ) : 64
+
+Multiclass label counts (0/1/2/3):
+------------------------------------------------------------
+  0 (well_formed                   ) : 23
+  1 (semantically_implausible      ) : 21
+  2 (syntactically_invalid         ) : 20
+  3 (doubly_anomalous              ) : 23
+
+C_code -> condition mapping used:
+------------------------------------------------------------
+  112     well_formed                    manipulation=variable   binary=0  multiclass=0
+  117     well_formed                    manipulation=keyword    binary=0  multiclass=0
+  132     semantically_implausible       manipulation=variable   binary=1  multiclass=1
+  222     syntactically_invalid          manipulation=variable   binary=1  multiclass=2
+  227     syntactically_invalid          manipulation=keyword    binary=1  multiclass=2
+  242     doubly_anomalous               manipulation=variable   binary=1  multiclass=3
+  247     doubly_anomalous               manipulation=keyword    binary=1  multiclass=3
+
+Verify this matches your experiment documentation before training.
+  [SAVED] sub-036_label_sanity_report.txt
+
+======================================================================
+  STEP 5 — Generate diagnostic figures
+======================================================================
+  [SAVED] sub-036_fig1_condition_balance.png
+  [SAVED] sub-036_fig2_trial_timeline.png
+  [SAVED] sub-036_fig3_timing_gaps.png
+  [SAVED] sub-036_fig4_ccode_scatter.png
+  [SAVED] sub-036_fig5_class_imbalance.png
+  [SAVED] sub-036_fig6_manipulation_split.png
+  [SAVED] sub-036_fig7_epoch2id_coverage.png
+
+======================================================================
+  DONE
+======================================================================
+
+  Subject           : sub-036
+  Trials total      : 159
+  Trials QC pass    : 87
+  Unknown labels    : 72
+
+  Condition counts  :
+    well_formed                    : 23
+    semantically_implausible       : 21
+    syntactically_invalid          : 20
+    doubly_anomalous               : 23
+
+  Primary output:
+    sub-036_labeled_trial_table.csv
+    -> use epoch2_id column to index MNE epochs for EEG signal extraction
+
+  Check the 7 figures in /project/srnepal/eeg-code-anamolies/outputs/labeled/figures
+  before proceeding to feature extraction and EEGNet training.
+
+  WARNING: Resolve 72 unknown labels before training.
+  Add missing C_codes to configs/verified_codebook.json
+
+
+=== STDERR ===

@@ -1,0 +1,10 @@
+sub-030: EXCLUDED - 21.2% trials rejected
+sub-031: EXCLUDED - 18.8% trials rejected
+sub-053: EXCLUDED - 20.0% trials rejected
+sub-057: EXCLUDED - 68.8% trials rejected
+sub-061: EXCLUDED - 36.2% trials rejected
+sub-003: EXCLUDED - 17.5% trials rejected
+sub-010: EXCLUDED - 16.2% trials rejected
+sub-043: EXCLUDED - 40.0% trials rejected
+sub-052: EXCLUDED - 18.8% trials rejected
+sub-060: EXCLUDED - 50.0% trials rejected

@@ -1,0 +1,19 @@
+
+======================================================================
+  WHAT TO DO BASED ON THE RESULTS ABOVE
+======================================================================
+SCENARIO A: "average ref" shows N400 and P600 in correct direction
+  -> Data was not average-referenced. Add set_eeg_reference('average')
+     to feature extraction scripts, before crop/baseline, and re-run
+     Scripts 04-07.
+
+SCENARIO B: "mastoid" reference shows correct direction
+  -> Not applicable in this dataset (no mastoid channels present).
+
+SCENARIO C: ALL references show reversed or absent effects
+  -> The signal is genuinely absent -- not a referencing artifact.
+     The LAN finding and absent N400 are real properties of the data.
+
+SCENARIO D: "as-is" already shows correct direction
+  -> Current reference is fine; the reversed P600 is real.
+======================================================================

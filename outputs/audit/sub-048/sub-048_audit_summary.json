@@ -1,0 +1,38 @@
+{
+  "subject": "sub-048",
+  "input_files": {
+    "eeg_set": "/project/srnepal/eeg-code-anamolies/data/sub-048/eeg/sub-048_task-PY_eeg.set",
+    "events_tsv": "/project/srnepal/eeg-code-anamolies/data/sub-048/eeg/sub-048_task-PY_events.tsv"
+  },
+  "recording": {
+    "sfreq": 256.0,
+    "tmin": -0.1015625,
+    "tmax": 1.19921875,
+    "n_channels": 34,
+    "n_times": 334,
+    "n_epochs": 480,
+    "n_triplets_guessed": 160,
+    "remainder_epochs": 0
+  },
+  "events_tsv": {
+    "n_rows": 801,
+    "unique_values": 22
+  },
+  "mne_event_ids": {
+    "n_unique": 22,
+    "type_counts": {
+      "transition_2codes": 15,
+      "single_1code": 7
+    }
+  },
+  "matching": {
+    "n_epochs_total": 480,
+    "n_epochs_matched": 480,
+    "n_epochs_failed": 0,
+    "match_rate": 1.0,
+    "offset_distribution": {
+      "0": 480
+    }
+  },
+  "outputs_dir": "/project/srnepal/eeg-code-anamolies/outputs/audit/sub-048"
+}

@@ -1,0 +1,48 @@
+============================================================
+LABEL SANITY REPORT — sub-026
+============================================================
+
+Total trials        : 148
+QC passing trials   : 58
+Unknown condition   : 90
+
+WARNING: Unknown C_codes found — add to verified_codebook.json:
+
+Condition counts:
+------------------------------------------------------------
+  well_formed                      14  ██████████████
+  semantically_implausible         15  ███████████████
+  syntactically_invalid            16  ████████████████
+  doubly_anomalous                 13  █████████████
+  unknown                          90  ████████████████████████████████████████
+
+Manipulation split per condition:
+------------------------------------------------------------
+  well_formed                     variable=6  keyword=8  unknown=0
+  semantically_implausible        variable=15  keyword=0  unknown=0
+  syntactically_invalid           variable=9  keyword=7  unknown=0
+  doubly_anomalous                variable=6  keyword=7  unknown=0
+
+Binary label counts (0=well_formed, 1=anomalous):
+------------------------------------------------------------
+  0 (negative / well_formed   ) : 14
+  1 (positive / anomalous     ) : 44
+
+Multiclass label counts (0/1/2/3):
+------------------------------------------------------------
+  0 (well_formed                   ) : 14
+  1 (semantically_implausible      ) : 15
+  2 (syntactically_invalid         ) : 16
+  3 (doubly_anomalous              ) : 13
+
+C_code -> condition mapping used:
+------------------------------------------------------------
+  112     well_formed                    manipulation=variable   binary=0  multiclass=0
+  117     well_formed                    manipulation=keyword    binary=0  multiclass=0
+  132     semantically_implausible       manipulation=variable   binary=1  multiclass=1
+  222     syntactically_invalid          manipulation=variable   binary=1  multiclass=2
+  227     syntactically_invalid          manipulation=keyword    binary=1  multiclass=2
+  242     doubly_anomalous               manipulation=variable   binary=1  multiclass=3
+  247     doubly_anomalous               manipulation=keyword    binary=1  multiclass=3
+
+Verify this matches your experiment documentation before training.

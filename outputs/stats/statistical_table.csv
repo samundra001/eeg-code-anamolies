@@ -1,0 +1,11 @@
+row,comparison,n,mean_diff_uV,t_stat,df,p_value,sig,cohens_d,ci_lower,ci_upper,data_structure,test_type
+a,"Syntactic vs Well-formed LAN (300-500ms, Fz/FC1/FC2/Cz)",54,-1.7613,-4.0535,53,0.000166,***,-0.5516,-2.6328,-0.8898,normal (paired differences),paired t-test (two-tailed)
+b,"Semantic vs Well-formed N400 (300-500ms, Fz/FC1/FC2/Cz)",54,-0.0478,-0.1113,53,0.91183,n.s.,-0.0151,-0.9095,0.8139,normal (paired differences),paired t-test (two-tailed)
+c,Syntactic vs Well-formed P600 window (500-800ms),54,-1.2131,-2.5133,53,0.015036,*,-0.342,-2.1812,-0.245,normal (paired differences),paired t-test (two-tailed)
+d,Semantic vs Well-formed P600 window (500-800ms),54,-0.151,-0.2436,53,0.808504,n.s.,-0.0331,-1.3948,1.0927,normal (paired differences),paired t-test (two-tailed)
+e,Expert: Syntactic vs Well-formed LAN (n=31),31,-2.2114,-3.5925,30,0.001154,**,-0.6452,-3.4685,-0.9543,normal (paired differences),paired t-test (two-tailed)
+f,Novice: Syntactic vs Well-formed LAN (n=23),23,-1.1546,-1.9735,22,0.061132,n.s.,-0.4115,-2.3678,0.0587,normal (paired differences),paired t-test (two-tailed)
+g,Expert: Semantic vs Well-formed N400 (n=31),31,0.4472,0.7711,30,0.446668,n.s.,0.1385,-0.7372,1.6317,normal (paired differences),paired t-test (two-tailed)
+h,Novice: Semantic vs Well-formed N400 (n=23),23,-0.715,-1.1441,22,0.264888,n.s.,-0.2386,-2.0111,0.5811,normal (paired differences),paired t-test (two-tailed)
+i,Pz: Well-formed vs Syntactic suppression (500-800ms),54,1.4423,2.4204,53,0.018962,*,0.3294,0.2471,2.6376,normal (paired differences),paired t-test (two-tailed)
+j,Pz: Well-formed vs Semantic suppression (500-800ms),54,0.6595,0.89,53,0.377499,n.s.,0.1211,-0.8268,2.1459,normal (paired differences),paired t-test (two-tailed)

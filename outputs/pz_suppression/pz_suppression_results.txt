@@ -1,0 +1,54 @@
+======================================================================
+Pz SUPPRESSION TEST — ALL SUBJECTS
+======================================================================
+
+  Group: All subjects  (n=54 subjects)
+  ------------------------------------------------------------
+  wf      Pz=+3.899+-0.515 uV (mean+-SE, n=54)
+  sem     Pz=+3.239+-0.561 uV (mean+-SE, n=54)
+  syn     Pz=+2.456+-0.396 uV (mean+-SE, n=54)
+
+  wf - syn (suppression test)
+    diff = +1.442 uV   t(53) = +2.420   p = 0.0190   d = +0.329
+    expected: positive (wf > syn)  ->  CONFIRMED
+
+  wf - sem (specificity check)
+    diff = +0.660 uV   t(53) = +0.890   p = 0.3775   d = +0.121
+    expected: near zero, not significant  ->  AS EXPECTED (n.s.)
+
+----------------------------------------------------------------------
+
+======================================================================
+Pz SUPPRESSION TEST — BY EXPERTISE GROUP
+======================================================================
+
+  Group: Expert  (n=31 subjects)
+  ------------------------------------------------------------
+  wf      Pz=+2.836+-0.477 uV (mean+-SE, n=31)
+  sem     Pz=+3.601+-0.893 uV (mean+-SE, n=31)
+  syn     Pz=+1.647+-0.512 uV (mean+-SE, n=31)
+
+  wf - syn (suppression test)
+    diff = +1.189 uV   t(30) = +1.748   p = 0.0908   d = +0.314
+    expected: positive (wf > syn)  ->  NOT SIGNIFICANT
+
+  wf - sem (specificity check)
+    diff = -0.765 uV   t(30) = -0.829   p = 0.4136   d = -0.149
+    expected: near zero, not significant  ->  AS EXPECTED (n.s.)
+
+----------------------------------------------------------------------
+  Group: Novice  (n=23 subjects)
+  ------------------------------------------------------------
+  wf      Pz=+5.332+-0.959 uV (mean+-SE, n=23)
+  sem     Pz=+2.752+-0.543 uV (mean+-SE, n=23)
+  syn     Pz=+3.548+-0.559 uV (mean+-SE, n=23)
+
+  wf - syn (suppression test)
+    diff = +1.784 uV   t(22) = +1.665   p = 0.1102   d = +0.347
+    expected: positive (wf > syn)  ->  NOT SIGNIFICANT
+
+  wf - sem (specificity check)
+    diff = +2.580 uV   t(22) = +2.309   p = 0.0307   d = +0.482
+    expected: near zero, not significant  ->  UNEXPECTED — SIGNIFICANT
+
+----------------------------------------------------------------------

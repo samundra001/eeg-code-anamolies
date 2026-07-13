@@ -1,0 +1,20 @@
+=================================================================
+CLUSTER PERMUTATION TEST: Expert vs Novice LAN Amplitude
+Left anterior channels: Fz, FC1, FC2, Cz
+n_permutations = 1000  |  cluster alpha = 0.05
+Experts: n=31  |  Novices: n=23
+=================================================================
+
+Cluster-forming t-threshold : 2.007
+Observed clusters            : 0
+
+NO CLUSTERS FOUND above threshold.
+Expert and Novice LAN amplitudes do not differ
+significantly at any timepoint cluster.
+
+=================================================================
+RAW PERMUTATION DISTRIBUTION
+  95th percentile of null: 175.639
+  99th percentile of null: 433.501
+  Observed max stat      : 0.000
+=================================================================

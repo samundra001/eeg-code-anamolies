@@ -1,0 +1,171 @@
+================================================================================
+BATCH PIPELINE REPORT
+Run date  : 2026-07-03 18:17:28
+Total time: 307s (5.1 min)
+================================================================================
+
+SUMMARY: 61 subjects processed
+  PASS : 54
+  WARN : 4
+  FAIL : 3
+
+--------------------------------------------------------------------------------
+FAIL SUBJECTS (3)
+--------------------------------------------------------------------------------
+  sub-026       trials=148  qc_fail= 90  wf=14  sem=15  syn=16  dbl=13  unknown=90  match=100.0%
+    -> Unknown labels: 90 trials
+    -> Low chain consistency: 39.2%
+    -> Too many QC failures: 90
+    -> Unexpected trial count: 148 (expected 160)
+    -> Condition imbalance: well_formed=14 (expected 40)
+    -> Condition imbalance: semantically_implausible=15 (expected 40)
+    -> Condition imbalance: syntactically_invalid=16 (expected 40)
+    -> Condition imbalance: doubly_anomalous=13 (expected 40)
+  sub-036       trials=159  qc_fail= 72  wf=23  sem=21  syn=20  dbl=23  unknown=72  match=100.0%
+    -> Unknown labels: 72 trials
+    -> Low chain consistency: 54.7%
+    -> Too many QC failures: 72
+    -> Unexpected trial count: 159 (expected 160)
+    -> Condition imbalance: well_formed=23 (expected 40)
+    -> Condition imbalance: semantically_implausible=21 (expected 40)
+    -> Condition imbalance: syntactically_invalid=20 (expected 40)
+    -> Condition imbalance: doubly_anomalous=23 (expected 40)
+  sub-059       trials=158  qc_fail= 53  wf=27  sem=26  syn=26  dbl=26  unknown=53  match=100.0%
+    -> Unknown labels: 53 trials
+    -> Low chain consistency: 66.5%
+    -> Too many QC failures: 53
+    -> Unexpected trial count: 158 (expected 160)
+    -> Condition imbalance: well_formed=27 (expected 40)
+    -> Condition imbalance: semantically_implausible=26 (expected 40)
+    -> Condition imbalance: syntactically_invalid=26 (expected 40)
+    -> Condition imbalance: doubly_anomalous=26 (expected 40)
+--------------------------------------------------------------------------------
+WARN SUBJECTS (4)
+--------------------------------------------------------------------------------
+  sub-025       trials=159  qc_fail=  0  wf=40  sem=40  syn=39  dbl=40  unknown= 0  match=100.0%
+    -> Unexpected trial count: 159 (expected 160)
+  sub-027       trials=159  qc_fail=  0  wf=40  sem=40  syn=40  dbl=39  unknown= 0  match=100.0%
+    -> Unexpected trial count: 159 (expected 160)
+  sub-028       trials=153  qc_fail=  0  wf=38  sem=38  syn=40  dbl=37  unknown= 0  match=100.0%
+    -> Unexpected trial count: 153 (expected 160)
+    -> Condition imbalance: doubly_anomalous=37 (expected 40)
+  sub-029       trials=158  qc_fail=  0  wf=40  sem=38  syn=40  dbl=40  unknown= 0  match=100.0%
+    -> Unexpected trial count: 158 (expected 160)
+--------------------------------------------------------------------------------
+PASS SUBJECTS (54)
+--------------------------------------------------------------------------------
+  sub-001       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-002       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-003       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-004       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-005       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-006       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-007       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-008       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-009       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-010       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-011       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-012       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-013       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-014       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-015       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-016       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-017       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-018       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-019       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-020       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-021       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-022       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-023       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-024       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-030       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-031       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-032       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-033       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-034       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-035       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-037       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-038       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-039       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-040       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-041       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-042       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-043       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-044       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-045       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-046       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-047       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-048       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-049       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-050       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-051       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-052       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-053       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-054       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-055       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-056       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-057       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-058       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-060       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+  sub-061       trials=160  qc_fail=  0  wf=40  sem=40  syn=40  dbl=40  unknown= 0  match=100.0%
+
+--------------------------------------------------------------------------------
+SUBJECTS READY FOR FEATURE EXTRACTION (PASS only):
+--------------------------------------------------------------------------------
+  sub-001
+  sub-002
+  sub-003
+  sub-004
+  sub-005
+  sub-006
+  sub-007
+  sub-008
+  sub-009
+  sub-010
+  sub-011
+  sub-012
+  sub-013
+  sub-014
+  sub-015
+  sub-016
+  sub-017
+  sub-018
+  sub-019
+  sub-020
+  sub-021
+  sub-022
+  sub-023
+  sub-024
+  sub-030
+  sub-031
+  sub-032
+  sub-033
+  sub-034
+  sub-035
+  sub-037
+  sub-038
+  sub-039
+  sub-040
+  sub-041
+  sub-042
+  sub-043
+  sub-044
+  sub-045
+  sub-046
+  sub-047
+  sub-048
+  sub-049
+  sub-050
+  sub-051
+  sub-052
+  sub-053
+  sub-054
+  sub-055
+  sub-056
+  sub-057
+  sub-058
+  sub-060
+  sub-061
+
+Total PASS subjects: 54
+Use these subject IDs for feature extraction and EEGNet training.

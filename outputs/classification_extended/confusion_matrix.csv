@@ -1,0 +1,4 @@
+,pred_well_formed,pred_sem_impl,pred_syn_inv
+true_well_formed,892,567,689
+true_sem_impl,788,636,728
+true_syn_inv,798,552,804

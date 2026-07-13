@@ -1,0 +1,41 @@
+======================================================================
+EXTENDED ERP FEATURE EXTRACTION — SUMMARY REPORT
+======================================================================
+
+Total trials extracted  : 6454
+Features per trial      : 10
+Subjects processed      : 54
+Subjects failed/skipped : 0
+
+N400 : ['Fz', 'FC1', 'FC2', 'Cz']  (fallback)
+P600 : ['Cz', 'CP1', 'CP2', 'Pz']  (fallback)
+LAN  : ['F3', 'FC1']
+R.fp : ['F4', 'FC2']
+
+----------------------------------------------------------------------
+TRIAL COUNTS PER CONDITION
+----------------------------------------------------------------------
+  well_formed                    label=0  n=2148
+  semantically_implausible       label=1  n=2152
+  syntactically_invalid          label=2  n=2154
+
+----------------------------------------------------------------------
+PER-FEATURE MEANS BY CONDITION
+----------------------------------------------------------------------
+  early_mean              wf=  +1.747  sem=  +2.204  syn=  +1.142 uV
+  n400_mean               wf=  +3.049  sem=  +2.866  syn=  +1.356 uV
+  n400_peak_amp           wf=  -9.656  sem= -10.262  syn= -11.352 uV
+  n400_peak_lat_ms        wf=+406.063  sem=+406.032  syn=+402.425 ms
+  broad_n400_mean         wf=  +3.220  sem=  +3.121  syn=  +1.848 uV
+  p600_mean               wf=  +3.006  sem=  +2.646  syn=  +1.861 uV
+  p600_peak_amp           wf= +16.617  sem= +16.970  syn= +16.102 uV
+  p600_peak_lat_ms        wf=+628.684  sem=+633.136  syn=+637.660 ms
+  lan_mean                wf=  +3.016  sem=  +2.719  syn=  +1.517 uV
+  right_frontal_mean      wf=  +2.835  sem=  +3.106  syn=  +1.324 uV
+
+----------------------------------------------------------------------
+EXPECTED DIRECTION CHECKS
+----------------------------------------------------------------------
+  n400 sem<wf?  YES
+  p600 syn>wf?  NO (reversed)
+  lan  syn<wf?  YES

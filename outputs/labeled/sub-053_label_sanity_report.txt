@@ -1,0 +1,45 @@
+============================================================
+LABEL SANITY REPORT — sub-053
+============================================================
+
+Total trials        : 160
+QC passing trials   : 160
+Unknown condition   : 0
+
+Condition counts:
+------------------------------------------------------------
+  well_formed                      40  ████████████████████████████████████████
+  semantically_implausible         40  ████████████████████████████████████████
+  syntactically_invalid            40  ████████████████████████████████████████
+  doubly_anomalous                 40  ████████████████████████████████████████
+
+Manipulation split per condition:
+------------------------------------------------------------
+  well_formed                     variable=20  keyword=20  unknown=0
+  semantically_implausible        variable=40  keyword=0  unknown=0
+  syntactically_invalid           variable=20  keyword=20  unknown=0
+  doubly_anomalous                variable=20  keyword=20  unknown=0
+
+Binary label counts (0=well_formed, 1=anomalous):
+------------------------------------------------------------
+  0 (negative / well_formed   ) : 40
+  1 (positive / anomalous     ) : 120
+
+Multiclass label counts (0/1/2/3):
+------------------------------------------------------------
+  0 (well_formed                   ) : 40
+  1 (semantically_implausible      ) : 40
+  2 (syntactically_invalid         ) : 40
+  3 (doubly_anomalous              ) : 40
+
+C_code -> condition mapping used:
+------------------------------------------------------------
+  112     well_formed                    manipulation=variable   binary=0  multiclass=0
+  117     well_formed                    manipulation=keyword    binary=0  multiclass=0
+  132     semantically_implausible       manipulation=variable   binary=1  multiclass=1
+  222     syntactically_invalid          manipulation=variable   binary=1  multiclass=2
+  227     syntactically_invalid          manipulation=keyword    binary=1  multiclass=2
+  242     doubly_anomalous               manipulation=variable   binary=1  multiclass=3
+  247     doubly_anomalous               manipulation=keyword    binary=1  multiclass=3
+
+Verify this matches your experiment documentation before training.

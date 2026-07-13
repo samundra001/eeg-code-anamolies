@@ -1,0 +1,2318 @@
+====================================================================================================
+TRIAL TRIGGER FULL REPORT
+Subjects        : sub-001, sub-002
+Snippet index   : 195 entries (positions 1..195)
+====================================================================================================
+
+HOW TO READ THIS FILE
+----------------------------------------------------------------------------------------------------
+Each trial block shows the full Python snippet shown on screen.
+Lines labeled [A] and [B] are context chunks shown before the critical moment.
+The line labeled [C  CRITICAL] is what was on screen when the EEG trigger fired.
+The participant's brain response is time-locked to exactly that line.
+The epoch2_id is the MNE epoch index to use for EEG signal extraction.
+
+====================================================================================================
+SUBJECT: sub-001   (160 trials)
+====================================================================================================
+
+SUMMARY TABLE
+----------------------------------------------------------------------------------------------------
+TRIAL    ONSET_SEC      C_CODE   CONDITION                      MANIP        ITEM_ID   EPOCH2_ID
+------------------------------------------------------------------------------------------------
+0        2.710938       242      doubly_anomalous               variable     60        2
+1        6.625000       242      doubly_anomalous               variable     60        5
+2        10.539062      112      well_formed                    variable     28        8
+3        14.453125      222      syntactically_invalid          variable     55        11
+4        18.367188      117      well_formed                    keyword      29        14
+5        22.281250      242      doubly_anomalous               variable     60        17
+6        26.195312      247      doubly_anomalous               keyword      61        20
+7        30.109375      117      well_formed                    keyword      29        23
+8        34.023438      227      syntactically_invalid          keyword      56        26
+9        37.937500      227      syntactically_invalid          keyword      56        29
+10       41.851562      132      semantically_implausible       variable     33        32
+11       45.765625      117      well_formed                    keyword      29        35
+12       49.679688      242      doubly_anomalous               variable     60        38
+13       53.593750      247      doubly_anomalous               keyword      61        41
+14       57.507812      132      semantically_implausible       variable     33        44
+15       61.421875      247      doubly_anomalous               keyword      61        47
+16       65.335938      222      syntactically_invalid          variable     55        50
+17       69.250000      132      semantically_implausible       variable     33        53
+18       73.164062      132      semantically_implausible       variable     33        56
+19       77.078125      132      semantically_implausible       variable     33        59
+20       80.992188      112      well_formed                    variable     28        62
+21       84.906250      117      well_formed                    keyword      29        65
+22       88.820312      117      well_formed                    keyword      29        68
+23       92.734375      132      semantically_implausible       variable     33        71
+24       96.648438      227      syntactically_invalid          keyword      56        74
+25       100.562500     222      syntactically_invalid          variable     55        77
+26       104.476562     227      syntactically_invalid          keyword      56        80
+27       108.390625     132      semantically_implausible       variable     33        83
+28       112.304688     112      well_formed                    variable     28        86
+29       116.218750     242      doubly_anomalous               variable     60        89
+30       120.132812     247      doubly_anomalous               keyword      61        92
+31       124.046875     132      semantically_implausible       variable     33        95
+32       127.960938     222      syntactically_invalid          variable     55        98
+33       131.875000     112      well_formed                    variable     28        101
+34       135.789062     132      semantically_implausible       variable     33        104
+35       139.703125     227      syntactically_invalid          keyword      56        107
+36       143.617188     132      semantically_implausible       variable     33        110
+37       147.531250     112      well_formed                    variable     28        113
+38       151.445312     247      doubly_anomalous               keyword      61        116
+39       155.359375     222      syntactically_invalid          variable     55        119
+40       159.273438     117      well_formed                    keyword      29        122
+41       163.187500     247      doubly_anomalous               keyword      61        125
+42       167.101562     112      well_formed                    variable     28        128
+43       171.015625     132      semantically_implausible       variable     33        131
+44       174.929688     242      doubly_anomalous               variable     60        134
+45       178.843750     132      semantically_implausible       variable     33        137
+46       182.757812     117      well_formed                    keyword      29        140
+47       186.671875     112      well_formed                    variable     28        143
+48       190.585938     117      well_formed                    keyword      29        146
+49       194.500000     227      syntactically_invalid          keyword      56        149
+50       198.414062     242      doubly_anomalous               variable     60        152
+51       202.328125     132      semantically_implausible       variable     33        155
+52       206.242188     227      syntactically_invalid          keyword      56        158
+53       210.156250     222      syntactically_invalid          variable     55        161
+54       214.070312     227      syntactically_invalid          keyword      56        164
+55       217.984375     112      well_formed                    variable     28        167
+56       221.898438     132      semantically_implausible       variable     33        170
+57       225.812500     222      syntactically_invalid          variable     55        173
+58       229.726562     247      doubly_anomalous               keyword      61        176
+59       233.640625     132      semantically_implausible       variable     33        179
+60       237.554688     242      doubly_anomalous               variable     60        182
+61       241.468750     132      semantically_implausible       variable     33        185
+62       245.382812     132      semantically_implausible       variable     33        188
+63       249.296875     112      well_formed                    variable     28        191
+64       253.210938     242      doubly_anomalous               variable     60        194
+65       257.125000     247      doubly_anomalous               keyword      61        197
+66       261.039062     247      doubly_anomalous               keyword      61        200
+67       264.953125     227      syntactically_invalid          keyword      56        203
+68       268.867188     132      semantically_implausible       variable     33        206
+69       272.781250     222      syntactically_invalid          variable     55        209
+70       276.695312     227      syntactically_invalid          keyword      56        212
+71       280.609375     132      semantically_implausible       variable     33        215
+72       284.523438     117      well_formed                    keyword      29        218
+73       288.437500     222      syntactically_invalid          variable     55        221
+74       292.351562     112      well_formed                    variable     28        224
+75       296.265625     132      semantically_implausible       variable     33        227
+76       300.179688     117      well_formed                    keyword      29        230
+77       304.093750     247      doubly_anomalous               keyword      61        233
+78       308.007812     222      syntactically_invalid          variable     55        236
+79       311.921875     242      doubly_anomalous               variable     60        239
+80       315.835938     112      well_formed                    variable     28        242
+81       319.750000     242      doubly_anomalous               variable     60        245
+82       323.664062     117      well_formed                    keyword      29        248
+83       327.578125     227      syntactically_invalid          keyword      56        251
+84       331.492188     117      well_formed                    keyword      29        254
+85       335.406250     112      well_formed                    variable     28        257
+86       339.320312     132      semantically_implausible       variable     33        260
+87       343.234375     227      syntactically_invalid          keyword      56        263
+88       347.148438     222      syntactically_invalid          variable     55        266
+89       351.062500     242      doubly_anomalous               variable     60        269
+90       354.976562     247      doubly_anomalous               keyword      61        272
+91       358.890625     222      syntactically_invalid          variable     55        275
+92       362.804688     132      semantically_implausible       variable     33        278
+93       366.718750     247      doubly_anomalous               keyword      61        281
+94       370.632812     222      syntactically_invalid          variable     55        284
+95       374.546875     132      semantically_implausible       variable     33        287
+96       378.460938     242      doubly_anomalous               variable     60        290
+97       382.375000     132      semantically_implausible       variable     33        293
+98       386.289062     222      syntactically_invalid          variable     55        296
+99       390.203125     247      doubly_anomalous               keyword      61        299
+100      394.117188     132      semantically_implausible       variable     33        302
+101      398.031250     132      semantically_implausible       variable     33        305
+102      401.945312     112      well_formed                    variable     28        308
+103      405.859375     132      semantically_implausible       variable     33        311
+104      409.773438     227      syntactically_invalid          keyword      56        314
+105      413.687500     132      semantically_implausible       variable     33        317
+106      417.601562     117      well_formed                    keyword      29        320
+107      421.515625     227      syntactically_invalid          keyword      56        323
+108      425.429688     227      syntactically_invalid          keyword      56        326
+109      429.343750     112      well_formed                    variable     28        329
+110      433.257812     247      doubly_anomalous               keyword      61        332
+111      437.171875     132      semantically_implausible       variable     33        335
+112      441.085938     112      well_formed                    variable     28        338
+113      445.000000     117      well_formed                    keyword      29        341
+114      448.914062     242      doubly_anomalous               variable     60        344
+115      452.828125     132      semantically_implausible       variable     33        347
+116      456.742188     222      syntactically_invalid          variable     55        350
+117      460.656250     247      doubly_anomalous               keyword      61        353
+118      464.570312     117      well_formed                    keyword      29        356
+119      468.484375     242      doubly_anomalous               variable     60        359
+120      472.398438     222      syntactically_invalid          variable     55        362
+121      476.312500     132      semantically_implausible       variable     33        365
+122      480.226562     247      doubly_anomalous               keyword      61        368
+123      484.140625     242      doubly_anomalous               variable     60        371
+124      488.054688     112      well_formed                    variable     28        374
+125      491.968750     247      doubly_anomalous               keyword      61        377
+126      495.882812     112      well_formed                    variable     28        380
+127      499.796875     242      doubly_anomalous               variable     60        383
+128      503.710938     117      well_formed                    keyword      29        386
+129      507.625000     132      semantically_implausible       variable     33        389
+130      511.539062     132      semantically_implausible       variable     33        392
+131      515.453125     242      doubly_anomalous               variable     60        395
+132      519.367188     112      well_formed                    variable     28        398
+133      523.281250     222      syntactically_invalid          variable     55        401
+134      527.195312     222      syntactically_invalid          variable     55        404
+135      531.109375     132      semantically_implausible       variable     33        407
+136      535.023438     227      syntactically_invalid          keyword      56        410
+137      538.937500     242      doubly_anomalous               variable     60        413
+138      542.851562     227      syntactically_invalid          keyword      56        416
+139      546.765625     132      semantically_implausible       variable     33        419
+140      550.679688     222      syntactically_invalid          variable     55        422
+141      554.593750     117      well_formed                    keyword      29        425
+142      558.507812     132      semantically_implausible       variable     33        428
+143      562.421875     117      well_formed                    keyword      29        431
+144      566.335938     247      doubly_anomalous               keyword      61        434
+145      570.250000     247      doubly_anomalous               keyword      61        437
+146      574.164062     132      semantically_implausible       variable     33        440
+147      578.078125     117      well_formed                    keyword      29        443
+148      581.992188     132      semantically_implausible       variable     33        446
+149      585.906250     247      doubly_anomalous               keyword      61        449
+150      589.820312     132      semantically_implausible       variable     33        452
+151      593.734375     112      well_formed                    variable     28        455
+152      597.648438     227      syntactically_invalid          keyword      56        458
+153      601.562500     112      well_formed                    variable     28        461
+154      605.476562     242      doubly_anomalous               variable     60        464
+155      609.390625     227      syntactically_invalid          keyword      56        467
+156      613.304688     117      well_formed                    keyword      29        470
+157      617.218750     222      syntactically_invalid          variable     55        473
+158      621.132812     132      semantically_implausible       variable     33        476
+159      625.046875     227      syntactically_invalid          keyword      56        479
+
+FULL SNIPPET DETAIL PER TRIAL
+----------------------------------------------------------------------------------------------------
+
+TRIAL    0  |  onset=2.710938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=2
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL    1  |  onset=6.625000s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=5
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL    2  |  onset=10.539062s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=8
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL    3  |  onset=14.453125s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=11
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL    4  |  onset=18.367188s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=14
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL    5  |  onset=22.281250s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=17
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL    6  |  onset=26.195312s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=20
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL    7  |  onset=30.109375s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=23
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL    8  |  onset=34.023438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=26
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL    9  |  onset=37.937500s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=29
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   10  |  onset=41.851562s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=32
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   11  |  onset=45.765625s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=35
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   12  |  onset=49.679688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=38
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   13  |  onset=53.593750s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=41
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   14  |  onset=57.507812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=44
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   15  |  onset=61.421875s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=47
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   16  |  onset=65.335938s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=50
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   17  |  onset=69.250000s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=53
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   18  |  onset=73.164062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=56
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   19  |  onset=77.078125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=59
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   20  |  onset=80.992188s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=62
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   21  |  onset=84.906250s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=65
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   22  |  onset=88.820312s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=68
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   23  |  onset=92.734375s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=71
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   24  |  onset=96.648438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=74
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   25  |  onset=100.562500s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=77
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   26  |  onset=104.476562s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=80
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   27  |  onset=108.390625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=83
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   28  |  onset=112.304688s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=86
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   29  |  onset=116.218750s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=89
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   30  |  onset=120.132812s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=92
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   31  |  onset=124.046875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=95
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   32  |  onset=127.960938s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=98
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   33  |  onset=131.875000s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=101
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   34  |  onset=135.789062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=104
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   35  |  onset=139.703125s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=107
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   36  |  onset=143.617188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=110
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   37  |  onset=147.531250s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=113
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   38  |  onset=151.445312s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=116
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   39  |  onset=155.359375s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=119
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   40  |  onset=159.273438s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=122
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   41  |  onset=163.187500s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=125
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   42  |  onset=167.101562s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=128
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   43  |  onset=171.015625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=131
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   44  |  onset=174.929688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=134
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   45  |  onset=178.843750s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=137
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   46  |  onset=182.757812s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=140
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   47  |  onset=186.671875s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=143
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   48  |  onset=190.585938s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=146
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   49  |  onset=194.500000s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=149
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   50  |  onset=198.414062s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=152
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   51  |  onset=202.328125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=155
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   52  |  onset=206.242188s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=158
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   53  |  onset=210.156250s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=161
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   54  |  onset=214.070312s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=164
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   55  |  onset=217.984375s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=167
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   56  |  onset=221.898438s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=170
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   57  |  onset=225.812500s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=173
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   58  |  onset=229.726562s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=176
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   59  |  onset=233.640625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=179
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   60  |  onset=237.554688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=182
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   61  |  onset=241.468750s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=185
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   62  |  onset=245.382812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=188
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   63  |  onset=249.296875s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=191
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   64  |  onset=253.210938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=194
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   65  |  onset=257.125000s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=197
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   66  |  onset=261.039062s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=200
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   67  |  onset=264.953125s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=203
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   68  |  onset=268.867188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=206
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   69  |  onset=272.781250s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=209
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   70  |  onset=276.695312s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=212
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   71  |  onset=280.609375s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=215
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   72  |  onset=284.523438s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=218
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   73  |  onset=288.437500s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=221
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   74  |  onset=292.351562s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=224
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   75  |  onset=296.265625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=227
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   76  |  onset=300.179688s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=230
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   77  |  onset=304.093750s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=233
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   78  |  onset=308.007812s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=236
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   79  |  onset=311.921875s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=239
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   80  |  onset=315.835938s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=242
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   81  |  onset=319.750000s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=245
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   82  |  onset=323.664062s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=248
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   83  |  onset=327.578125s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=251
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   84  |  onset=331.492188s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=254
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   85  |  onset=335.406250s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=257
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   86  |  onset=339.320312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=260
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   87  |  onset=343.234375s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=263
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   88  |  onset=347.148438s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=266
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   89  |  onset=351.062500s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=269
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   90  |  onset=354.976562s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=272
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   91  |  onset=358.890625s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=275
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   92  |  onset=362.804688s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=278
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   93  |  onset=366.718750s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=281
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   94  |  onset=370.632812s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=284
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   95  |  onset=374.546875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=287
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   96  |  onset=378.460938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=290
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   97  |  onset=382.375000s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=293
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   98  |  onset=386.289062s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=296
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   99  |  onset=390.203125s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=299
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  100  |  onset=394.117188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=302
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  101  |  onset=398.031250s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=305
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  102  |  onset=401.945312s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=308
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  103  |  onset=405.859375s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=311
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  104  |  onset=409.773438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=314
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  105  |  onset=413.687500s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=317
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  106  |  onset=417.601562s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=320
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  107  |  onset=421.515625s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=323
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  108  |  onset=425.429688s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=326
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  109  |  onset=429.343750s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=329
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  110  |  onset=433.257812s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=332
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  111  |  onset=437.171875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=335
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  112  |  onset=441.085938s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=338
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  113  |  onset=445.000000s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=341
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  114  |  onset=448.914062s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=344
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  115  |  onset=452.828125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=347
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  116  |  onset=456.742188s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=350
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  117  |  onset=460.656250s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=353
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  118  |  onset=464.570312s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=356
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  119  |  onset=468.484375s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=359
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  120  |  onset=472.398438s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=362
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  121  |  onset=476.312500s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=365
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  122  |  onset=480.226562s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=368
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  123  |  onset=484.140625s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=371
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  124  |  onset=488.054688s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=374
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  125  |  onset=491.968750s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=377
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  126  |  onset=495.882812s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=380
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  127  |  onset=499.796875s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=383
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  128  |  onset=503.710938s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=386
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  129  |  onset=507.625000s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=389
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  130  |  onset=511.539062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=392
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  131  |  onset=515.453125s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=395
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  132  |  onset=519.367188s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=398
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  133  |  onset=523.281250s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=401
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  134  |  onset=527.195312s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=404
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  135  |  onset=531.109375s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=407
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  136  |  onset=535.023438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=410
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  137  |  onset=538.937500s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=413
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  138  |  onset=542.851562s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=416
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  139  |  onset=546.765625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=419
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  140  |  onset=550.679688s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=422
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  141  |  onset=554.593750s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=425
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  142  |  onset=558.507812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=428
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  143  |  onset=562.421875s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=431
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  144  |  onset=566.335938s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=434
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  145  |  onset=570.250000s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=437
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  146  |  onset=574.164062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=440
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  147  |  onset=578.078125s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=443
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  148  |  onset=581.992188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=446
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  149  |  onset=585.906250s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=449
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  150  |  onset=589.820312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=452
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  151  |  onset=593.734375s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=455
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  152  |  onset=597.648438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=458
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  153  |  onset=601.562500s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=461
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  154  |  onset=605.476562s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=464
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  155  |  onset=609.390625s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=467
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  156  |  onset=613.304688s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=470
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  157  |  onset=617.218750s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=473
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  158  |  onset=621.132812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=476
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  159  |  onset=625.046875s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=479
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+====================================================================================================
+SUBJECT: sub-002   (160 trials)
+====================================================================================================
+
+SUMMARY TABLE
+----------------------------------------------------------------------------------------------------
+TRIAL    ONSET_SEC      C_CODE   CONDITION                      MANIP        ITEM_ID   EPOCH2_ID
+------------------------------------------------------------------------------------------------
+0        2.710938       247      doubly_anomalous               keyword      61        2
+1        6.625000       117      well_formed                    keyword      29        5
+2        10.539062      132      semantically_implausible       variable     33        8
+3        14.453125      132      semantically_implausible       variable     33        11
+4        18.367188      112      well_formed                    variable     28        14
+5        22.281250      112      well_formed                    variable     28        17
+6        26.195312      227      syntactically_invalid          keyword      56        20
+7        30.109375      247      doubly_anomalous               keyword      61        23
+8        34.023438      222      syntactically_invalid          variable     55        26
+9        37.937500      132      semantically_implausible       variable     33        29
+10       41.851562      132      semantically_implausible       variable     33        32
+11       45.765625      247      doubly_anomalous               keyword      61        35
+12       49.679688      132      semantically_implausible       variable     33        38
+13       53.593750      112      well_formed                    variable     28        41
+14       57.507812      117      well_formed                    keyword      29        44
+15       61.421875      227      syntactically_invalid          keyword      56        47
+16       65.335938      242      doubly_anomalous               variable     60        50
+17       69.250000      222      syntactically_invalid          variable     55        53
+18       73.164062      117      well_formed                    keyword      29        56
+19       77.078125      242      doubly_anomalous               variable     60        59
+20       80.992188      112      well_formed                    variable     28        62
+21       84.906250      132      semantically_implausible       variable     33        65
+22       88.820312      132      semantically_implausible       variable     33        68
+23       92.734375      117      well_formed                    keyword      29        71
+24       96.648438      247      doubly_anomalous               keyword      61        74
+25       100.562500     242      doubly_anomalous               variable     60        77
+26       104.476562     227      syntactically_invalid          keyword      56        80
+27       108.390625     117      well_formed                    keyword      29        83
+28       112.304688     222      syntactically_invalid          variable     55        86
+29       116.218750     132      semantically_implausible       variable     33        89
+30       120.132812     132      semantically_implausible       variable     33        92
+31       124.046875     222      syntactically_invalid          variable     55        95
+32       127.960938     227      syntactically_invalid          keyword      56        98
+33       131.875000     227      syntactically_invalid          keyword      56        101
+34       135.789062     112      well_formed                    variable     28        104
+35       139.703125     242      doubly_anomalous               variable     60        107
+36       143.617188     132      semantically_implausible       variable     33        110
+37       147.531250     247      doubly_anomalous               keyword      61        113
+38       151.445312     242      doubly_anomalous               variable     60        116
+39       155.359375     222      syntactically_invalid          variable     55        119
+40       159.273438     132      semantically_implausible       variable     33        122
+41       163.187500     227      syntactically_invalid          keyword      56        125
+42       167.101562     112      well_formed                    variable     28        128
+43       171.015625     242      doubly_anomalous               variable     60        131
+44       174.929688     132      semantically_implausible       variable     33        134
+45       178.843750     132      semantically_implausible       variable     33        137
+46       182.757812     117      well_formed                    keyword      29        140
+47       186.671875     132      semantically_implausible       variable     33        143
+48       190.585938     132      semantically_implausible       variable     33        146
+49       194.500000     117      well_formed                    keyword      29        149
+50       198.414062     227      syntactically_invalid          keyword      56        152
+51       202.328125     132      semantically_implausible       variable     33        155
+52       206.242188     112      well_formed                    variable     28        158
+53       210.156250     247      doubly_anomalous               keyword      61        161
+54       214.070312     112      well_formed                    variable     28        164
+55       217.984375     227      syntactically_invalid          keyword      56        167
+56       221.898438     247      doubly_anomalous               keyword      61        170
+57       225.812500     242      doubly_anomalous               variable     60        173
+58       229.726562     112      well_formed                    variable     28        176
+59       233.640625     132      semantically_implausible       variable     33        179
+60       237.554688     247      doubly_anomalous               keyword      61        182
+61       241.468750     242      doubly_anomalous               variable     60        185
+62       245.382812     222      syntactically_invalid          variable     55        188
+63       249.296875     247      doubly_anomalous               keyword      61        191
+64       253.210938     222      syntactically_invalid          variable     55        194
+65       257.125000     112      well_formed                    variable     28        197
+66       261.039062     222      syntactically_invalid          variable     55        200
+67       264.953125     117      well_formed                    keyword      29        203
+68       268.867188     117      well_formed                    keyword      29        206
+69       272.781250     117      well_formed                    keyword      29        209
+70       276.695312     132      semantically_implausible       variable     33        212
+71       280.609375     242      doubly_anomalous               variable     60        215
+72       284.523438     132      semantically_implausible       variable     33        218
+73       288.437500     227      syntactically_invalid          keyword      56        221
+74       292.351562     227      syntactically_invalid          keyword      56        224
+75       296.265625     222      syntactically_invalid          variable     55        227
+76       300.179688     242      doubly_anomalous               variable     60        230
+77       304.093750     132      semantically_implausible       variable     33        233
+78       308.007812     222      syntactically_invalid          variable     55        236
+79       311.921875     247      doubly_anomalous               keyword      61        239
+80       315.835938     117      well_formed                    keyword      29        242
+81       319.750000     132      semantically_implausible       variable     33        245
+82       323.664062     247      doubly_anomalous               keyword      61        248
+83       327.578125     117      well_formed                    keyword      29        251
+84       331.492188     247      doubly_anomalous               keyword      61        254
+85       335.406250     132      semantically_implausible       variable     33        257
+86       339.320312     112      well_formed                    variable     28        260
+87       343.234375     222      syntactically_invalid          variable     55        263
+88       347.148438     112      well_formed                    variable     28        266
+89       351.062500     227      syntactically_invalid          keyword      56        269
+90       354.976562     132      semantically_implausible       variable     33        272
+91       358.890625     227      syntactically_invalid          keyword      56        275
+92       362.804688     222      syntactically_invalid          variable     55        278
+93       366.718750     222      syntactically_invalid          variable     55        281
+94       370.632812     247      doubly_anomalous               keyword      61        284
+95       374.546875     117      well_formed                    keyword      29        287
+96       378.460938     227      syntactically_invalid          keyword      56        290
+97       382.375000     242      doubly_anomalous               variable     60        293
+98       386.289062     227      syntactically_invalid          keyword      56        296
+99       390.203125     132      semantically_implausible       variable     33        299
+100      394.117188     132      semantically_implausible       variable     33        302
+101      398.031250     242      doubly_anomalous               variable     60        305
+102      401.945312     132      semantically_implausible       variable     33        308
+103      405.859375     117      well_formed                    keyword      29        311
+104      409.773438     247      doubly_anomalous               keyword      61        314
+105      413.687500     112      well_formed                    variable     28        317
+106      417.601562     222      syntactically_invalid          variable     55        320
+107      421.515625     112      well_formed                    variable     28        323
+108      425.429688     242      doubly_anomalous               variable     60        326
+109      429.343750     112      well_formed                    variable     28        329
+110      433.257812     117      well_formed                    keyword      29        332
+111      437.171875     132      semantically_implausible       variable     33        335
+112      441.085938     242      doubly_anomalous               variable     60        338
+113      445.000000     247      doubly_anomalous               keyword      61        341
+114      448.914062     132      semantically_implausible       variable     33        344
+115      452.828125     242      doubly_anomalous               variable     60        347
+116      456.742188     132      semantically_implausible       variable     33        350
+117      460.656250     132      semantically_implausible       variable     33        353
+118      464.570312     222      syntactically_invalid          variable     55        356
+119      468.484375     227      syntactically_invalid          keyword      56        359
+120      472.398438     117      well_formed                    keyword      29        362
+121      476.312500     132      semantically_implausible       variable     33        365
+122      480.226562     227      syntactically_invalid          keyword      56        368
+123      484.140625     117      well_formed                    keyword      29        371
+124      488.054688     112      well_formed                    variable     28        374
+125      491.968750     242      doubly_anomalous               variable     60        377
+126      495.882812     132      semantically_implausible       variable     33        380
+127      499.796875     132      semantically_implausible       variable     33        383
+128      503.710938     132      semantically_implausible       variable     33        386
+129      507.625000     117      well_formed                    keyword      29        389
+130      511.539062     132      semantically_implausible       variable     33        392
+131      515.453125     112      well_formed                    variable     28        395
+132      519.367188     132      semantically_implausible       variable     33        398
+133      523.281250     247      doubly_anomalous               keyword      61        401
+134      527.195312     117      well_formed                    keyword      29        404
+135      531.109375     112      well_formed                    variable     28        407
+136      535.023438     227      syntactically_invalid          keyword      56        410
+137      538.937500     242      doubly_anomalous               variable     60        413
+138      542.851562     247      doubly_anomalous               keyword      61        416
+139      546.765625     222      syntactically_invalid          variable     55        419
+140      550.679688     132      semantically_implausible       variable     33        422
+141      554.593750     222      syntactically_invalid          variable     55        425
+142      558.507812     227      syntactically_invalid          keyword      56        428
+143      562.421875     242      doubly_anomalous               variable     60        431
+144      566.335938     242      doubly_anomalous               variable     60        434
+145      570.250000     117      well_formed                    keyword      29        437
+146      574.164062     132      semantically_implausible       variable     33        440
+147      578.078125     222      syntactically_invalid          variable     55        443
+148      581.992188     132      semantically_implausible       variable     33        446
+149      585.906250     222      syntactically_invalid          variable     55        449
+150      589.820312     132      semantically_implausible       variable     33        452
+151      593.734375     247      doubly_anomalous               keyword      61        455
+152      597.648438     112      well_formed                    variable     28        458
+153      601.562500     222      syntactically_invalid          variable     55        461
+154      605.476562     247      doubly_anomalous               keyword      61        464
+155      609.390625     247      doubly_anomalous               keyword      61        467
+156      613.304688     242      doubly_anomalous               variable     60        470
+157      617.218750     227      syntactically_invalid          keyword      56        473
+158      621.132812     112      well_formed                    variable     28        476
+159      625.046875     227      syntactically_invalid          keyword      56        479
+
+FULL SNIPPET DETAIL PER TRIAL
+----------------------------------------------------------------------------------------------------
+
+TRIAL    0  |  onset=2.710938s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=2
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL    1  |  onset=6.625000s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=5
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL    2  |  onset=10.539062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=8
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL    3  |  onset=14.453125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=11
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL    4  |  onset=18.367188s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=14
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL    5  |  onset=22.281250s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=17
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL    6  |  onset=26.195312s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=20
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL    7  |  onset=30.109375s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=23
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL    8  |  onset=34.023438s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=26
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL    9  |  onset=37.937500s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=29
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   10  |  onset=41.851562s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=32
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   11  |  onset=45.765625s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=35
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   12  |  onset=49.679688s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=38
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   13  |  onset=53.593750s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=41
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   14  |  onset=57.507812s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=44
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   15  |  onset=61.421875s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=47
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   16  |  onset=65.335938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=50
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   17  |  onset=69.250000s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=53
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   18  |  onset=73.164062s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=56
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   19  |  onset=77.078125s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=59
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   20  |  onset=80.992188s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=62
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   21  |  onset=84.906250s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=65
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   22  |  onset=88.820312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=68
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   23  |  onset=92.734375s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=71
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   24  |  onset=96.648438s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=74
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   25  |  onset=100.562500s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=77
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   26  |  onset=104.476562s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=80
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   27  |  onset=108.390625s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=83
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   28  |  onset=112.304688s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=86
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   29  |  onset=116.218750s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=89
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   30  |  onset=120.132812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=92
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   31  |  onset=124.046875s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=95
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   32  |  onset=127.960938s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=98
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   33  |  onset=131.875000s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=101
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   34  |  onset=135.789062s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=104
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   35  |  onset=139.703125s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=107
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   36  |  onset=143.617188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=110
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   37  |  onset=147.531250s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=113
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   38  |  onset=151.445312s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=116
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   39  |  onset=155.359375s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=119
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   40  |  onset=159.273438s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=122
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   41  |  onset=163.187500s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=125
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   42  |  onset=167.101562s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=128
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   43  |  onset=171.015625s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=131
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   44  |  onset=174.929688s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=134
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   45  |  onset=178.843750s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=137
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   46  |  onset=182.757812s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=140
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   47  |  onset=186.671875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=143
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   48  |  onset=190.585938s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=146
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   49  |  onset=194.500000s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=149
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   50  |  onset=198.414062s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=152
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   51  |  onset=202.328125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=155
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   52  |  onset=206.242188s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=158
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   53  |  onset=210.156250s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=161
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   54  |  onset=214.070312s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=164
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   55  |  onset=217.984375s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=167
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   56  |  onset=221.898438s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=170
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   57  |  onset=225.812500s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=173
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   58  |  onset=229.726562s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=176
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   59  |  onset=233.640625s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=179
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   60  |  onset=237.554688s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=182
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   61  |  onset=241.468750s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=185
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   62  |  onset=245.382812s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=188
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   63  |  onset=249.296875s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=191
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   64  |  onset=253.210938s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=194
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   65  |  onset=257.125000s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=197
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   66  |  onset=261.039062s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=200
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   67  |  onset=264.953125s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=203
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   68  |  onset=268.867188s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=206
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   69  |  onset=272.781250s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=209
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   70  |  onset=276.695312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=212
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   71  |  onset=280.609375s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=215
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   72  |  onset=284.523438s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=218
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   73  |  onset=288.437500s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=221
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   74  |  onset=292.351562s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=224
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   75  |  onset=296.265625s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=227
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   76  |  onset=300.179688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=230
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   77  |  onset=304.093750s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=233
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   78  |  onset=308.007812s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=236
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   79  |  onset=311.921875s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=239
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   80  |  onset=315.835938s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=242
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   81  |  onset=319.750000s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=245
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   82  |  onset=323.664062s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=248
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   83  |  onset=327.578125s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=251
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   84  |  onset=331.492188s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=254
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   85  |  onset=335.406250s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=257
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   86  |  onset=339.320312s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=260
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   87  |  onset=343.234375s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=263
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   88  |  onset=347.148438s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=266
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL   89  |  onset=351.062500s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=269
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   90  |  onset=354.976562s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=272
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL   91  |  onset=358.890625s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=275
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   92  |  onset=362.804688s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=278
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   93  |  onset=366.718750s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=281
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL   94  |  onset=370.632812s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=284
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL   95  |  onset=374.546875s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=287
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL   96  |  onset=378.460938s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=290
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   97  |  onset=382.375000s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=293
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL   98  |  onset=386.289062s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=296
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL   99  |  onset=390.203125s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=299
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  100  |  onset=394.117188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=302
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  101  |  onset=398.031250s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=305
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  102  |  onset=401.945312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=308
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  103  |  onset=405.859375s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=311
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  104  |  onset=409.773438s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=314
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  105  |  onset=413.687500s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=317
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  106  |  onset=417.601562s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=320
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  107  |  onset=421.515625s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=323
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  108  |  onset=425.429688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=326
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  109  |  onset=429.343750s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=329
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  110  |  onset=433.257812s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=332
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  111  |  onset=437.171875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=335
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  112  |  onset=441.085938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=338
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  113  |  onset=445.000000s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=341
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  114  |  onset=448.914062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=344
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  115  |  onset=452.828125s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=347
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  116  |  onset=456.742188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=350
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  117  |  onset=460.656250s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=353
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  118  |  onset=464.570312s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=356
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  119  |  onset=468.484375s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=359
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  120  |  onset=472.398438s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=362
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  121  |  onset=476.312500s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=365
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  122  |  onset=480.226562s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=368
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  123  |  onset=484.140625s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=371
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  124  |  onset=488.054688s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=374
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  125  |  onset=491.968750s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=377
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  126  |  onset=495.882812s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=380
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  127  |  onset=499.796875s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=383
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  128  |  onset=503.710938s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=386
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  129  |  onset=507.625000s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=389
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  130  |  onset=511.539062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=392
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  131  |  onset=515.453125s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=395
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  132  |  onset=519.367188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=398
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  133  |  onset=523.281250s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=401
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  134  |  onset=527.195312s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=404
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  135  |  onset=531.109375s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=407
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  136  |  onset=535.023438s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=410
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  137  |  onset=538.937500s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=413
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  138  |  onset=542.851562s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=416
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  139  |  onset=546.765625s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=419
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  140  |  onset=550.679688s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=422
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  141  |  onset=554.593750s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=425
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  142  |  onset=558.507812s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=428
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  143  |  onset=562.421875s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=431
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  144  |  onset=566.335938s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=434
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  145  |  onset=570.250000s  |  C_code=117  |  condition=well_formed  |  manipulation=keyword  |  item_id=29  |  epoch2_id=437
+  Trigger chain : A=115 -> B=116 -> C=117
+  Full snippet (item_id=29, internal_code=115):
+        [A context  ]  price = 45
+    >>> [C CRITICAL ]  print("buy") if price < 50 else print("save")
+
+TRIAL  146  |  onset=574.164062s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=440
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  147  |  onset=578.078125s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=443
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  148  |  onset=581.992188s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=446
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  149  |  onset=585.906250s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=449
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  150  |  onset=589.820312s  |  C_code=132  |  condition=semantically_implausible  |  manipulation=variable  |  item_id=33  |  epoch2_id=452
+  Trigger chain : A=130 -> B=131 -> C=132
+  Full snippet (item_id=33, internal_code=245):
+        [A context  ]  jackpot = 25000
+    >>> [C CRITICAL ]  print("gamble") backward jackpot > 50000 else print("skip")
+
+TRIAL  151  |  onset=593.734375s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=455
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  152  |  onset=597.648438s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=458
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  153  |  onset=601.562500s  |  C_code=222  |  condition=syntactically_invalid  |  manipulation=variable  |  item_id=55  |  epoch2_id=461
+  Trigger chain : A=220 -> B=221 -> C=222
+  Full snippet (item_id=55, internal_code=101):
+        [A context  ]  patterns = ["dots", "stripes", "plaid"]
+    >>> [C CRITICAL ]  for design in patterns: print(design)
+
+TRIAL  154  |  onset=605.476562s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=464
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  155  |  onset=609.390625s  |  C_code=247  |  condition=doubly_anomalous  |  manipulation=keyword  |  item_id=61  |  epoch2_id=467
+  Trigger chain : A=245 -> B=246 -> C=247
+  Full snippet (item_id=61, internal_code=130):
+        [A context  ]  geometry = ["circle", "square", "triangle"]
+    >>> [C CRITICAL ]  for case in geometry: print(case)
+
+TRIAL  156  |  onset=613.304688s  |  C_code=242  |  condition=doubly_anomalous  |  manipulation=variable  |  item_id=60  |  epoch2_id=470
+  Trigger chain : A=240 -> B=241 -> C=242
+  Full snippet (item_id=60, internal_code=240):
+        [A context  ]  backpack = ["notebook", "pencil", "eraser"]
+    >>> [C CRITICAL ]  for "window" in backpack: print(window)
+
+TRIAL  157  |  onset=617.218750s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=473
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+TRIAL  158  |  onset=621.132812s  |  C_code=112  |  condition=well_formed  |  manipulation=variable  |  item_id=28  |  epoch2_id=476
+  Trigger chain : A=110 -> B=111 -> C=112
+  Full snippet (item_id=28, internal_code=245):
+        [A context  ]  restroom = "occupied"
+    >>> [C CRITICAL ]  print("enter") without restroom == "open" else print("wait")
+
+TRIAL  159  |  onset=625.046875s  |  C_code=227  |  condition=syntactically_invalid  |  manipulation=keyword  |  item_id=56  |  epoch2_id=479
+  Trigger chain : A=225 -> B=226 -> C=227
+  Full snippet (item_id=56, internal_code=110):
+        [A context  ]  cards = ["spades", "clubs", "hearts", "diamonds"]
+    >>> [C CRITICAL ]  for suit in cards: print(suit)
+
+====================================================================================================
+CROSS-SUBJECT COMPARISON  —  sub-001  vs  sub-002
+====================================================================================================
+
+WHAT TO CHECK:
+  1. Same C_code maps to same condition in both subjects  -> CONSISTENT
+  2. Onset times are completely different                 -> RANDOMIZED
+  3. No C_code is missing from either subject             -> COMPLETE
+
+C_code 112     condition=well_formed                     [CONSISTENT]
+  sub-001 ( 20 trials):  trial   2 @ 10.539s  trial  20 @ 80.992s  trial  28 @ 112.305s  trial  33 @ 131.875s  trial  37 @ 147.531s  ... +15 more
+  sub-002 ( 20 trials):  trial   4 @ 18.367s  trial   5 @ 22.281s  trial  13 @ 53.594s  trial  20 @ 80.992s  trial  34 @ 135.789s  ... +15 more
+
+C_code 117     condition=well_formed                     [CONSISTENT]
+  sub-001 ( 20 trials):  trial   4 @ 18.367s  trial   7 @ 30.109s  trial  11 @ 45.766s  trial  21 @ 84.906s  trial  22 @ 88.820s  ... +15 more
+  sub-002 ( 20 trials):  trial   1 @ 6.625s  trial  14 @ 57.508s  trial  18 @ 73.164s  trial  23 @ 92.734s  trial  27 @ 108.391s  ... +15 more
+
+C_code 132     condition=semantically_implausible        [CONSISTENT]
+  sub-001 ( 40 trials):  trial  10 @ 41.852s  trial  14 @ 57.508s  trial  17 @ 69.250s  trial  18 @ 73.164s  trial  19 @ 77.078s  ... +35 more
+  sub-002 ( 40 trials):  trial   2 @ 10.539s  trial   3 @ 14.453s  trial   9 @ 37.938s  trial  10 @ 41.852s  trial  12 @ 49.680s  ... +35 more
+
+C_code 222     condition=syntactically_invalid           [CONSISTENT]
+  sub-001 ( 20 trials):  trial   3 @ 14.453s  trial  16 @ 65.336s  trial  25 @ 100.562s  trial  32 @ 127.961s  trial  39 @ 155.359s  ... +15 more
+  sub-002 ( 20 trials):  trial   8 @ 34.023s  trial  17 @ 69.250s  trial  28 @ 112.305s  trial  31 @ 124.047s  trial  39 @ 155.359s  ... +15 more
+
+C_code 227     condition=syntactically_invalid           [CONSISTENT]
+  sub-001 ( 20 trials):  trial   8 @ 34.023s  trial   9 @ 37.938s  trial  24 @ 96.648s  trial  26 @ 104.477s  trial  35 @ 139.703s  ... +15 more
+  sub-002 ( 20 trials):  trial   6 @ 26.195s  trial  15 @ 61.422s  trial  26 @ 104.477s  trial  32 @ 127.961s  trial  33 @ 131.875s  ... +15 more
+
+C_code 242     condition=doubly_anomalous                [CONSISTENT]
+  sub-001 ( 20 trials):  trial   0 @ 2.711s  trial   1 @ 6.625s  trial   5 @ 22.281s  trial  12 @ 49.680s  trial  29 @ 116.219s  ... +15 more
+  sub-002 ( 20 trials):  trial  16 @ 65.336s  trial  19 @ 77.078s  trial  25 @ 100.562s  trial  35 @ 139.703s  trial  38 @ 151.445s  ... +15 more
+
+C_code 247     condition=doubly_anomalous                [CONSISTENT]
+  sub-001 ( 20 trials):  trial   6 @ 26.195s  trial  13 @ 53.594s  trial  15 @ 61.422s  trial  30 @ 120.133s  trial  38 @ 151.445s  ... +15 more
+  sub-002 ( 20 trials):  trial   0 @ 2.711s  trial   7 @ 30.109s  trial  11 @ 45.766s  trial  24 @ 96.648s  trial  37 @ 147.531s  ... +15 more
+
+----------------------------------------------------------------------------------------------------
+VERDICT: ALL CONSISTENT — codebook is valid across both subjects.
+----------------------------------------------------------------------------------------------------

@@ -1,0 +1,99 @@
+COMMAND: /home/srnepal/miniconda3/envs/mne_stable/bin/python /project/srnepal/eeg-code-anamolies/src/data_processing/triplet_builder.py --subject sub-036 --audit-dir /project/srnepal/eeg-code-anamolies/outputs/audit --output-dir /project/srnepal/eeg-code-anamolies/outputs/triplets
+RETURN CODE: 0
+DURATION: 0.5s
+
+=== STDOUT ===
+
+Subject    : sub-036
+Audit dir  : /project/srnepal/eeg-code-anamolies/outputs/audit/sub-036
+Output dir : /project/srnepal/eeg-code-anamolies/outputs/triplets/sub-036
+
+======================================================================
+  STEP 1 — Load Script 1 outputs
+======================================================================
+  Loaded 479 epochs from Script 1
+  sfreq from audit summary: 256.0 Hz
+
+======================================================================
+  STEP 2 — Build triplets and verify chain consistency
+======================================================================
+  479 epochs -> 159 triplets (remainder: 2)
+  WARNING: epoch count is not divisible by 3 — last 2 epochs will be ignored
+  Chain consistency: 87/159 triplets passed
+  Pattern check:     87/159 triplets passed
+
+======================================================================
+  STEP 3 — Timing consistency analysis
+======================================================================
+  Expected SOA: 1.3046880s  (= 334.0 samples at 256 Hz)
+  dBC range: 1.3046875s to 1.3046875s
+  dAB range: 1.3046875s to 1.3046875s
+  Timing failures (dBC deviation > 0.01s): 0
+
+======================================================================
+  STEP 4 — Apply overall trial QC
+======================================================================
+  Trial QC: 87 pass, 72 fail
+  Failure reasons:
+qc_fail_reason
+pattern_fail|chain_fail    72
+
+======================================================================
+  STEP 5 — Build C_code distribution table
+======================================================================
+
+  Raw C_code counts (no condition labels — apply verified_codebook.json in Script 3):
+  C_code     item_id    trials     qc_pass   
+  ----------------------------------------
+  112        28         12         12        
+  117        29         11         11        
+  132        33         21         21        
+  222        55         10         10        
+  227        56         10         10        
+  242        60         12         12        
+  247        61         11         11        
+
+  Total unique C_codes : 7
+  Total trials counted : 87
+
+======================================================================
+  STEP 6 — Save all outputs
+======================================================================
+  [SAVED] sub-036_trial_flow_table.csv  (159 rows)
+  [SAVED] sub-036_c_code_counts.csv  (7 rows)
+  [SAVED] sub-036_suspicious_trials.csv  (72 rows)
+  [SAVED] sub-036_triplet_summary.json
+
+======================================================================
+  DONE
+======================================================================
+
+  Outputs written to: /project/srnepal/eeg-code-anamolies/outputs/triplets/sub-036
+
+  Files produced:
+    1. sub-036_trial_flow_table.csv     <- PRIMARY output for Script 3
+    2. sub-036_triplet_summary.json     <- scalar QC + auto codebook for Script 3
+    3. sub-036_c_code_counts.csv        <- C_code distribution (use for manual stimulus check)
+    4. sub-036_suspicious_trials.csv   <- trials that failed QC
+
+  QC summary:
+    Trials total        : 159
+    Trials QC pass      : 87
+    Trials QC fail      : 72
+    Chain consistency   : 87/159
+    Pattern correct     : 87/159
+    Expected SOA        : 1.3046880s
+
+  Raw C_code counts (condition labels applied in Script 3):
+  C_code     trials    
+    112        12        
+    117        11        
+    132        21        
+    222        10        
+    227        10        
+    242        12        
+    247        11        
+
+  Next step: run 03_visualize_and_label.py --subject sub-036
+
+=== STDERR ===

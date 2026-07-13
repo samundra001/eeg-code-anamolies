@@ -1,0 +1,19 @@
+=================================================================
+TOP-K FEATURE COMPARISON — BINARY LOSO
+Binary: syntactically_invalid vs well_formed  |  chance=50%
+Feature ranking done per-fold from training-fold coefficients only.
+=================================================================
+
+     k    Accuracy   vs_chance     p-value
+     5      52.43%      +2.43pp       0.004
+     7      53.50%      +3.50pp           0
+    10      53.42%      +3.42pp           0
+
+-----------------------------------------------------------------
+MOST-SELECTED FEATURES PER k (count out of 54 folds)
+-----------------------------------------------------------------
+  k=5: n400_mean(54), p600_mean(54), p600_peak_amp(54), right_frontal_mean(34), p600_peak_lat_ms(27)
+  k=7: n400_mean(54), p600_mean(54), p600_peak_amp(54), p600_peak_lat_ms(54), lan_mean(50), right_frontal_mean(50), broad_n400_mean(40)
+  k=10: early_mean(54), n400_mean(54), n400_peak_amp(54), n400_peak_lat_ms(54), broad_n400_mean(54), p600_mean(54), p600_peak_amp(54), p600_peak_lat_ms(54), lan_mean(54), right_frontal_mean(54)
+
+=================================================================

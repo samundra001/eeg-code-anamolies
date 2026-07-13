@@ -1,0 +1,9 @@
+lr,finetune_lr,do_augment,do_finetune,finetune_frac,patience,tuning_acc
+0.001,5e-05,False,True,0.2,15,0.5546875
+0.0005,5e-05,True,False,0.1,25,0.55
+0.0005,5e-05,False,False,0.2,25,0.5425
+0.001,0.0001,True,False,0.1,25,0.5349999999999999
+0.0005,0.0001,True,False,0.2,15,0.53125
+0.0005,5e-05,False,False,0.2,15,0.52125
+0.0005,5e-05,False,False,0.1,15,0.52125
+0.0005,0.0001,False,False,0.1,15,0.52125

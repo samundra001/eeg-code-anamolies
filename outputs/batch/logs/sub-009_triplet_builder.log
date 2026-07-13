@@ -1,0 +1,94 @@
+COMMAND: /home/srnepal/miniconda3/envs/mne_stable/bin/python /project/srnepal/eeg-code-anamolies/src/data_processing/triplet_builder.py --subject sub-009 --audit-dir /project/srnepal/eeg-code-anamolies/outputs/audit --output-dir /project/srnepal/eeg-code-anamolies/outputs/triplets
+RETURN CODE: 0
+DURATION: 0.4s
+
+=== STDOUT ===
+
+Subject    : sub-009
+Audit dir  : /project/srnepal/eeg-code-anamolies/outputs/audit/sub-009
+Output dir : /project/srnepal/eeg-code-anamolies/outputs/triplets/sub-009
+
+======================================================================
+  STEP 1 — Load Script 1 outputs
+======================================================================
+  Loaded 480 epochs from Script 1
+  sfreq from audit summary: 256.0 Hz
+
+======================================================================
+  STEP 2 — Build triplets and verify chain consistency
+======================================================================
+  480 epochs -> 160 triplets (remainder: 0)
+  Chain consistency: 160/160 triplets passed
+  Pattern check:     160/160 triplets passed
+
+======================================================================
+  STEP 3 — Timing consistency analysis
+======================================================================
+  Expected SOA: 1.3046880s  (= 334.0 samples at 256 Hz)
+  dBC range: 1.3046875s to 1.3046875s
+  dAB range: 1.3046875s to 1.3046875s
+  Timing failures (dBC deviation > 0.01s): 0
+
+======================================================================
+  STEP 4 — Apply overall trial QC
+======================================================================
+  Trial QC: 160 pass, 0 fail
+
+======================================================================
+  STEP 5 — Build C_code distribution table
+======================================================================
+
+  Raw C_code counts (no condition labels — apply verified_codebook.json in Script 3):
+  C_code     item_id    trials     qc_pass   
+  ----------------------------------------
+  112        28         20         20        
+  117        29         20         20        
+  132        33         40         40        
+  222        55         20         20        
+  227        56         20         20        
+  242        60         20         20        
+  247        61         20         20        
+
+  Total unique C_codes : 7
+  Total trials counted : 160
+
+======================================================================
+  STEP 6 — Save all outputs
+======================================================================
+  [SAVED] sub-009_trial_flow_table.csv  (160 rows)
+  [SAVED] sub-009_c_code_counts.csv  (7 rows)
+  No suspicious trials — all 160 passed QC.
+  [SAVED] sub-009_triplet_summary.json
+
+======================================================================
+  DONE
+======================================================================
+
+  Outputs written to: /project/srnepal/eeg-code-anamolies/outputs/triplets/sub-009
+
+  Files produced:
+    1. sub-009_trial_flow_table.csv     <- PRIMARY output for Script 3
+    2. sub-009_triplet_summary.json     <- scalar QC + auto codebook for Script 3
+    3. sub-009_c_code_counts.csv        <- C_code distribution (use for manual stimulus check)
+
+  QC summary:
+    Trials total        : 160
+    Trials QC pass      : 160
+    Trials QC fail      : 0
+    Chain consistency   : 160/160
+    Pattern correct     : 160/160
+    Expected SOA        : 1.3046880s
+
+  Raw C_code counts (condition labels applied in Script 3):
+  C_code     trials    
+    112        20        
+    117        20        
+    132        40        
+    222        20        
+    227        20        
+    242        20        
+    247        20        
+
+  Next step: run 03_visualize_and_label.py --subject sub-009
+
+=== STDERR ===

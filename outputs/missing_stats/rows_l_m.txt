@@ -1,0 +1,27 @@
+======================================================================
+MISSING STATISTICS FOR TABLE tab:stats
+======================================================================
+
+Row l — Average reference, syntactic vs well-formed, P600 window
+  n = 54
+  wf mean  = +0.7646 uV
+  syn mean = +0.4105 uV
+  Delta = -0.3541 uV
+  t(53) = -1.3944
+  p = 0.1690
+  d = -0.1898
+  95% CI = [-0.8636, +0.1553] uV
+
+  LaTeX table row:
+  $^l$ & Normal ($n=54$) & Paired $t$ & $-0.19$ & $[-0.86, 0.16]$\,$\mu$V\\
+
+Row m — Fz/Cz/Pz only, syntactic vs well-formed, P600 window
+  n = 54
+  Delta = -1.1797 uV
+  t(53) = -2.4697
+  p = 0.0168
+  d = -0.3361
+  95% CI = [-2.1379, -0.2216] uV
+
+  LaTeX table row:
+  $^m$ & Normal ($n=54$) & Paired $t$ & $-0.34$ & $[-2.14, -0.22]$\,$\mu$V\\
