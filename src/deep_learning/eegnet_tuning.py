@@ -1,21 +1,4 @@
-#!/usr/bin/env python3
-"""
-1search over LR, augmentation, fine-tuning
-settings for EEGNet, then run the final full LOSO with the best config.
 
-
-LEAKAGE NOTE: hyperparameter search happens on a held-out tuning subset of
-subjects, evaluated with a single train/val-style split (not full LOSO) so
-the search itself stays cheap. The final LOSO run afterward uses ALL 54
-subjects with the chosen config — this means the tuning subjects also
-appear as test folds in the final result, which introduces a small
-optimism bias since their characteristics influenced the hyperparameter
-choice. Use --exclude-tuning-from-final to report LOSO only on the
-subjects that were never part of the search, if you want the strictly
-clean number for the paper.
-
-Usage: python 14_eegnet_hyperparam_search.py --n-trials 8 --tuning-subjects 10
-"""
 
 from __future__ import annotations
 import argparse

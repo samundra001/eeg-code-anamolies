@@ -1,15 +1,7 @@
 #!/usr/bin/env python3
 """
 
-Expertise labels load from participants.tsv at runtime (see load_expertise_map) —
-check the printed Expert/Novice counts against the manuscript's 31/23 split.
-
-Significance: a binomial test runs by default (fast, no retraining). A reduced
-permutation test is available via --n-permutations but is expensive (each
-iteration is a full LOSO retrain) and is a secondary check, not equivalent to
-the 1000-shuffle test used for the linear models.
-
-Usage: pythoneegnet.py [--no-finetune] [--no-augment] [--epochs N --patience N] [--n-permutations N]
+Usage: python eegnet.py [--no-finetune] [--no-augment] [--epochs N --patience N] [--n-permutations N]
 Requires: pip install torch numpy pandas scikit-learn mne scipy
 """
 

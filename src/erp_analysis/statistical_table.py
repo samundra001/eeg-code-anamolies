@@ -1,19 +1,4 @@
-#!/usr/bin/env python3
-"""
-23_statistical_table.py
-────────────────────────
-Computes all statistics needed for the eNeuro statistical table.
-Produces confidence intervals, effect sizes, and p-values for
-every comparison reported in the paper.
 
-Output:
-    outputs/stats/statistical_table.txt
-    outputs/stats/statistical_table.csv
-
-Run:
-    conda activate mne_stable
-    python src/23_statistical_table.py
-"""
 
 import numpy as np
 import pandas as pd

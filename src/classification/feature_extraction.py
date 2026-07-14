@@ -1,24 +1,4 @@
-#!/usr/bin/env python3
-"""
-Extracts 10 ERP features per trial for all PASS subjects.
-Excludes doubly_anomalous trials.
 
-Features: early_mean, n400_mean, n400_peak_amp, n400_peak_lat_ms,
-broad_n400_mean, p600_mean, p600_peak_amp, p600_peak_lat_ms,
-lan_mean, right_frontal_mean.
-
-Clusters: N400=[Fz,FC1,FC2,Cz] P600=[Cz,CP1,CP2,Pz] LAN=[F3,FC1] R.frontal=[F4,FC2]
-(fallback clusters — FCz/CPz not present in this 34-channel cap)
-
-Windows: early 100-300ms, N400 300-500ms, broad N400 200-600ms, P600 500-800ms
-
-Output: outputs/features_extended/{X_features.npy, y_labels.npy,
-trial_metadata.csv, feature_summary.txt, channel_list.txt}
-
-Labels: 0=well_formed 1=semantically_implausible 2=syntactically_invalid
-
-Usage: python 06_feature_extraction_extended.py
-"""
 
 from __future__ import annotations
 

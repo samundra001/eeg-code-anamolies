@@ -1,14 +1,4 @@
-#!/usr/bin/env python3
-"""
-isolation_check_novice_drop.py
 
-Quick diagnostic: reads temporal_dynamics_excluded_v2.txt to see which
-specific subjects were excluded, splits them by expertise, and reports
-counts -- to determine whether the novice amplitude drop (-2.04 to
--0.84uV) is driven by a small number of specific excluded novices.
-
-Run after 21_temporal_dynamics_expertise_v2.py.
-"""
 
 from pathlib import Path
 

@@ -1,27 +1,4 @@
-#!/usr/bin/env python3
-"""
-00_verify_stimulus_trigger_mapping.py
 
-STANDALONE VERIFICATION SCRIPT — COMPLETE REWRITE
-===================================================
-No MNE. No EEG signal. Pure pandas + terminal output.
-
-PURPOSE:
-  For one or two subjects, show exactly which C_code appeared at which
-  timepoint, what full Python snippet it maps to, and what condition it
-  claims to be. Saves a readable text file for manual inspection.
-
-KEY FIX FROM PREVIOUS VERSION:
-  Previous version parsed only one stimulus list file and got 49 snippets,
-  missing item_ids 28-61. This version loads ALL FOUR list files, combines
-  them into one ordered index, and looks up snippets by item_id correctly.
-
-USAGE:
-  python 00_verify_stimulus_trigger_mapping.py --subjects sub-001
-  python 00_verify_stimulus_trigger_mapping.py --subjects sub-001 sub-002
-  python 00_verify_stimulus_trigger_mapping.py --subjects sub-001 --c-code 132
-  python 00_verify_stimulus_trigger_mapping.py --subjects sub-001 --first-n 20
-"""
 
 from __future__ import annotations
 

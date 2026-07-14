@@ -1,29 +1,3 @@
-#!/usr/bin/env python3
-"""
-10_missing_stats_rows_lm.py
-
-Computes the two statistics missing from the manuscript's statistical
-table:
-
-  Row l — Average-reference P600 comparison (syntactic vs well-formed),
-          full paired t-test: t, p, Cohen's d, 95% CI.
-          (Previously only had the two group means, not a real test.)
-
-  Row m — Fz/Cz/Pz-only replication (syntactic vs well-formed, P600
-          window), 95% CI only. t, p, d were already computed by
-          06_averaged_erp_analysis.py; this reads that saved table
-          and adds the missing CI.
-
-INPUT:
-  outputs/averaged_erp/averaged_erp_table.csv   (from Script 06, for row m)
-  data/<subject>/eeg/*.set + outputs/labeled/    (raw EEG, for row l)
-
-OUTPUT:
-  outputs/missing_stats/rows_l_m.txt
-
-USAGE:
-  python 10_missing_stats_rows_lm.py
-"""
 
 from __future__ import annotations
 

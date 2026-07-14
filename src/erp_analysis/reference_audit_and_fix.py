@@ -1,25 +1,4 @@
-#!/usr/bin/env python3
-"""
-reference_audit_and_fix.py  (FIXED)
 
-REFERENCE AUDIT AND ERP COMPARISON
-=====================================
-Checks what reference is currently stored in your .set files, then
-compares ERP results under "as-is" vs "average" reference (and mastoid,
-if mastoid channels exist in the montage -- they do not in this dataset).
-
-FIXES APPLIED:
-  - BASE_DIR now correctly resolves two levels up (was one level short).
-  - --all-subjects now runs on the FULL PASS list (54 subjects) instead
-    of only the first 5.
-  - Added --subjects to target a specific custom list (e.g. just the
-    23 Novice subjects) without writing a separate script.
-
-USAGE:
-  python 08_reference_audit_and_fix.py --subject sub-001
-  python 08_reference_audit_and_fix.py --all-subjects
-  python 08_reference_audit_and_fix.py --subjects sub-001 sub-004 sub-009 ...
-"""
 
 from __future__ import annotations
 

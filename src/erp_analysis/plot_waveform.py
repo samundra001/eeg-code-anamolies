@@ -1,25 +1,4 @@
-#!/usr/bin/env python3
-"""
-generate_erp_waveform_figure.py
 
-Generates the fig:erp_waveforms figure referenced in Methods/Results:
-grand-average ERP waveforms (well-formed vs semantic vs syntactic) at
-the predefined LAN cluster (Fz/FC1/FC2/Cz) and P600 cluster
-(Cz/CP1/CP2/Pz), across the full 54-subject sample.
-
-INPUT:
-  outputs/averaged_erp/grand_average_waveforms.csv  (from Script 06)
-
-OUTPUT:
-  outputs/figures/erp_waveforms.png
-
-If grand_average_waveforms.csv does not have the Fz/FC1/FC2/Cz and
-Cz/CP1/CP2/Pz columns (Script 06 as originally shown used Fz/Cz/Pz
-only), this script recomputes directly from raw data instead.
-
-USAGE:
-  python generate_erp_waveform_figure.py
-"""
 
 from __future__ import annotations
 

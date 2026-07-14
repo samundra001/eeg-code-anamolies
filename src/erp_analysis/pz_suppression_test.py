@@ -1,41 +1,4 @@
-#!/usr/bin/env python3
-"""
 
-Pz SUPPRESSION TEST
-=====================
-Tests whether the reversed P600 finding reflects genuine suppression of
-a baseline posterior positivity at Pz, rather than an enhanced/inverted
-violation response.
-
-MANUSCRIPT FRAMING (Section 3.1.3):
-  "A secondary analysis at the posterior Pz electrode showed that
-   syntactic violations suppressed a baseline posterior positivity
-   rather than enhancing a violation-specific P600. Well-formed code
-   produced a larger late posterior positivity than syntactic
-   violations (delta = +1.44uV, t(53) = +2.42, p = 0.019, d = +0.33).
-   The equivalent comparison for semantic violations was not
-   significant (delta = +0.66uV, t(53) = +0.89, p = 0.377, d = +0.12)."
-
-WHAT THIS SCRIPT DOES:
-  For all 54 PASS subjects, at Pz only, 500-800ms:
-    1. Averages 40 trials per condition -> one ERP waveform per condition
-    2. Extracts mean amplitude at Pz in the P600 window
-    3. Tests well_formed - syntactically_invalid   (expect: wf > syn, suppression)
-    4. Tests well_formed - semantically_implausible (expect: near zero)
-
-OPTIONAL EXTENSION (--expertise):
-  Repeats the same two tests separately within Expert and Novice
-  subgroups, to check whether posterior suppression is expertise-
-  dependent (motivated by a novice-specific P600-window semantic
-  effect found in the expertise-stratified ERP analysis).
-
-OUTPUT:
-  outputs/pz_suppression/pz_suppression_results.txt
-
-USAGE:
-  python 09_pz_suppression_test.py
-  python 09_pz_suppression_test.py --expertise
-"""
 
 from __future__ import annotations
 

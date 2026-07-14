@@ -1,25 +1,4 @@
-#!/usr/bin/env python3
-"""
-20_topographic_lan_map_v2.py  (subject-level exclusion added)
 
-Adds a stricter criterion on top of trial-level rejection: any subject
-losing more than MAX_REJECT_FRACTION of their trials to the +-150uV
-threshold is excluded entirely from the grand average, rather than
-being kept with a reduced, still-noisy trial pool.
-
-This targets subjects like sub-057 (55/80 trials rejected, 69%) and
-sub-060 (40/80, 50%) identified in the previous run's rejection log,
-which passed the original ±150uV/±30uV checks individually but likely
-still contributed noisy averages.
-
-Output:
-    outputs/topography/lan_topo_300_500ms_v2.png
-    outputs/topography/lan_topo_timeseries_v2.png
-    outputs/topography/lan_timecourse_left_vs_right_v2.png
-    outputs/topography/lan_effect_summary_v2.csv
-    outputs/topography/rejected_subjects_log_v2.txt
-    outputs/topography/excluded_subjects_v2.txt
-"""
 
 import numpy as np
 import pandas as pd

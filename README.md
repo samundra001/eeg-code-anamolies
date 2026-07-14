@@ -119,7 +119,7 @@ p=1.80×10⁻⁷) — see `eegnet_tuning.py`.
   retraining of a deep network was not computationally feasible. Do not
   compare EEGNet's p-value directly in strength to the linear models' p-values.
 - **EEGNet's `EXPERTISE_MAP`** is loaded at runtime from `participants.tsv`
-  (see `13_eegnet_advanced.py`) — verify the printed Expert/Novice counts
+  (see `eegnet_advanced.py`) — verify the printed Expert/Novice counts
   match 31/23 (or the appropriate subset) before trusting any
   expertise-stratified output from that script.
 

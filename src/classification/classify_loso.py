@@ -1,20 +1,4 @@
-#!/usr/bin/env python3
-"""
-07_classify_loso.py — 3-class LOSO classification, 10 extended ERP features.
 
-Features (in order):
-  0 early_mean  1 n400_mean  2 n400_peak_amp  3 n400_peak_lat_ms
-  4 broad_n400_mean  5 p600_mean  6 p600_peak_amp  7 p600_peak_lat_ms
-  8 lan_mean  9 right_frontal_mean
-
-Labels: 0=well_formed 1=semantically_implausible 2=syntactically_invalid
-
-Input:  outputs/features_extended/{X_features.npy, y_labels.npy, trial_metadata.csv}
-Output: outputs/classification_extended/{loso_results.txt, loso_per_subject.csv,
-        confusion_matrix.csv, feature_coefficients.csv, permutation_scores.npy}
-
-Usage: python 07_classify_loso.py [--no-permutation] [--features-dir ...]
-"""
 
 from __future__ import annotations
 

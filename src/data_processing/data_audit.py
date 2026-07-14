@@ -1,10 +1,4 @@
-"""
-Script 1: Data audit — aligns EEGLAB .set epochs with BIDS events.tsv.
-Decodes BioSemi trigger strings, matches epochs to events.tsv rows,
-outputs an epoch-level audit table for Script 2.
 
-
-"""
 from __future__ import annotations
 
 import argparse

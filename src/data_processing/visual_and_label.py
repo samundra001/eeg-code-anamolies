@@ -1,36 +1,4 @@
-#!/usr/bin/env python3
-"""
-03_visualize_and_label.py
 
-SCRIPT 3 OF 3 — VISUALIZE AND LABEL
-=====================================
-No MNE. No EEG signal. Pure pandas + matplotlib.
-
-PURPOSE:
-  Apply the verified codebook to the trial flow table, produce the final
-  labeled trial table that feeds directly into EEGNet, and generate seven
-  diagnostic figures to visually confirm the pipeline is correct before
-  any model training begins.
-
-INPUTS:
-  outputs/triplets/<subject>/<subject>_trial_flow_table.csv
-  configs/verified_codebook.json
-
-OUTPUTS:
-  labeled/<subject>_labeled_trial_table.csv   <- PRIMARY output for EEGNet
-  labeled/<subject>_label_sanity_report.txt   <- label QC counts
-  figures/<subject>_fig1_condition_balance.png
-  figures/<subject>_fig2_trial_timeline.png
-  figures/<subject>_fig3_timing_gaps.png
-  figures/<subject>_fig4_ccode_scatter.png
-  figures/<subject>_fig5_class_imbalance.png
-  figures/<subject>_fig6_manipulation_split.png
-  figures/<subject>_fig7_epoch2id_coverage.png
-
-USAGE:
-  python 03_visualize_and_label.py --subject sub-001
-  python 03_visualize_and_label.py --subject sub-001 --strict
-"""
 
 from __future__ import annotations
 

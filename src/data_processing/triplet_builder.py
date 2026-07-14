@@ -1,9 +1,4 @@
-"""
-USAGE:
-  python 02_triplet_builder.py --subject sub-001
-  python 02_triplet_builder.py --subject sub-001 --strict-qc
 
-"""
 
 
 from __future__ import annotations

@@ -1,15 +1,6 @@
 #!/usr/bin/env python3
 """
 
-Feature ranking is done PER FOLD, from training-fold coefficients only —
-never from the full dataset — so the held-out subject never influences
-which features get selected for that fold. This is what makes a fair
-top-k comparison possible; ranking on the whole dataset first would leak
-test-subject information into feature selection.
-
-Input:  outputs/features_extended/{X_features.npy, y_labels.npy, trial_metadata.csv}
-Output: outputs/feature_subset_comparison/{results.txt, per_subject.csv}
-
 Usage: python feature_comp.py [--no-permutation] [--n-permutations 1000]
 """
 

@@ -1,26 +1,4 @@
-#!/usr/bin/env python3
-"""
-21_temporal_dynamics_expertise_v2.py
 
-Same analysis as 21_temporal_dynamics_expertise.py (peak latency of the
-syntactic LAN effect by expertise group), but applies the same subject-
-level exclusion criterion used in 20_topographic_lan_map_v2.py: any
-subject losing more than 15% of trials to a +-150uV rejection threshold
-is excluded entirely, rather than including all subjects unfiltered.
-
-This is a SEPARATE, ADDITIONAL check -- it does not modify, overwrite,
-or invalidate the original n=54 run. Output files use a "_v2" suffix
-specifically so the original results remain untouched for comparison.
-
-Produces:
-  outputs/topography/temporal_dynamics_expert_vs_novice_v2.png
-  outputs/topography/temporal_dynamics_summary_v2.csv
-  outputs/topography/temporal_dynamics_excluded_v2.txt
-
-Run:
-    conda activate mne_stable
-    python src/21_temporal_dynamics_expertise_v2.py
-"""
 
 import numpy as np
 import pandas as pd

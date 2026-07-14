@@ -1,21 +1,4 @@
-#!/usr/bin/env python3
-"""
-22_cluster_permutation_expertise.py
-─────────────────────────────────────
-Cluster permutation test: Expert vs Novice LAN amplitude
-over the full time course.
 
-Answers: Is there a time window where experts and novices
-genuinely differ in syntactic LAN amplitude?
-
-Output:
-  outputs/topography/cluster_permutation_results.txt
-  outputs/topography/cluster_permutation_plot.png
-
-Run:
-    conda activate mne_stable
-    python src/22_cluster_permutation_expertise.py
-"""
 
 import numpy as np
 import pandas as pd

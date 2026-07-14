@@ -1,66 +1,7 @@
 #!/usr/bin/env python3
 """
-06_averaged_erp_analysis.py
-
-AVERAGED ERP ANALYSIS — REPLICATING THE PAPER'S APPROACH
-==========================================================
-Instead of single-trial classification, this script averages trials
-per condition per subject (like the paper did) to produce stable ERP
-estimates, then tests whether conditions differ statistically.
-
-THE KEY INSIGHT:
-  Single-trial EEG is dominated by noise. The paper (Kuo & Prat, 2024)
-  averaged 45 subjects × 40 trials = 1800 observations and ran mixed
-  models to find b = -1.71μV for semantic violations. That effect is
-  completely invisible at the single-trial level (our single-trial result:
-  0.05μV difference, barely above chance at 35.6%).
-
-  Averaging 40 trials per condition per subject reduces noise by √40 ≈ 6×.
-  The same underlying neural effect that was buried in single-trial noise
-  becomes measurable after averaging.
-
-WHAT THIS SCRIPT DOES:
-  For each of the 54 PASS subjects and each of the 3 conditions:
-    1. Selects the C-event epochs for that condition
-    2. Averages their EEG signal across trials → one clean ERP waveform
-    3. Extracts mean amplitude in the N400 window (300-500ms)
-    4. Extracts mean amplitude in the P600 window (500-800ms)
-
-  Produces a 162-row table (54 subjects × 3 conditions) with one
-  amplitude value per cell — directly comparable to the paper's design.
-
-  Then runs:
-    - Paired t-tests: semantic vs well-formed (N400 test)
-                      syntactic vs well-formed (P600 test)
-    - One-way repeated-measures ANOVA across all 3 conditions
-    - Effect sizes (Cohen's d)
-
-WHY THIS MATTERS:
-  If the paper's effect replicates in your data, that validates your
-  entire pipeline — the labels are correct, the epoch timing is correct,
-  and the ERP is real. This is the strongest possible sanity check.
-
-  If it doesn't replicate, you have either a label problem, an epoch
-  timing problem, or the re-analysis dataset behaves differently from
-  the original.
-
-INPUT:
-  Same .set files and labeled_trial_table.csv files used by the
-  feature extraction scripts.
-
-OUTPUT:
-  outputs/averaged_erp/
-    averaged_erp_table.csv        54×3 table of mean amplitudes
-    erp_statistics.txt            t-tests, ANOVA, effect sizes
-    grand_average_waveforms.csv   time × condition waveforms for plotting
-
-LABEL MAPPING:
-  0 = well_formed
-  1 = semantically_implausible
-  2 = syntactically_invalid
-
 USAGE:
-  python 06_averaged_erp_analysis.py
+  python averaged_erp_analysis.py
 
 REQUIREMENTS:
   pip install mne numpy pandas scipy

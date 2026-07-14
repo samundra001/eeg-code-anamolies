@@ -1,30 +1,4 @@
-#!/usr/bin/env python3
-"""
-07_expertise_analysis_erp_only.py
 
-EXPERTISE STRATIFICATION ANALYSIS — ERP ONLY
-================================================
-Splits the 54 PASS subjects into Expert (n=31) and Novice (n=23)
-based on participants.tsv, then runs the averaged ERP comparison
-(Expert vs Novice) at N400/P600 clusters.
-
-This version has NO dependency on 04_feature_extraction_extended.py --
-it reads raw .set files directly per subject, same as
-06_averaged_erp_analysis.py, just split by expertise group.
-
-Classification (LOSO) is NOT included here. Run the full
-07_expertise_analysis.py separately once X_features.npy exists if
-you want the expertise-stratified classification comparison too.
-
-OUTPUT:
-  outputs/expertise_analysis/expertise_erp_comparison.txt
-
-USAGE:
-  python 07_expertise_analysis_erp_only.py
-
-REQUIREMENTS:
-  pip install numpy pandas scipy mne
-"""
 
 from __future__ import annotations
 

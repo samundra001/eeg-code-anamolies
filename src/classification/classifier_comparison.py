@@ -1,18 +1,4 @@
-#!/usr/bin/env python3
-"""
-17_classifier_comparison.py — binary LOSO, 5 classifiers, 10 features.
 
-Binary problem: syntactically_invalid vs well_formed (chance=50%).
-Confirms whether the ~53% ceiling is signal-driven (classifiers converge)
-or classifier-choice-driven (large spread).
-
-Input:  outputs/features_extended/{X_features.npy, y_labels.npy, trial_metadata.csv}
-        (same 10-feature file used by 06/07/11 — filtered to binary here)
-Output: outputs/classifier_comparison/{classifier_comparison_results.txt,
-        classifier_comparison_per_subject.csv}
-
-Usage: python 17_classifier_comparison.py
-"""
 
 from __future__ import annotations
 import warnings
