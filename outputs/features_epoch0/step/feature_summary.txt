@@ -1,0 +1,44 @@
+========================================================================
+SINGLE-TRIAL FEATURES AT THE CRITICAL WORD (epoch0)
+========================================================================
+
+Participant set     : step
+Subjects processed  : 45   failed/skipped: 0
+Trials              : 5062   features per trial: 13
+Electrodes          : Fz, Cz, Pz
+Windows             : early (0.1, 0.3), N400 (0.3, 0.5), P600 (0.5, 0.8) s
+
+Expertise           : {'Expert': 27, 'Novice': 18}
+
+------------------------------------------------------------------------
+TRIAL COUNTS
+------------------------------------------------------------------------
+  well_formed                  label=0  n=1677
+  semantically_implausible     label=1  n=1692
+  syntactically_invalid        label=2  n=1693
+
+------------------------------------------------------------------------
+FEATURE MEANS BY CONDITION (all trials pooled)
+------------------------------------------------------------------------
+  early_mean         wf=  +0.909  sem=  +1.251  syn=  +1.131 uV
+  n400_mean          wf=  +0.183  sem=  -1.709  syn=  +1.331 uV
+  n400_peak_amp      wf= -11.103  sem= -13.222  syn=  -9.943 uV
+  n400_peak_lat_ms   wf=+405.407  sem=+406.289  syn=+396.354 ms
+  p600_mean          wf=  +0.338  sem=  +0.395  syn=  +3.797 uV
+  p600_peak_amp      wf= +13.396  sem= +13.667  syn= +16.990 uV
+  p600_peak_lat_ms   wf=+644.978  sem=+649.259  syn=+650.219 ms
+  n400_Fz            wf=  -0.912  sem=  -2.131  syn=  +0.789 uV
+  n400_Cz            wf=  +0.027  sem=  -2.404  syn=  +1.060 uV
+  n400_Pz            wf=  +1.433  sem=  -0.591  syn=  +2.143 uV
+  p600_Fz            wf=  -0.246  sem=  -0.903  syn=  +2.596 uV
+  p600_Cz            wf=  +0.338  sem=  -0.084  syn=  +3.706 uV
+  p600_Pz            wf=  +0.922  sem=  +2.172  syn=  +5.088 uV
+
+------------------------------------------------------------------------
+DIRECTION CHECKS (should match the ERP analysis)
+------------------------------------------------------------------------
+  N400: sem < wf ?  YES   (sem - wf = -1.89 uV)
+  P600: syn > wf ?  YES   (syn - wf = +3.46 uV)
+  Pooled-trial differences can differ slightly from the subject-average
+  ERP results (-1.86 / +3.44 uV) because subjects contribute unequal trials.
+========================================================================

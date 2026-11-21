@@ -1,0 +1,55 @@
+========================================================================
+LOSO DECODING AT THE CRITICAL WORD (epoch0) — well-formed vs syntactic
+========================================================================
+
+Participant set : step
+Classifier      : logistic regression, class-balanced; scaler fit on training subjects
+Features (12)   : n400_mean, n400_peak_amp, n400_peak_lat_ms, p600_mean, p600_peak_amp, p600_peak_lat_ms, n400_Fz, n400_Cz, n400_Pz, p600_Fz, p600_Cz, p600_Pz
+Trials / folds  : 3370 / 45
+Chance          : 50.0%
+
+------------------------------------------------------------------------
+PRIMARY RESULT
+------------------------------------------------------------------------
+  Mean balanced accuracy : 59.41%  (SD across subjects 7.44%)
+  95% CI (t, across folds): [57.17%, 61.64%]
+  Above chance           : +9.41 percentage points
+  Subjects above chance  : 40/45
+  Permutation p          : 0.0010  (1000 within-subject shuffles)
+  Null mean / 95th pct   : 50.00% / 51.70%
+
+------------------------------------------------------------------------
+PER-CONDITION RESULTS (pooled predictions)
+------------------------------------------------------------------------
+  well_formed                  precision 0.589  recall 0.609  F1 0.599  n=1677
+  syntactically_invalid        precision 0.599  recall 0.578  F1 0.589  n=1693
+
+  Confusion matrix (rows = true, cols = predicted):
+                                  well_for    syntacti
+  well_formed                         1022         655
+  syntactically_invalid                714         979
+
+------------------------------------------------------------------------
+FEATURE IMPORTANCE (mean |coefficient| across folds, standardized)
+------------------------------------------------------------------------
+  p600_Pz            0.7200   toward_syn=+0.720
+  n400_Pz            0.6169   toward_syn=-0.617
+  n400_Fz            0.3537   toward_syn=+0.354
+  p600_Fz            0.3283   toward_syn=-0.328
+  p600_peak_amp      0.1240   toward_syn=+0.124
+  p600_mean          0.1226   toward_syn=+0.123
+  n400_mean          0.0941   toward_syn=-0.094
+  n400_peak_lat_ms   0.0779   toward_syn=-0.078
+  p600_Cz            0.0525   toward_syn=-0.053
+  p600_peak_lat_ms   0.0079   toward_syn=+0.008
+  n400_peak_amp      0.0079   toward_syn=+0.008
+  n400_Cz            0.0032   toward_syn=-0.003
+
+------------------------------------------------------------------------
+BY EXPERTISE (descriptive; same LOSO folds)
+------------------------------------------------------------------------
+  Experts (n=27) : 61.53%   above chance 25/27
+  Novices (n=18) : 56.23%   above chance 15/18
+  Welch t = 2.54, p = 0.0149
+
+========================================================================

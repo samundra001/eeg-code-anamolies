@@ -1,0 +1,16 @@
+========================================================================
+EEGNET (simple) — task: sem
+========================================================================
+Input        : 32 scalp channels x 232 samples (-100 to 800 ms)
+Tuning       : 10 participants, 8 random configs
+Best config  : {'lr': 0.0005, 'dropout': 0.5, 'F1': 16, 'kern': 64, 'patience': 20}
+Evaluated on : 35 participants (not used for tuning)
+Chance       : 50.0%
+
+  Mean balanced accuracy : 59.10%
+  95% CI (across folds)  : [56.30%, 61.90%]
+  Above chance           : 30/35 participants
+  t-test vs chance       : one-sided p = 7.05e-08
+  Binomial test (pooled) : 1550/2620 correct, one-sided p = 3.17e-21
+  Experts 61.27% (n=21) vs Novices 55.85% (n=14): Welch t = 2.03, p = 0.0518
+========================================================================

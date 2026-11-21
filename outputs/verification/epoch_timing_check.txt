@@ -1,0 +1,48 @@
+============================================================================
+EPOCH TIMING CHECK
+============================================================================
+
+Epoch geometry (read from sub-001_task-PY_eeg.set):
+  n_times = 334 samples, pre-stimulus = 26 samples (101.6 ms), sfreq = 256 Hz
+  n_times / sfreq = 1.3046875 s
+  -> equals the reported 'B-to-C interval' of 1.3046875 s: True
+
+Participants analysed: 54
+
+Check 2, is events.tsv 'onset' just sample / sfreq?
+  largest |onset - sample/sfreq| over all participants = 0.000000000 s
+  -> if ~0, 'onset' is a position in the concatenated epochs, not elapsed recording time
+
+Check 3, time-locking trigger of each epoch (relative sample 0):
+  epochs with exactly one trigger at relative sample 0: 25920 of 25920
+  spacing between consecutive time-locking triggers (samples), unique values: [334]
+  -> if the only value is 334, consecutive epochs are exactly one epoch length apart, so that spacing carries no information about presentation timing
+
+Check 4, REAL timing: secondary triggers inside each epoch, relative to that epoch's zero trigger.
+  pos = epoch's position within the trial (0, 1, 2); zero_code = trigger at time zero; code = the secondary trigger.
+ pos  zero_code  code    n  mean_ms  sd_ms  min_ms  max_ms
+   0        110   111 1080    899.7    1.8   898.4   902.3
+   0        115   116 1080    899.6    1.8   898.4   902.3
+   0        130   131 2160    899.6    1.8   898.4   902.3
+   0        220   221 1080    899.6    1.8   898.4   902.3
+   0        225   226 1080    899.7    1.8   898.4   902.3
+   0        240   241 1080    899.6    1.8   898.4   902.3
+   0        245   246 1080    899.7    1.9   898.4   914.1
+   1        111   112 1080    899.7    1.8   898.4   902.3
+   1        116   117 1080    899.5    1.8   898.4   902.3
+   1        131   132 2160    899.7    1.8   898.4   902.3
+   1        221   222 1080    899.8    1.8   898.4   902.3
+   1        226   227 1080    899.6    1.8   898.4   902.3
+   1        241   242 1080    899.6    1.8   898.4   902.3
+   1        246   247 1080    899.6    1.8   898.4   902.3
+
+Distribution of offsets in samples (all participants):
+rel
+230    11915
+231     5364
+234        1
+
+HOW TO READ CHECK 4
+  Offsets near 230 samples (~900 ms) match one item period (700 ms display + 200 ms ISI).
+  A constant offset across conditions and trials means the triggers are spaced one fixed step apart. Whether the trigger at time zero marks the critical token still has to be confirmed in PYerp2.sce / the Methods.
+============================================================================

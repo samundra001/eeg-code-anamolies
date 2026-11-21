@@ -1,0 +1,57 @@
+========================================================================
+LOSO DECODING AT THE CRITICAL WORD (epoch0) — well-formed vs semantic vs syntactic
+========================================================================
+
+Participant set : step
+Classifier      : logistic regression, class-balanced; scaler fit on training subjects
+Features (12)   : n400_mean, n400_peak_amp, n400_peak_lat_ms, p600_mean, p600_peak_amp, p600_peak_lat_ms, n400_Fz, n400_Cz, n400_Pz, p600_Fz, p600_Cz, p600_Pz
+Trials / folds  : 5062 / 45
+Chance          : 33.3%
+
+------------------------------------------------------------------------
+PRIMARY RESULT
+------------------------------------------------------------------------
+  Mean balanced accuracy : 42.33%  (SD across subjects 6.44%)
+  95% CI (t, across folds): [40.39%, 44.26%]
+  Above chance           : +8.99 percentage points
+  Subjects above chance  : 40/45
+  Permutation p          : 0.0010  (1000 within-subject shuffles)
+  Null mean / 95th pct   : 33.30% / 34.60%
+
+------------------------------------------------------------------------
+PER-CONDITION RESULTS (pooled predictions)
+------------------------------------------------------------------------
+  well_formed                  precision 0.431  recall 0.488  F1 0.457  n=1677
+  semantically_implausible     precision 0.417  recall 0.395  F1 0.406  n=1692
+  syntactically_invalid        precision 0.420  recall 0.387  F1 0.403  n=1693
+
+  Confusion matrix (rows = true, cols = predicted):
+                                  well_for    semantic    syntacti
+  well_formed                          818         426         433
+  semantically_implausible             552         668         472
+  syntactically_invalid                530         508         655
+
+------------------------------------------------------------------------
+FEATURE IMPORTANCE (mean |coefficient| across folds, standardized)
+------------------------------------------------------------------------
+  p600_Pz            0.3220   wel=-0.483  sem=+0.263  syn=+0.220
+  n400_Pz            0.2688   wel=+0.403  sem=-0.175  syn=-0.228
+  n400_Fz            0.1869   wel=-0.280  sem=+0.226  syn=+0.054
+  p600_Fz            0.1749   wel=+0.262  sem=-0.206  syn=-0.057
+  n400_Cz            0.1187   wel=+0.076  sem=-0.178  syn=+0.103
+  p600_peak_amp      0.0517   wel=-0.078  sem=+0.025  syn=+0.053
+  n400_mean          0.0474   wel=+0.071  sem=-0.043  syn=-0.028
+  p600_mean          0.0468   wel=-0.070  sem=+0.021  syn=+0.049
+  n400_peak_lat_ms   0.0463   wel=+0.011  sem=+0.059  syn=-0.069
+  n400_peak_amp      0.0409   wel=+0.017  sem=-0.061  syn=+0.044
+  p600_Cz            0.0217   wel=+0.032  sem=-0.000  syn=-0.032
+  p600_peak_lat_ms   0.0087   wel=+0.002  sem=-0.013  syn=+0.011
+
+------------------------------------------------------------------------
+BY EXPERTISE (descriptive; same LOSO folds)
+------------------------------------------------------------------------
+  Experts (n=27) : 43.16%   above chance 25/27
+  Novices (n=18) : 41.08%   above chance 15/18
+  Welch t = 1.01, p = 0.3186
+
+========================================================================

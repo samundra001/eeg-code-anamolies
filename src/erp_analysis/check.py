@@ -1,66 +1,140 @@
+#!/usr/bin/env python
+"""
+verify_critical_word.py
 
+Confirms, from the stimulus files alone, that trigger codes ending in 0 mark the
+critical word. The lists are read exactly as the presentation script
+(PYerp2.sce) reads them, five lines per trial:
 
+    line 1  number of words shown        (tNWords)
+    line 2  position of the critical word (tPoCW)
+    line 3  prelude (global variable line)
+    line 4  code line, split on single spaces, shown one word at a time
+    line 5  port code; the critical word gets this code (x0), the next word x1,
+            the word after that x2
+
+Three checks:
+  1. Each code line has exactly "number of words" tokens.
+  2. The four list versions of each item (same item, different condition)
+     first differ at the critical-word position. If the critical-word position
+     is right, the place where the conditions start to differ must be exactly
+     that word.
+  3. Prints the critical word for a few items per condition, marked with
+     >>> <<<, so you can see it with your own eyes.
+
+Run in mne_stable:
+    python verify_critical_word.py
+"""
+
+from collections import defaultdict
 from pathlib import Path
 
-BASE_DIR = Path("/project/srnepal/eeg-code-anamolies")
-OUT_DIR  = BASE_DIR / "outputs" / "topography"
+STIM_DIR = Path("/project/srnepal/eeg-code-anamolies/data/stimuli")
+FILES = [STIM_DIR / f"Stimuli_v4_List{i}.txt" for i in range(1, 5)]
 
-EXPERTISE_MAP = {
-    "sub-001":"Novice","sub-002":"Novice","sub-003":"Novice","sub-004":"Novice",
-    "sub-005":"Novice","sub-006":"Novice","sub-007":"Novice","sub-008":"Expert",
-    "sub-009":"Novice","sub-010":"Novice","sub-011":"Expert","sub-012":"Expert",
-    "sub-013":"Expert","sub-014":"Novice","sub-015":"Expert","sub-016":"Expert",
-    "sub-017":"Expert","sub-018":"Novice","sub-019":"Novice","sub-020":"Novice",
-    "sub-021":"Expert","sub-022":"Novice","sub-023":"Expert","sub-024":"Expert",
-    "sub-025":"Expert","sub-026":"Expert","sub-027":"Expert","sub-028":"Expert",
-    "sub-029":"Expert","sub-030":"Expert","sub-031":"Expert","sub-032":"Expert",
-    "sub-033":"Expert","sub-034":"Expert","sub-035":"Expert","sub-036":"Novice",
-    "sub-037":"Novice","sub-038":"Novice","sub-039":"Expert","sub-040":"Expert",
-    "sub-041":"Expert","sub-042":"Expert","sub-043":"Novice","sub-044":"Novice",
-    "sub-045":"Expert","sub-046":"Expert","sub-047":"Expert","sub-048":"Expert",
-    "sub-049":"Novice","sub-050":"Expert","sub-051":"Expert","sub-052":"Novice",
-    "sub-053":"Expert","sub-054":"Novice","sub-055":"Expert","sub-056":"Novice",
-    "sub-057":"Expert","sub-058":"Expert","sub-059":"Novice","sub-060":"Novice",
-    "sub-061":"Expert",
+CONDITION = {
+    110: "well-formed (variable)", 115: "well-formed (keyword)",
+    130: "semantic",
+    220: "syntactic (variable)", 225: "syntactic (keyword)",
+    240: "doubly (variable)", 245: "doubly (keyword)",
+    101: "practice", 201: "practice",
 }
+EXAMPLES_PER_CONDITION = 3
 
-log_path = OUT_DIR / "temporal_dynamics_excluded_v2.txt"
-if not log_path.exists():
-    print(f"ERROR: {log_path} not found. Run 21_temporal_dynamics_expertise_v2.py first.")
-    raise SystemExit(1)
 
-lines = log_path.read_text().splitlines()
-excluded_experts = []
-excluded_novices = []
+def read_blocks(path):
+    lines = [l.rstrip("\r\n") for l in open(path, encoding="utf-8", errors="replace")]
+    while lines and not lines[-1].strip():
+        lines.pop()
+    if len(lines) % 5:
+        print(f"WARNING {path.name}: {len(lines)} lines is not a multiple of 5; "
+              f"blank lines inside the file would shift every block after them.")
+    blocks = []
+    for i in range(0, len(lines) - len(lines) % 5, 5):
+        n_words, pos, prelude, sentence, code = lines[i:i + 5]
+        blocks.append(dict(n_words=int(n_words.strip()), pos=int(pos.strip()),
+                           prelude=prelude, sentence=sentence,
+                           tokens=sentence.split(" "), code=int(code.strip())))
+    return blocks
 
-for line in lines:
-    sub = line.split(":")[0].strip()
-    grp = EXPERTISE_MAP.get(sub, "Unknown")
-    if grp == "Expert":
-        excluded_experts.append(sub)
-    elif grp == "Novice":
-        excluded_novices.append(sub)
 
-print(f"Total excluded: {len(lines)}")
-print(f"  Excluded Experts: {len(excluded_experts)}  -> {excluded_experts}")
-print(f"  Excluded Novices: {len(excluded_novices)}  -> {excluded_novices}")
-print()
-print(f"Original novice n = 23, excluded {len(excluded_novices)} -> remaining {23 - len(excluded_novices)}")
-print(f"Original expert n = 31, excluded {len(excluded_experts)} -> remaining {31 - len(excluded_experts)}")
-print()
-frac_novice_excluded = len(excluded_novices) / 23
-frac_expert_excluded = len(excluded_experts) / 31
-print(f"Fraction of novice group excluded: {frac_novice_excluded:.1%}")
-print(f"Fraction of expert group excluded: {frac_expert_excluded:.1%}")
+def show(block):
+    toks = list(block["tokens"])
+    p = block["pos"] - 1
+    if 0 <= p < len(toks):
+        toks[p] = f">>>{toks[p]}<<<"
+    return " ".join(toks)
 
-if frac_novice_excluded > frac_expert_excluded * 1.5:
-    print("\n-> Novices were excluded at a disproportionately higher rate than experts.")
-    print("   This alone could explain the amplitude drop: if noisier novice")
-    print("   subjects happened to also show LARGER (compensatory or artifactual)")
-    print("   negative deflections, removing them would shrink the group average.")
-    print("   Recommend: report both n=23 and n=18 novice results with this caveat.")
-else:
-    print("\n-> Exclusion rate was roughly proportional between groups.")
-    print("   The amplitude drop is less likely to be a simple selection artifact")
-    print("   and more likely reflects genuine sensitivity of the novice estimate")
-    print("   to a small, noisy subsample.")
+
+def main():
+    lists = []
+    for f in FILES:
+        if not f.exists():
+            raise SystemExit(f"Missing stimulus file: {f}")
+        lists.append(read_blocks(f))
+        print(f"{f.name}: {len(lists[-1])} trials")
+    n_items = min(len(b) for b in lists)
+    print()
+
+    # Check 1: token count matches the declared number of words
+    bad_count = [(li + 1, i + 1, b) for li, blocks in enumerate(lists)
+                 for i, b in enumerate(blocks) if len(b["tokens"]) != b["n_words"]]
+    print("CHECK 1  code line has exactly 'number of words' tokens")
+    print(f"  mismatches: {len(bad_count)} of {sum(len(b) for b in lists)} trials")
+    for li, i, b in bad_count[:5]:
+        print(f"    List{li} trial {i}: declared {b['n_words']}, found {len(b['tokens'])}: {b['sentence']}")
+    print()
+
+    # Check 2: across lists, versions of an item first differ at the critical word
+    aligned = match = differ_none = 0
+    misses = []
+    for i in range(n_items):
+        versions = [blocks[i] for blocks in lists]
+        if len({v["prelude"] for v in versions}) != 1:
+            continue  # items not aligned by position across lists; skip
+        aligned += 1
+        max_len = max(len(v["tokens"]) for v in versions)
+        first_diff = next((k + 1 for k in range(max_len)
+                           if len({v["tokens"][k] if k < len(v["tokens"]) else None
+                                   for v in versions}) > 1), None)
+        if first_diff is None:
+            differ_none += 1
+            continue
+        if all(v["pos"] == first_diff for v in versions):
+            match += 1
+        else:
+            misses.append((i + 1, first_diff, versions))
+    print("CHECK 2  across the four lists, item versions first differ at the critical word")
+    print(f"  items aligned across lists (same prelude): {aligned} of {n_items}")
+    print(f"  first difference == critical-word position: {match}")
+    print(f"  first difference elsewhere: {len(misses)}")
+    print(f"  identical in all lists (no difference found): {differ_none}")
+    for item, fd, versions in misses[:5]:
+        print(f"    item {item}: first difference at word {fd}, "
+              f"declared critical positions {[v['pos'] for v in versions]}")
+        for v in versions:
+            print(f"       [{v['code']}] {show(v)}")
+    if aligned == 0:
+        print("  NOTE: items are not in the same order across lists, so this check could not run.")
+    print()
+
+    # Check 3: eyeball the critical word per condition
+    print("CHECK 3  critical word per condition (marked >>> <<<)")
+    seen = defaultdict(int)
+    for blocks in lists:
+        for b in blocks:
+            name = CONDITION.get(b["code"], f"code {b['code']}")
+            if seen[name] < EXAMPLES_PER_CONDITION:
+                print(f"  {b['code']}  {name:<24} {show(b)}")
+                seen[name] += 1
+    print()
+    print("HOW TO READ")
+    print("  Check 1 at 0 mismatches and Check 2 matching nearly every aligned item mean the")
+    print("  critical-word position is right, so trigger x0 marks the critical word.")
+    print("  In Check 3, the marked word should be the broken token for syntactic trials")
+    print("  (e.g. a quoted string or a replaced keyword) and the implausible name for")
+    print("  semantic trials; for well-formed trials it is the same position, unchanged.")
+
+
+if __name__ == "__main__":
+    main()

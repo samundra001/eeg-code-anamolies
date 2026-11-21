@@ -1,0 +1,18 @@
+========================================================================
+EEGNET — task: syn — mode: nested
+========================================================================
+Input        : 32 scalp channels x 232 samples (-100 to 800 ms)
+Design       : nested: in every fold, 10 of the training participants pick the best of 8 configs
+Settings     : chosen per fold (see fold_results.csv)
+Evaluated on : 45 participants
+Chance       : 50.0%
+
+  Mean balanced accuracy : 60.42%
+  95% CI (across folds)  : [58.28%, 62.56%]
+  Above chance           : 40/45 participants
+  t-test vs chance       : one-sided p = 5.9e-13
+  Binomial test (pooled) : 2038/3370 correct, one-sided p = 1.78e-34
+  Experts 62.09% (n=27) vs Novices 57.91% (n=18): Welch t = 1.91, p = 0.0659
+  vs logistic regression, same 45 participants: EEGNet 60.42% vs LR 59.66%, paired t = 0.79, p = 0.4320
+  Settings chosen per fold: {'{"lr": 0.0005, "dropout": 0.25, "F1": 8, "kern": 64, "patience": 20}': 14, '{"lr": 0.0005, "dropout": 0.5, "F1": 16, "kern": 64, "patience": 20}': 13, '{"lr": 0.0005, "dropout": 0.25, "F1": 16, "kern": 64, "patience": 15}': 9, '{"lr": 0.001, "dropout": 0.5, "F1": 16, "kern": 32, "patience": 15}': 5, '{"lr": 0.0001, "dropout": 0.5, "F1": 8, "kern": 64, "patience": 15}': 2, '{"lr": 0.0001, "dropout": 0.25, "F1": 16, "kern": 32, "patience": 10}': 2}
+========================================================================

@@ -1,0 +1,29 @@
+============================================================================
+CLUSTER-BASED PERMUTATION TESTS AT THE CRITICAL WORD (epoch0)
+============================================================================
+Set: step   n = 45  (Experts 27, Novices 18)
+Signal: mean of Fz, Cz, Pz   Time: 0-800 ms   Permutations: 2000   Cluster-forming p < 0.05
+
+A1 semantic - well-formed
+     148-199  ms  positive mass=   +52.4  peak t=+4.82 at 168 ms  p=0.0560  n.s.
+     316-496  ms  negative mass=  -203.6  peak t=-6.63 at 395 ms  p=0.0035  SIGNIFICANT
+
+A2 syntactic - well-formed
+      94-125  ms  negative mass=   -21.5  peak t=-2.58 at 105 ms  p=0.2164  n.s.
+     156-188  ms  positive mass=   +25.5  peak t=+3.42 at 172 ms  p=0.1719  n.s.
+     270-289  ms  positive mass=   +13.1  peak t=+2.29 at 277 ms  p=0.3343  n.s.
+     328-363  ms  positive mass=   +22.0  peak t=+2.37 at 348 ms  p=0.2104  n.s.
+     438-797  ms  positive mass=  +460.7  peak t=+6.12 at 656 ms  p=0.0005  SIGNIFICANT
+
+B1 Expert vs Novice: syntactic - wf
+     324-504  ms  positive mass=  +137.0  peak t=+3.51 at 398 ms  p=0.0135  SIGNIFICANT
+     527-797  ms  positive mass=  +201.7  peak t=+3.58 at 637 ms  p=0.0045  SIGNIFICANT
+
+B2 Expert vs Novice: semantic - wf
+     430-438  ms  positive mass=    +6.3  peak t=+2.13 at 434 ms  p=0.5542  n.s.
+     516-539  ms  positive mass=   +14.7  peak t=+2.15 at 520 ms  p=0.3493  n.s.
+
+How to read: a significant negative cluster in A1 around 300-500 ms is the N400;
+a significant positive cluster in A2 around 500-800 ms is the P600. In B, a
+positive cluster means the effect is larger (more positive) in Experts.
+============================================================================

@@ -1,0 +1,81 @@
+======================================================================
+AVERAGED ERP ANALYSIS AT THE CRITICAL WORD (epoch0)
+======================================================================
+
+Participant set : all54
+Subjects        : 54
+Conditions      : well_formed, semantically_implausible, syntactically_invalid
+N400            : mean amplitude at ['Fz', 'Cz', 'Pz'], 300-500 ms after the critical word
+P600            : mean amplitude at ['Fz', 'Cz', 'Pz'], 500-800 ms after the critical word
+Baseline        : -100 to 0 ms
+Trials/condition: mean 26.2, min 4 (after artifact and item exclusion)
+
+----------------------------------------------------------------------
+DESCRIPTIVE STATISTICS (mean +/- SE across subjects, uV)
+----------------------------------------------------------------------
+  Condition                          N400       SE       P600       SE
+  well_formed                     +0.2438   0.3131    +0.4804   0.3330
+  semantically_implausible        -1.6263   0.4188    +0.8552   0.3604
+  syntactically_invalid           +0.4079   0.4654    +2.9983   0.4822
+
+----------------------------------------------------------------------
+N400 EFFECT: semantically_implausible vs well_formed
+Expected: semantic more negative than well-formed
+----------------------------------------------------------------------
+  Mean difference (sem - wf)  : -1.8701 uV
+  SE of difference           : 0.4147 uV
+  95% CI                     : [-2.7019, -1.0382] uV
+  t(53)                     : -4.5090
+  p-value (two-tailed)       : 0.000036
+  Cohen's d                  : -0.6136
+  Significant (p<0.05)       : YES
+  Direction as expected      : YES
+
+----------------------------------------------------------------------
+P600 EFFECT: syntactically_invalid vs well_formed
+Expected: syntactic more positive than well-formed
+----------------------------------------------------------------------
+  Mean difference (syn - wf)  : +2.5179 uV
+  SE of difference           : 0.5599 uV
+  95% CI                     : [+1.3950, +3.6408] uV
+  t(53)                     : 4.4974
+  p-value (two-tailed)       : 0.000038
+  Cohen's d                  : 0.6120
+  Significant (p<0.05)       : YES
+  Direction as expected      : YES
+
+----------------------------------------------------------------------
+CROSS-CHECK: syntactically_invalid vs well_formed, N400 window
+Descriptive; not a primary test
+----------------------------------------------------------------------
+  Mean difference (syn - wf)  : +0.1642 uV
+  SE of difference           : 0.4620 uV
+  95% CI                     : [-0.7625, +1.0908] uV
+  t(53)                     : 0.3553
+  p-value (two-tailed)       : 0.723759
+  Cohen's d                  : 0.0484
+  Significant (p<0.05)       : NO
+  Direction as expected      : YES
+
+----------------------------------------------------------------------
+CROSS-CHECK: semantically_implausible vs well_formed, P600 window
+Descriptive; not a primary test
+----------------------------------------------------------------------
+  Mean difference (sem - wf)  : +0.3748 uV
+  SE of difference           : 0.4581 uV
+  95% CI                     : [-0.5440, +1.2936] uV
+  t(53)                     : 0.8182
+  p-value (two-tailed)       : 0.416902
+  Cohen's d                  : 0.1113
+  Significant (p<0.05)       : NO
+  Direction as expected      : YES
+
+======================================================================
+SUMMARY
+======================================================================
+  N400 (semantic)  : replicated
+  P600 (syntactic) : replicated
+  Compare against Kuo & Prat (2024), 45 participants, linear mixed model.
+  Our test is a paired t-test on subject averages, so effect sizes are
+  comparable in direction and magnitude, not identical in form.
+======================================================================

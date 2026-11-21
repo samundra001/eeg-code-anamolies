@@ -1,0 +1,12 @@
+test,start_ms,end_ms,sign,mass,peak_t,peak_ms,p
+A1 semantic - well-formed,148,199,positive,52.35,4.82,168,0.0559720139930035
+A1 semantic - well-formed,316,496,negative,-203.63,-6.63,395,0.0034982508745627187
+A2 syntactic - well-formed,94,125,negative,-21.5,-2.58,105,0.21639180409795103
+A2 syntactic - well-formed,156,188,positive,25.5,3.42,172,0.17191404297851073
+A2 syntactic - well-formed,270,289,positive,13.1,2.29,277,0.3343328335832084
+A2 syntactic - well-formed,328,363,positive,22.0,2.37,348,0.21039480259870064
+A2 syntactic - well-formed,438,797,positive,460.74,6.12,656,0.0004997501249375312
+B1 Expert vs Novice: syntactic - wf,324,504,positive,137.03,3.51,398,0.013493253373313344
+B1 Expert vs Novice: syntactic - wf,527,797,positive,201.68,3.58,637,0.004497751124437781
+B2 Expert vs Novice: semantic - wf,430,438,positive,6.27,2.13,434,0.5542228885557221
+B2 Expert vs Novice: semantic - wf,516,539,positive,14.65,2.15,520,0.3493253373313343

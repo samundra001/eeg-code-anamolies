@@ -1,0 +1,17 @@
+========================================================================
+EEGNET — task: syn — mode: default
+========================================================================
+Input        : 32 scalp channels x 232 samples (-100 to 800 ms)
+Design       : no tuning: published EEGNet settings
+Settings     : {'lr': 0.001, 'dropout': 0.25, 'F1': 8, 'kern': 128, 'patience': 15}
+Evaluated on : 45 participants
+Chance       : 50.0%
+
+  Mean balanced accuracy : 60.72%
+  95% CI (across folds)  : [58.72%, 62.72%]
+  Above chance           : 44/45 participants
+  t-test vs chance       : one-sided p = 3.02e-14
+  Binomial test (pooled) : 2046/3370 correct, one-sided p = 5.59e-36
+  Experts 62.76% (n=27) vs Novices 57.66% (n=18): Welch t = 2.55, p = 0.0162
+  vs logistic regression, same 45 participants: EEGNet 60.72% vs LR 59.66%, paired t = 1.18, p = 0.2438
+========================================================================

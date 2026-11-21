@@ -1,0 +1,44 @@
+========================================================================
+LOSO DECODING AT THE CRITICAL WORD (epoch0) — well-formed vs syntactic
+========================================================================
+
+Participant set : step
+Classifier      : logistic regression, class-balanced; scaler fit on training subjects
+Features (1)   : early_mean
+Trials / folds  : 3370 / 45
+Chance          : 50.0%
+
+------------------------------------------------------------------------
+PRIMARY RESULT
+------------------------------------------------------------------------
+  Mean balanced accuracy : 50.58%  (SD across subjects 6.12%)
+  95% CI (t, across folds): [48.74%, 52.42%]
+  Above chance           : +0.58 percentage points
+  Subjects above chance  : 24/45
+  Permutation p          : 0.3736  (1000 within-subject shuffles)
+  Null mean / 95th pct   : 49.98% / 51.69%
+
+------------------------------------------------------------------------
+PER-CONDITION RESULTS (pooled predictions)
+------------------------------------------------------------------------
+  well_formed                  precision 0.505  recall 0.505  F1 0.505  n=1677
+  syntactically_invalid        precision 0.509  recall 0.509  F1 0.509  n=1693
+
+  Confusion matrix (rows = true, cols = predicted):
+                                  well_for    syntacti
+  well_formed                          847         830
+  syntactically_invalid                831         862
+
+------------------------------------------------------------------------
+FEATURE IMPORTANCE (mean |coefficient| across folds, standardized)
+------------------------------------------------------------------------
+  early_mean         0.0253   toward_syn=+0.025
+
+------------------------------------------------------------------------
+BY EXPERTISE (descriptive; same LOSO folds)
+------------------------------------------------------------------------
+  Experts (n=27) : 51.67%   above chance 17/27
+  Novices (n=18) : 48.95%   above chance 7/18
+  Welch t = 1.53, p = 0.1338
+
+========================================================================

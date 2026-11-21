@@ -1,0 +1,46 @@
+========================================================================
+LOSO DECODING AT THE CRITICAL WORD (epoch0) — well-formed vs semantic vs syntactic
+========================================================================
+
+Participant set : step
+Classifier      : logistic regression, class-balanced; scaler fit on training subjects
+Features (1)   : early_mean
+Trials / folds  : 5062 / 45
+Chance          : 33.3%
+
+------------------------------------------------------------------------
+PRIMARY RESULT
+------------------------------------------------------------------------
+  Mean balanced accuracy : 33.44%  (SD across subjects 3.87%)
+  95% CI (t, across folds): [32.28%, 34.60%]
+  Above chance           : +0.10 percentage points
+  Subjects above chance  : 23/45
+  Permutation p          : 0.4915  (1000 within-subject shuffles)
+  Null mean / 95th pct   : 33.32% / 34.58%
+
+------------------------------------------------------------------------
+PER-CONDITION RESULTS (pooled predictions)
+------------------------------------------------------------------------
+  well_formed                  precision 0.336  recall 0.505  F1 0.403  n=1677
+  semantically_implausible     precision 0.332  recall 0.491  F1 0.396  n=1692
+  syntactically_invalid        precision 0.308  recall 0.007  F1 0.014  n=1693
+
+  Confusion matrix (rows = true, cols = predicted):
+                                  well_for    semantic    syntacti
+  well_formed                          847         821           9
+  semantically_implausible             844         830          18
+  syntactically_invalid                831         850          12
+
+------------------------------------------------------------------------
+FEATURE IMPORTANCE (mean |coefficient| across folds, standardized)
+------------------------------------------------------------------------
+  early_mean         0.0144   wel=-0.022  sem=+0.018  syn=+0.004
+
+------------------------------------------------------------------------
+BY EXPERTISE (descriptive; same LOSO folds)
+------------------------------------------------------------------------
+  Experts (n=27) : 34.12%   above chance 16/27
+  Novices (n=18) : 32.41%   above chance 7/18
+  Welch t = 1.42, p = 0.1661
+
+========================================================================

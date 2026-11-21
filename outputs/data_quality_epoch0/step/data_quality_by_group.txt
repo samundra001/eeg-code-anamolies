@@ -1,0 +1,16 @@
+========================================================================
+DATA QUALITY BY EXPERTISE GROUP
+========================================================================
+Set: step   Experts n = 27   Novices n = 18
+Conditions: well-formed, semantic, syntactic (class item excluded)
+
+Measure                   Experts M (SD) [min]    Novices M (SD) [min]  Welch t     df       p
+Trials, well-formed         37.7 (2.2) [33]        36.7 (3.2) [31]     1.17   27.4   0.254
+Trials, semantic            37.8 (2.2) [31]        37.3 (3.4) [28]     0.49   25.9   0.630
+Trials, syntactic           37.6 (2.2) [30]        37.6 (2.5) [30]     0.03   32.9   0.980
+Trials, total              113.1 (5.7) [97]       111.6 (8.7) [89]     0.63   26.8   0.533
+Rejection rate (%)           5.1 (4.8) [0]         6.4 (7.2) [0]    -0.65   27.1   0.520
+
+If no p < 0.05: the groups did not differ in data quality, so the
+expertise effect is not explained by noisier data in one group.
+========================================================================

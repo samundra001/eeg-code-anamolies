@@ -1,0 +1,53 @@
+==========================================================================
+CONTROL: LEAVE-ONE-LIST-OUT DECODING AT THE CRITICAL ITEM
+==========================================================================
+Set: step   participants: 45   features: 13
+Participants per list: List 1: 11, List 2: 13, List 3: 9, List 4: 12
+Train on three lists, test each participant of the held-out list.
+
+--------------------------------------------------------------------------
+WELL-FORMED VS SYNTACTIC  (chance 50.0%)
+--------------------------------------------------------------------------
+  Leave-one-list-out : 59.67%   95% CI [57.27, 62.07]   above chance 40/45
+     held-out List 1 (n=11): 54.85%
+     held-out List 2 (n=13): 61.22%
+     held-out List 3 (n=9): 63.37%
+     held-out List 4 (n=12): 59.63%
+  Permutation p      : 0.0010   null mean 49.94%, 95th pct 51.63%
+  Main analysis      : 59.66%   difference +0.01 pp, paired t(44) = 0.05, p = 0.963
+  By expertise       : experts 61.67%, novices 56.67%, Welch t = 2.15, p = 0.038
+
+--------------------------------------------------------------------------
+WELL-FORMED VS SEMANTIC  (chance 50.0%)
+--------------------------------------------------------------------------
+  Leave-one-list-out : 60.33%   95% CI [58.06, 62.60]   above chance 41/45
+     held-out List 1 (n=11): 58.32%
+     held-out List 2 (n=13): 61.82%
+     held-out List 3 (n=9): 62.58%
+     held-out List 4 (n=12): 58.86%
+  Permutation p      : 0.0010   null mean 49.95%, 95th pct 51.66%
+  Main analysis      : 60.67%   difference -0.34 pp, paired t(44) = -0.90, p = 0.375
+  By expertise       : experts 60.11%, novices 60.66%, Welch t = -0.24, p = 0.811
+
+--------------------------------------------------------------------------
+WELL-FORMED VS SEMANTIC VS SYNTACTIC  (chance 33.3%)
+--------------------------------------------------------------------------
+  Leave-one-list-out : 43.47%   95% CI [41.55, 45.39]   above chance 43/45
+     held-out List 1 (n=11): 40.27%
+     held-out List 2 (n=13): 44.28%
+     held-out List 3 (n=9): 46.65%
+     held-out List 4 (n=12): 43.13%
+  Permutation p      : 0.0010   null mean 33.30%, 95th pct 34.67%
+  Main analysis      : 43.50%   difference -0.03 pp, paired t(44) = -0.09, p = 0.931
+  By expertise       : experts 44.28%, novices 42.24%, Welch t = 1.03, p = 0.312
+
+--------------------------------------------------------------------------
+LARGEST FEATURE WEIGHTS IN THE MAIN ANALYSIS (mean |coefficient|, standardized; from feature_coefficients.csv)
+--------------------------------------------------------------------------
+  well-formed vs syntactic: p600_Pz (0.714), n400_Pz (0.593), n400_Fz (0.368), p600_Fz (0.317), p600_peak_amp (0.130)
+  well-formed vs semantic: p600_Pz (0.746), n400_Pz (0.648), p600_Fz (0.472), n400_Fz (0.442), early_mean (0.346)
+  well-formed vs semantic vs syntactic: p600_Pz (0.323), n400_Pz (0.278), early_mean (0.183), n400_Fz (0.180), p600_Fz (0.178)
+
+How to read: if leave-one-list-out accuracy stays close to the main analysis,
+decoding does not depend on item-specific information shared within a list.
+==========================================================================

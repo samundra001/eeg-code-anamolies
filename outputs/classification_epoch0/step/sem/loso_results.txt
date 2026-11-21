@@ -1,0 +1,56 @@
+========================================================================
+LOSO DECODING AT THE CRITICAL WORD (epoch0) — well-formed vs semantic
+========================================================================
+
+Participant set : step
+Classifier      : logistic regression, class-balanced; scaler fit on training subjects
+Features (13)   : early_mean, n400_mean, n400_peak_amp, n400_peak_lat_ms, p600_mean, p600_peak_amp, p600_peak_lat_ms, n400_Fz, n400_Cz, n400_Pz, p600_Fz, p600_Cz, p600_Pz
+Trials / folds  : 3369 / 45
+Chance          : 50.0%
+
+------------------------------------------------------------------------
+PRIMARY RESULT
+------------------------------------------------------------------------
+  Mean balanced accuracy : 60.67%  (SD across subjects 7.61%)
+  95% CI (t, across folds): [58.38%, 62.95%]
+  Above chance           : +10.67 percentage points
+  Subjects above chance  : 42/45
+  Permutation p          : 0.0010  (1000 within-subject shuffles)
+  Null mean / 95th pct   : 49.95% / 51.58%
+
+------------------------------------------------------------------------
+PER-CONDITION RESULTS (pooled predictions)
+------------------------------------------------------------------------
+  well_formed                  precision 0.601  recall 0.622  F1 0.612  n=1677
+  semantically_implausible     precision 0.612  recall 0.592  F1 0.602  n=1692
+
+  Confusion matrix (rows = true, cols = predicted):
+                                  well_for    semantic
+  well_formed                         1043         634
+  semantically_implausible             691        1001
+
+------------------------------------------------------------------------
+FEATURE IMPORTANCE (mean |coefficient| across folds, standardized)
+------------------------------------------------------------------------
+  p600_Pz            0.7457   toward_sem=+0.746
+  n400_Pz            0.6481   toward_sem=-0.648
+  p600_Fz            0.4724   toward_sem=-0.472
+  n400_Fz            0.4416   toward_sem=+0.442
+  early_mean         0.3461   toward_sem=+0.346
+  n400_Cz            0.2826   toward_sem=-0.283
+  n400_mean          0.1777   toward_sem=-0.178
+  p600_peak_amp      0.0883   toward_sem=+0.088
+  n400_peak_amp      0.0775   toward_sem=-0.077
+  p600_mean          0.0764   toward_sem=+0.076
+  p600_Cz            0.0708   toward_sem=-0.071
+  n400_peak_lat_ms   0.0113   toward_sem=+0.011
+  p600_peak_lat_ms   0.0079   toward_sem=-0.008
+
+------------------------------------------------------------------------
+BY EXPERTISE (descriptive; same LOSO folds)
+------------------------------------------------------------------------
+  Experts (n=27) : 60.74%   above chance 25/27
+  Novices (n=18) : 60.55%   above chance 17/18
+  Welch t = 0.08, p = 0.9382
+
+========================================================================

@@ -48,6 +48,7 @@ all_syn, all_wf = [], []
 info_ref, times_ref, ch_names = None, None, None
 rejected_log = []
 excluded_subjects = []
+kept_subjects = [] 
 
 for sub in subjects:
     set_files = list((DATA_DIR / sub / "eeg").glob("*.set"))
@@ -129,6 +130,7 @@ for sub in subjects:
 
         all_syn.append(syn_avg)
         all_wf.append(wf_avg)
+        kept_subjects.append(sub)
 
         if info_ref is None:
             info_ref  = epochs.info
@@ -151,6 +153,9 @@ if rejected_log:
 if excluded_subjects:
     (OUT_DIR / "excluded_subjects_v2.txt").write_text("\n".join(excluded_subjects), encoding="utf-8")
     print(f"[SAVED] excluded_subjects_v2.txt ({len(excluded_subjects)} entries)")
+assert len(kept_subjects) == len(all_syn), "kept_subjects out of sync with all_syn"
+(OUT_DIR / "topomap_included_subjects.txt").write_text("\n".join(kept_subjects), encoding="utf-8")
+print(f"[SAVED] topomap_included_subjects.txt ({len(kept_subjects)} subjects)")
 
 if len(all_syn) < 5:
     print("ERROR: Too few usable subjects.")
@@ -191,7 +196,7 @@ axes[2].set_title("Difference (Syn - WF)\n300-500ms", fontsize=11)
 plt.colorbar(im3[0], ax=axes[2], shrink=0.7, label="uV")
 
 plt.tight_layout(rect=[0, 0, 1, 0.90])
-plt.savefig(OUT_DIR / "lan_topo_300_500ms_v2.png", dpi=150, bbox_inches="tight")
+plt.savefig(OUT_DIR / "lan_topo_300_500ms_v2.tiff", format='tiff', dpi=300, bbox_inches="tight")
 plt.close()
 print(f"Saved: lan_topo_300_500ms_v2.png")
 
@@ -207,7 +212,7 @@ for ax, (t0, t1, label) in zip(axes, TIME_WINDOWS):
     ax.set_title(label, fontsize=11)
     plt.colorbar(im[0], ax=ax, shrink=0.7, label="uV")
 plt.tight_layout(rect=[0, 0, 1, 0.90])
-plt.savefig(OUT_DIR / "lan_topo_timeseries_v2.png", dpi=150, bbox_inches="tight")
+plt.savefig(OUT_DIR / "lan_topo_timeseries_v2.tiff", format='tiff' , dpi=300, bbox_inches="tight")
 plt.close()
 print(f"Saved: lan_topo_timeseries_v2.png")
 
@@ -230,7 +235,7 @@ ax.set_title(f"Syntactic - Well-Formed: Left vs Right Anterior (n={len(all_syn)}
 ax.legend(fontsize=10)
 ax.set_xlim(-100, 1000)
 ax.grid(alpha=0.3)
-plt.savefig(OUT_DIR / "lan_timecourse_left_vs_right_v2.png", dpi=150, bbox_inches="tight")
+plt.savefig(OUT_DIR / "lan_timecourse_left_vs_right_v2.tiff", format='tiff' , dpi=300, bbox_inches="tight")
 plt.close()
 print(f"Saved: lan_timecourse_left_vs_right_v2.png")
 

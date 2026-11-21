@@ -1,0 +1,42 @@
+======================================================================
+TABLE 5 -- CONFIRMED CONFIDENCE INTERVALS
+======================================================================
+
+ROW v -- n=44 artifact-strict LAN
+  n = 44
+  Delta = -1.4898 uV
+  t = -3.5458
+  p = 0.000959
+  d = -0.5345
+  95% CI = [-2.3372, -0.6425] uV  <-- USE THIS FOR TABLE 5
+
+ROW w -- time window sweep (reports range, not a single CI)
+  n windows tested = 5
+  d range = [-0.5873, -0.4515]
+  max p across all windows = 0.001645
+  --> Use 'd ranged from -0.59 to -0.45; all p < 0.002' in Table 5, row w
+
+ROW x -- LAN under average reference
+  Previously computed directly (not re-derived here):
+  n=54, Delta=-0.3083 uV, t(53)=-1.6903, p=0.096841, d=-0.2300
+  95% CI = [-0.6741, +0.0575] uV  <-- USE THIS FOR TABLE 5
+
+ROW y -- Expertise x Condition interaction (Welch's t)
+  Expert n=31, Novice n=23
+  Mean difference (Expert - Novice) = -1.0568 uV
+  Exact Welch df = 51.4407  (report as t(51.4), not t(52))
+  t = -1.2445
+  p = 0.218958
+  d = -0.3324
+  95% CI = [-2.7614, +0.6477] uV  <-- USE THIS FOR TABLE 5
+
+ROW z -- Per-subject classification accuracy vs chance (one-sample t)
+  n = 54
+  Mean accuracy = 0.5342 (53.4%)
+  t(53) = +4.0650
+  p = 0.000160
+  95% CI = [0.5173, 0.5511]  = [51.7%, 55.1%]  <-- USE THIS FOR TABLE 5
+
+======================================================================
+DONE -- copy the marked values above directly into Table 5.
+======================================================================

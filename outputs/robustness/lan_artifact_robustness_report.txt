@@ -1,0 +1,29 @@
+======================================================================
+LAN ARTIFACT-REJECTION ROBUSTNESS CHECK
+======================================================================
+
+ORIGINAL (no extra rejection)
+  n = 54
+  Delta = -1.7613 uV
+  t(53) = -4.0535
+  p = 0.000166
+  d = -0.5516
+  95% CI = [-2.6328, -0.8898]
+
+STRICTER (topomap sample, 15% rejection rule)
+  n = 44
+  Delta = -1.4898 uV
+  t(43) = -3.5458
+  p = 0.000959
+  d = -0.5345
+  95% CI = [-2.3372, -0.6425]
+
+COMPARISON
+  Amplitude difference between the two versions: 0.2714 uV
+  Effect-size difference |d_orig - d_strict|:     0.0171
+  Both significant at p<0.05: YES
+
+VERDICT:
+  ROBUST -- effect holds under stricter cleaning.
+  Check the d values above before describing the effect size
+  as 'unchanged' in the manuscript.

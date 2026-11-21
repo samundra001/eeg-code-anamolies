@@ -351,8 +351,8 @@ ax3.legend(fontsize=9)
 ax3.grid(alpha=0.3)
 
 plt.tight_layout()
-out_fig = OUT_DIR / "cluster_permutation_plot.png"
-plt.savefig(out_fig, dpi=150, bbox_inches="tight")
+out_fig = OUT_DIR / "cluster_permutation_plot.tiff"
+plt.savefig(out_fig, format= "tiff", dpi=300, bbox_inches="tight")
 plt.close()
 print(f"Saved: {out_fig}")
 print("\n─── Done ───")

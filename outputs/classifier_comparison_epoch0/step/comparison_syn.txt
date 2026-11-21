@@ -1,0 +1,15 @@
+============================================================================================
+CLASSIFIER COMPARISON (epoch0, LOSO) — well-formed vs syntactic
+============================================================================================
+Set: step   Features: 13 (all)   Trials: 3370   Chance: 50.0%
+
+  Classifier                 Acc            95% CI  >chance   rec_wel  rec_syn   perm p          vs LogReg
+  Logistic regression     59.66% [57.33, 61.98]   41/45     60.6%    58.6%        -          reference
+  Linear SVM              59.80% [57.51, 62.10]   41/45     63.4%    56.1%   0.0050    +0.15pp p=0.713
+  RBF SVM                 58.67% [56.43, 60.92]   40/45     67.5%    49.7%        -    -0.98pp p=0.235
+  Random forest           56.15% [54.17, 58.13]   37/45     59.1%    53.2%   0.0050    -3.51pp p=0.000
+  Gradient boosting       57.00% [54.87, 59.13]   38/45     61.9%    52.2%        -    -2.65pp p=0.002
+
+  Spread across classifiers: 3.65 pp   Best: Linear SVM
+  'vs LogReg' = paired t-test on per-subject accuracies.
+============================================================================================

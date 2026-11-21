@@ -1,0 +1,29 @@
+======================================================================
+PARTICIPANT-LEVEL ROBUSTNESS CHECK
+======================================================================
+
+Subjects included: 54
+Chance level: 50.00%
+
+Distribution of per-subject balanced accuracy:
+  Mean   : 0.5342
+  Std    : 0.0619
+  Min    : 0.3846
+  25%ile : 0.5000
+  Median : 0.5316
+  75%ile : 0.5696
+  Max    : 0.6750
+
+Subjects exceeding chance: 38/54 (70.4%)
+
+One-sample t-test (per-subject accuracy vs 50% chance):
+  t(53) = 4.0650, p = 0.000160
+
+Robustness check -- excluding top 5 highest-accuracy subjects:
+  Remaining n = 49
+  Mean accuracy (without top 5) = 0.5222
+  t(48) = 3.0539, p = 0.003679
+  Still above chance without top 5: YES
+
+VERDICT: ROBUST
+======================================================================

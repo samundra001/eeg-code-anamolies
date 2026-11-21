@@ -1,0 +1,57 @@
+==========================================================================
+EXPERTISE ANALYSIS AT THE CRITICAL WORD (epoch0)
+==========================================================================
+
+Participant set : step
+Expertise from  : participants.tsv (group: 'python_expertise', no numeric score column)
+Experts / Novices: 27 / 18
+Electrodes      : Fz, Cz, Pz (same averages as erp_epoch0.py)
+
+--------------------------------------------------------------------------
+1. EFFECTS WITHIN EACH GROUP (one-sample t-test of the effect vs 0)
+--------------------------------------------------------------------------
+  N400: semantic - wf (300-500 ms)
+    Expert  n=27  diff=-1.322 uV  CI[-2.13,-0.51]  t(26)=-3.35  p=0.00248 **   d=-0.64
+    Novice  n=18  diff=-2.670 uV  CI[-4.19,-1.16]  t(17)=-3.72  p=0.00171 **   d=-0.88
+    All     n=45  diff=-1.861 uV  CI[-2.63,-1.09]  t(44)=-4.89  p=0.00001 ***  d=-0.73
+
+  P600: syntactic - wf (500-800 ms)
+    Expert  n=27  diff=+4.854 uV  CI[+3.44,+6.27]  t(26)=+7.07  p=0.00000 ***  d=+1.36
+    Novice  n=18  diff=+1.331 uV  CI[-0.55,+3.21]  t(17)=+1.49  p=0.15395 n.s. d=+0.35
+    All     n=45  diff=+3.445 uV  CI[+2.24,+4.65]  t(44)=+5.76  p=0.00000 ***  d=+0.86
+
+  cross: syntactic - wf, N400 window
+    Expert  n=27  diff=+2.140 uV  CI[+1.16,+3.12]  t(26)=+4.50  p=0.00012 ***  d=+0.87
+    Novice  n=18  diff=-0.380 uV  CI[-1.60,+0.84]  t(17)=-0.66  p=0.51832 n.s. d=-0.16
+    All     n=45  diff=+1.132 uV  CI[+0.31,+1.95]  t(44)=+2.78  p=0.00802 **   d=+0.41
+
+  cross: semantic - wf, P600 window
+    Expert  n=27  diff=+0.475 uV  CI[-0.66,+1.61]  t(26)=+0.86  p=0.39613 n.s. d=+0.17
+    Novice  n=18  diff=-0.569 uV  CI[-2.52,+1.38]  t(17)=-0.62  p=0.54595 n.s. d=-0.15
+    All     n=45  diff=+0.057 uV  CI[-0.94,+1.05]  t(44)=+0.12  p=0.90828 n.s. d=+0.02
+
+--------------------------------------------------------------------------
+2. GROUP x CONDITION INTERACTION (Welch t on effect scores, Expert vs Novice)
+   This is the correct test of whether expertise changes an effect.
+--------------------------------------------------------------------------
+  N400: semantic - wf (300-500 ms)         Expert-Novice = +1.348 uV  t=+1.65  p=0.1113 n.s. d=+0.54
+  P600: syntactic - wf (500-800 ms)        Expert-Novice = +3.524 uV  t=+3.13  p=0.0035 **   d=+0.96
+  cross: syntactic - wf, N400 window       Expert-Novice = +2.520 uV  t=+3.37  p=0.0018 **   d=+1.02  (cross-check)
+  cross: semantic - wf, P600 window        Expert-Novice = +1.043 uV  t=+0.97  p=0.3396 n.s. d=+0.31  (cross-check)
+
+--------------------------------------------------------------------------
+   Cross-check: 2x2 mixed ANOVA (Group x Condition)
+--------------------------------------------------------------------------
+
+3. Continuous score analysis skipped (no numeric score column found).
+
+==========================================================================
+SUMMARY vs KUO & PRAT (2024)
+==========================================================================
+  They found: expertise x syntax interaction in the P600 window (stronger P600
+  with more expertise); no expertise x semantics interaction.
+  Ours: P600 effect Expert-Novice = +3.52 uV, p = 0.0035 -> difference detected
+        N400 effect Expert-Novice = +1.35 uV, p = 0.1113 -> no reliable group difference
+  Note: they used expertise as a continuous z-score in a mixed model; a two-group
+  split has less power, so section 3 (if available) is the closer comparison.
+==========================================================================

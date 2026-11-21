@@ -1,0 +1,93 @@
+============================================================================
+PHASE 2 — ARTIFACT REJECTION ON THE CRITICAL-WORD EPOCH (epoch0)
+============================================================================
+
+SANITY CHECKS
+  Epoch window        : -101.6 to 1199.2 ms, sfreq 256 Hz, 480 epochs/file
+  EEG channels (32)   : Fp1, AF3, F7, F3, FC1, FC5, T7, C3, CP1, CP5, P7, P3, Pz, PO3, O1, Oz, O2, PO4, P4, P8, CP6, CP2, C4, T8, FC6, FC2, F4, F8, AF4, Fp2, Fz, Cz
+  EOG channels (2)    : LIO, ROC
+  Participants        : 54 processed
+  class item flagged  : 54 trials (expect 1 per participant)
+  epoch0 event-code check not usable; raw event names on the
+  selected (epoch0) epochs, with counts:
+      'B2,3,7,15(130)/B18,19,23,31(131)' 2159
+      'B1,3,5,13(110)/B17,19,21,29(111)' 1080
+      'B1,3,5,9(115)/B17,19,21,25(116)' 1080
+      'B2,4,8,12(245)/B18,20,24,28(246)' 1080
+      'B2,4,8,16(240)/B18,20,24,32(241)' 1079
+      'B1,4,6,14(220)/B17,20,22,30(221)' 1079
+      'B1,4,6,10(225)/B17,20,22,26(226)' 1078
+      'B2,3,7,15(130)/B18,19,23,31(131)/200' 1
+      'B1,4,6,10(225)/32/B17,20,22,26(226)' 1
+      'B1,4,6,14(220)/B17,20,22,30(221)/200' 1
+  If these names mark word position (e.g. x0/x1/x2), every selected
+  epoch must show position 0. Anything else: STOP and check.
+
+--- primary -----------------------------------------------------
+  Participants kept   : 23 of 54
+  Dropped (>25%)      : sub-003 (30.2%), sub-004 (30.2%), sub-006 (39.0%), sub-007 (55.3%), sub-009 (44.7%), sub-010 (85.5%), sub-012 (28.3%), sub-013 (52.2%), sub-015 (45.9%), sub-018 (60.4%), sub-019 (76.7%), sub-021 (71.1%), sub-030 (42.8%), sub-040 (28.3%), sub-041 (34.0%), sub-042 (45.9%), sub-043 (46.5%), sub-044 (34.0%), sub-045 (61.0%), sub-046 (49.7%), sub-048 (27.7%), sub-049 (25.2%), sub-051 (35.8%), sub-052 (50.9%), sub-053 (75.5%), sub-054 (34.0%), sub-055 (41.5%), sub-057 (78.0%), sub-058 (32.7%), sub-060 (76.1%), sub-061 (74.2%)
+  Expertise split     : {'Expert': 14, 'Novice': 9}
+  Mean rejection (kept): 13.5%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 14.5% (paper 7.5)  SEM 12.6% (paper 6.4)  SYN 12.5% (paper 6.9)  DOU 14.5% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 0.1%   abs threshold 13.5%
+  Trials kept         : 3163
+
+--- eeg_only ----------------------------------------------------
+  Participants kept   : 23 of 54
+  Dropped (>25%)      : sub-003 (28.3%), sub-004 (28.9%), sub-006 (37.7%), sub-007 (53.5%), sub-009 (43.4%), sub-010 (78.0%), sub-012 (25.8%), sub-013 (51.6%), sub-015 (40.3%), sub-018 (60.4%), sub-019 (76.7%), sub-021 (67.9%), sub-030 (42.1%), sub-040 (25.2%), sub-041 (34.0%), sub-042 (43.4%), sub-043 (43.4%), sub-044 (34.0%), sub-045 (61.0%), sub-046 (49.7%), sub-048 (27.0%), sub-049 (25.2%), sub-051 (35.8%), sub-052 (50.3%), sub-053 (73.6%), sub-054 (34.0%), sub-055 (40.9%), sub-057 (78.0%), sub-058 (32.7%), sub-060 (74.8%), sub-061 (73.0%)
+  Expertise split     : {'Expert': 14, 'Novice': 9}
+  Mean rejection (kept): 12.6%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 13.9% (paper 7.5)  SEM 11.5% (paper 6.4)  SYN 11.9% (paper 6.9)  DOU 13.1% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 0.1%   abs threshold 12.6%
+  Trials kept         : 3196
+
+--- all54 -------------------------------------------------------
+  Participants kept   : 54 of 54
+  Expertise split     : {'Expert': 31, 'Novice': 23}
+  Mean rejection (kept): 33.8%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 35.6% (paper 7.5)  SEM 33.5% (paper 6.4)  SYN 33.1% (paper 6.9)  DOU 32.9% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 1.0%   abs threshold 33.6%
+  Trials kept         : 5686
+
+--- thresh100 ---------------------------------------------------
+  Participants kept   : 41 of 54
+  Dropped (>25%)      : sub-007 (34.0%), sub-009 (37.7%), sub-010 (28.3%), sub-018 (35.2%), sub-019 (34.0%), sub-030 (30.8%), sub-042 (32.7%), sub-043 (36.5%), sub-045 (25.2%), sub-053 (55.3%), sub-057 (73.6%), sub-060 (66.0%), sub-061 (51.6%)
+  Expertise split     : {'Expert': 25, 'Novice': 16}
+  Mean rejection (kept): 7.6%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 8.2% (paper 7.5)  SEM 7.2% (paper 6.4)  SYN 6.8% (paper 6.9)  DOU 8.1% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 0.4%   abs threshold 7.3%
+  Trials kept         : 6025
+
+--- step --------------------------------------------------------
+  Participants kept   : 45 of 54
+  Dropped (>25%)      : sub-009 (32.1%), sub-018 (33.3%), sub-019 (28.3%), sub-042 (28.3%), sub-043 (25.8%), sub-053 (39.0%), sub-057 (71.1%), sub-060 (46.5%), sub-061 (41.5%)
+  Expertise split     : {'Expert': 27, 'Novice': 18}
+  Mean rejection (kept): 5.7%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 6.2% (paper 7.5)  SEM 5.4% (paper 6.4)  SYN 5.4% (paper 6.9)  DOU 6.0% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 0.4%   voltage step 5.5%
+  Trials kept         : 6746
+
+--- step_eeg_only -----------------------------------------------
+  Participants kept   : 45 of 54
+  Dropped (>25%)      : sub-009 (30.8%), sub-018 (33.3%), sub-019 (28.3%), sub-042 (25.8%), sub-043 (25.8%), sub-053 (38.4%), sub-057 (71.1%), sub-060 (45.9%), sub-061 (41.5%)
+  Expertise split     : {'Expert': 27, 'Novice': 18}
+  Mean rejection (kept): 5.5%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 6.0% (paper 7.5)  SEM 5.0% (paper 6.4)  SYN 5.2% (paper 6.9)  DOU 5.6% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 0.4%   voltage step 5.2%
+  Trials kept         : 6765
+
+--- step_all54 --------------------------------------------------
+  Participants kept   : 54 of 54
+  Expertise split     : {'Expert': 31, 'Novice': 23}
+  Mean rejection (kept): 11.2%   (Kuo & Prat: 6.8%)
+  By condition        : WEL 11.9% (paper 7.5)  SEM 10.8% (paper 6.4)  SYN 10.6% (paper 6.9)  DOU 11.4% (paper 6.4)
+  Trials hit by rule  : Cz 100uV/200ms 1.0%   voltage step 10.4%
+  Trials kept         : 7627
+
+HOW TO READ THIS
+  Kuo & Prat: 16 of 61 participants dropped (26%), kept participants
+  averaged 6.8% rejection. Compare 'primary' (absolute reading of
+  their 65 uV rule) with 'step' (voltage-step reading). The reading that
+  lands near their numbers is the likelier match to what they ran.
+  Decide the primary rule from this report, before any ERP results.
+============================================================================

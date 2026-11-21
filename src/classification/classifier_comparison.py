@@ -1,6 +1,7 @@
 
 
 from __future__ import annotations
+import argparse
 import warnings
 from pathlib import Path
 
@@ -15,12 +16,12 @@ from sklearn.svm import SVC
 warnings.filterwarnings("ignore")
 
 # ── PATHS ─────────────────────────────────────────────────────────────────
+# outputs/ lives at the project root, not under src/ — pass --features-dir
+# explicitly rather than relying on directory-depth guesses, since this
+# script's location relative to outputs/ has changed more than once already.
 
-SCRIPTS_DIR        = Path(__file__).parent.parent
-BASE_DIR           = SCRIPTS_DIR.parent
-OUTPUT_BASE  = BASE_DIR / "outputs"
-FEATURES_DIR = OUTPUT_BASE / "features_extended"
-OUT_DIR      = OUTPUT_BASE / "classifier_comparison"
+DEFAULT_FEATURES_DIR = Path(__file__).resolve().parents[2] / "outputs" / "features_extended"
+DEFAULT_OUT_DIR       = Path(__file__).resolve().parents[2] / "outputs" / "classifier_comparison"
 
 CHANCE = 0.50
 
@@ -31,15 +32,15 @@ PREV_BEST = 0.5342
 # ── CLASSIFIERS ───────────────────────────────────────────────────────────
 
 CLASSIFIERS = {
-    "LogReg (baseline)": LogisticRegression(
+    "LogReg (baseline)": lambda: LogisticRegression(
         max_iter=2000, class_weight="balanced", solver="lbfgs", random_state=42,
     ),
-    "Linear SVM": SVC(kernel="linear", class_weight="balanced", random_state=42),
-    "RBF SVM": SVC(kernel="rbf", C=1.0, gamma="scale", class_weight="balanced", random_state=42),
-    "Random Forest": RandomForestClassifier(
+    "Linear SVM": lambda: SVC(kernel="linear", class_weight="balanced", random_state=42),
+    "RBF SVM": lambda: SVC(kernel="rbf", C=1.0, gamma="scale", class_weight="balanced", random_state=42),
+    "Random Forest": lambda: RandomForestClassifier(
         n_estimators=200, class_weight="balanced", random_state=42, n_jobs=-1,
     ),
-    "Gradient Boosting": GradientBoostingClassifier(
+    "Gradient Boosting": lambda: GradientBoostingClassifier(
         n_estimators=100, learning_rate=0.1, max_depth=3, random_state=42,
     ),
 }
@@ -82,13 +83,31 @@ def run_loso(X: np.ndarray, y: np.ndarray, groups: np.ndarray, clf) -> dict:
     }
 
 
+# ── PERMUTATION TEST ──────────────────────────────────────────────────────
+# Same logic as 07/11: shuffle labels, rerun the full 54-fold LOSO, compare
+# real accuracy to the null distribution. Cost scales with classifier speed —
+# RBF SVM and Gradient Boosting are much slower per fold than LogReg/Linear
+# SVM, so a full 1,000-shuffle run across all 5 classifiers is expensive.
+# Off by default; enable with --n-permutations > 0.
+
+def run_permutation(X, y, groups, clf_factory, real_score, n_permutations, seed):
+    rng = np.random.default_rng(seed)
+    scores = np.zeros(n_permutations)
+    for i in range(n_permutations):
+        y_shuf = rng.permutation(y)
+        r = run_loso(X, y_shuf, groups, clf_factory())
+        scores[i] = r["mean_acc"]
+    p_value = float((scores >= real_score).sum()) / n_permutations
+    return p_value, scores
+
+
 # ── DATA LOADER ───────────────────────────────────────────────────────────
 
-def load_binary_data():
+def load_binary_data(features_dir: Path):
     x_path, y_path, meta_path = (
-        FEATURES_DIR / "X_features.npy",
-        FEATURES_DIR / "y_labels.npy",
-        FEATURES_DIR / "trial_metadata.csv",
+        features_dir / "X_features.npy",
+        features_dir / "y_labels.npy",
+        features_dir / "trial_metadata.csv",
     )
     for p in [x_path, y_path, meta_path]:
         if not p.exists():
@@ -106,10 +125,29 @@ def load_binary_data():
 
 # ── MAIN ──────────────────────────────────────────────────────────────────
 
-def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
+def build_args():
+    p = argparse.ArgumentParser(description="Binary LOSO classifier comparison")
+    p.add_argument("--features-dir", default=str(DEFAULT_FEATURES_DIR))
+    p.add_argument("--output-dir", default=str(DEFAULT_OUT_DIR))
+    p.add_argument("--n-permutations", default=0, type=int,
+                   help="0 (default) skips permutation testing — each classifier's "
+                        "test is a full 54-fold LOSO retrain per shuffle, and RBF SVM "
+                        "/ Gradient Boosting are slow. Try a small value (e.g. 50) first.")
+    p.add_argument("--permutation-classifiers", nargs="+", default=None,
+                   help="Restrict permutation testing to specific classifier names "
+                        "(e.g. --permutation-classifiers 'Linear SVM' 'RBF SVM'). "
+                        "Default: all classifiers without an existing p-value.")
+    p.add_argument("--seed", default=42, type=int)
+    return p.parse_args()
 
-    X, y, groups = load_binary_data()
+
+def main():
+    args = build_args()
+    features_dir = Path(args.features_dir)
+    out_dir = Path(args.output_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    X, y, groups = load_binary_data(features_dir)
 
     print(f"\n{'='*65}")
     print(f"  CLASSIFIER COMPARISON — BINARY LOSO")
@@ -122,11 +160,12 @@ def main():
     print(f"{'='*65}\n")
 
     results = {}
+    p_values = {}
     per_subject_rows = []
 
-    for clf_name, clf in CLASSIFIERS.items():
+    for clf_name, clf_factory in CLASSIFIERS.items():
         print(f"  Running {clf_name}...", end=" ", flush=True)
-        r = run_loso(X, y, groups, clf)
+        r = run_loso(X, y, groups, clf_factory())
         results[clf_name] = r
         print(f"acc={r['mean_acc']:.4f} ({r['mean_acc']*100:.2f}%)  "
               f"wf={r['recall_wf']*100:.1f}%  syn={r['recall_syn']*100:.1f}%")
@@ -137,6 +176,22 @@ def main():
                 "accuracy": round(acc, 4), "vs_chance": round(acc - CHANCE, 4),
             })
 
+    if args.n_permutations > 0:
+        targets = args.permutation_classifiers or list(CLASSIFIERS.keys())
+        for clf_name in targets:
+            if clf_name not in CLASSIFIERS:
+                print(f"  WARNING: '{clf_name}' not a known classifier, skipping permutation test.")
+                continue
+            print(f"\n  Permutation test for {clf_name} ({args.n_permutations} iterations, "
+                  f"each a full 54-fold LOSO retrain)...")
+            p_val, _ = run_permutation(
+                X, y, groups, CLASSIFIERS[clf_name],
+                real_score=results[clf_name]["mean_acc"],
+                n_permutations=args.n_permutations, seed=args.seed,
+            )
+            p_values[clf_name] = p_val
+            print(f"    p={p_val:.4g}")
+
     # ── REPORT ────────────────────────────────────────────────────────────
 
     sep, dash = "=" * 65, "-" * 65
@@ -146,16 +201,17 @@ def main():
         f"Features: {X.shape[1]} ERP interval features (from 06_feature_extraction_extended.py)",
         sep, "",
         f"  {'Classifier':<22}  {'Accuracy':>10}  {'vs_chance':>10}  "
-        f"{'WF_rec':>7}  {'SYN_rec':>8}  {'Subj>ch':>8}",
+        f"{'WF_rec':>7}  {'SYN_rec':>8}  {'Subj>ch':>8}  {'p-value':>10}",
     ]
 
     best_acc = max(r["mean_acc"] for r in results.values())
     for name, r in results.items():
         marker = " *" if r["mean_acc"] == best_acc else ""
+        p_str = f"{p_values[name]:.4g}" if name in p_values else "not tested"
         lines.append(
             f"  {name:<22}  {r['mean_acc']*100:>9.2f}%  {(r['mean_acc']-CHANCE)*100:>+9.2f}pp  "
             f"{r['recall_wf']*100:>6.1f}%  {r['recall_syn']*100:>7.1f}%  "
-            f"{r['n_above']:>3}/{r['n_subjects']}{marker}"
+            f"{r['n_above']:>3}/{r['n_subjects']}{marker}  {p_str:>10}"
         )
 
     accs = [r["mean_acc"] for r in results.values()]
@@ -185,8 +241,8 @@ def main():
     report = "\n".join(lines)
     print(f"\n{report}")
 
-    (OUT_DIR / "classifier_comparison_results.txt").write_text(report, encoding="utf-8")
-    pd.DataFrame(per_subject_rows).to_csv(OUT_DIR / "classifier_comparison_per_subject.csv", index=False)
+    (out_dir / "classifier_comparison_results.txt").write_text(report, encoding="utf-8")
+    pd.DataFrame(per_subject_rows).to_csv(out_dir / "classifier_comparison_per_subject.csv", index=False)
 
     print(f"\n  [SAVED] classifier_comparison_results.txt")
     print(f"  [SAVED] classifier_comparison_per_subject.csv")

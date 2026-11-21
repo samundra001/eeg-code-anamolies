@@ -1,0 +1,13 @@
+early_mean
+n400_mean
+n400_peak_amp
+n400_peak_lat_ms
+p600_mean
+p600_peak_amp
+p600_peak_lat_ms
+n400_Fz
+n400_Cz
+n400_Pz
+p600_Fz
+p600_Cz
+p600_Pz

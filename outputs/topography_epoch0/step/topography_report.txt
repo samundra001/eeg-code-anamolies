@@ -1,0 +1,17 @@
+==========================================================================
+SCALP TOPOGRAPHY OF THE N400 AND P600 EFFECTS (epoch0)
+==========================================================================
+Set: step   n = 45   montage: biosemi32
+
+N400: semantic - well-formed, 300-500 ms
+  Largest effect at: Cz (-2.40), P3 (-2.30), CP2 (-2.24), CP1 (-2.20), P4 (-2.02), PO3 (-2.02)
+  Significant electrodes (FDR q < 0.05): 25/32
+  Cz vs Fz: -2.40 vs -1.19 uV, paired t(44) = -4.19, p = 0.0001, d_z = -0.62, diff = -1.21 uV, 95% CI [-1.79, -0.63]
+
+P600: syntactic - well-formed, 500-800 ms
+  Largest effect at: Pz (+4.17), CP1 (+3.68), PO4 (+3.64), FC1 (+3.52), P4 (+3.49), Cz (+3.37)
+  Significant electrodes (FDR q < 0.05): 28/32
+  Pz vs Fz: +4.17 vs +2.79 uV, paired t(44) = 2.63, p = 0.0117, d_z = 0.39, diff = +1.37 uV, 95% CI [0.32, 2.42]
+
+Per-channel values: channel_effects.csv
+==========================================================================

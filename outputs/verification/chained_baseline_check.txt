@@ -1,0 +1,34 @@
+====================================================================================================
+CHAINED-BASELINE CHECK (n = 54), exploratory
+====================================================================================================
+Mean |baseline level| of the deposited epochs before any correction: 0.2234 uV  (about 0 means the authors already baseline-corrected)
+
+Carry-over: condition difference at 0.8-0.9 s, the interval that becomes the next epoch's baseline
+                    level contrast  diff_uV       t      p
+L0 (0.8-0.9 s of epoch 0) syn - wf   4.1685  3.9478 0.0002
+L0 (0.8-0.9 s of epoch 0) sem - wf  -0.3149 -0.2203 0.8265
+L1 (0.8-0.9 s of epoch 1) syn - wf  -2.4409 -3.9388 0.0002
+L1 (0.8-0.9 s of epoch 1) sem - wf   0.1358  0.1946 0.8465
+
+Contrasts with each epoch on its own baseline vs on the pre-critical-word baseline
+             position contrast electrodes window_ms  n  diff_own_baseline  diff_chained  t_chained  p_chained  d_chained
+epoch0: critical word syn - wf       MID3   300-500 54             0.9533        0.9533     1.4810     0.1445     0.2015
+epoch0: critical word syn - wf       LANC   300-500 54             1.2046        1.2046     1.8135     0.0754     0.2468
+epoch0: critical word syn - wf       MID3   500-800 54             3.6384        3.6384     3.9064     0.0003     0.5316
+epoch0: critical word sem - wf       MID3   300-500 54            -2.5093       -2.5093    -3.6221     0.0007    -0.4929
+epoch0: critical word sem - wf       MID3   500-800 54            -0.8106       -0.8106    -0.7106     0.4805    -0.0967
+ epoch1: critical + 1 syn - wf       MID3   300-500 54            -3.0304        1.1380     0.9865     0.3284     0.1342
+ epoch1: critical + 1 syn - wf       LANC   300-500 54            -2.7579        1.0346     0.8721     0.3871     0.1187
+ epoch1: critical + 1 syn - wf       MID3   500-800 54            -2.7521        1.4163     1.2262     0.2256     0.1669
+ epoch1: critical + 1 sem - wf       MID3   300-500 54            -1.2350       -1.5498    -0.9050     0.3695    -0.1232
+ epoch1: critical + 1 sem - wf       MID3   500-800 54            -0.7173       -1.0322    -0.5762     0.5669    -0.0784
+ epoch2: critical + 2 syn - wf       MID3   300-500 54            -1.9760       -0.2484    -0.1971     0.8445    -0.0268
+ epoch2: critical + 2 syn - wf       LANC   300-500 54            -1.7613       -0.1058    -0.0845     0.9330    -0.0115
+ epoch2: critical + 2 syn - wf       MID3   500-800 54            -1.1797        0.5478     0.4391     0.6623     0.0598
+ epoch2: critical + 2 sem - wf       MID3   300-500 54            -0.2916       -0.4707    -0.2651     0.7920    -0.0361
+ epoch2: critical + 2 sem - wf       MID3   500-800 54            -0.4386       -0.6176    -0.3370     0.7374    -0.0459
+
+CHECKS: diff_own_baseline should match the previous table (e.g. epoch2 LANC syn - wf -1.7613).
+READING: if epoch1/epoch2 syn - wf shrink toward 0 when chained, the negativities were
+baseline carry-over from the critical-word P600. If they persist, they are genuine downstream effects.
+====================================================================================================

@@ -1,0 +1,22 @@
+==========================================================================================
+EPOCH POSITION COMPARISON (n = 54), exploratory
+==========================================================================================
+                          position contrast electrodes window_ms  n  diff_uV       t      p       d
+             epoch0: critical word syn - wf       MID3   300-500 54   0.9533  1.4810 0.1445  0.2015
+             epoch0: critical word syn - wf       LANC   300-500 54   1.2046  1.8135 0.0754  0.2468
+             epoch0: critical word syn - wf       MID3   500-800 54   3.6384  3.9064 0.0003  0.5316
+             epoch0: critical word sem - wf       MID3   300-500 54  -2.5093 -3.6221 0.0007 -0.4929
+             epoch0: critical word sem - wf       MID3   500-800 54  -0.8106 -0.7106 0.4805 -0.0967
+              epoch1: critical + 1 syn - wf       MID3   300-500 54  -3.0304 -6.7391 0.0000 -0.9171
+              epoch1: critical + 1 syn - wf       LANC   300-500 54  -2.7579 -5.6956 0.0000 -0.7751
+              epoch1: critical + 1 syn - wf       MID3   500-800 54  -2.7521 -5.4086 0.0000 -0.7360
+              epoch1: critical + 1 sem - wf       MID3   300-500 54  -1.2350 -2.5317 0.0144 -0.3445
+              epoch1: critical + 1 sem - wf       MID3   500-800 54  -0.7173 -1.1929 0.2382 -0.1623
+epoch2: critical + 2 (used so far) syn - wf       MID3   300-500 54  -1.9760 -4.3639 0.0001 -0.5938
+epoch2: critical + 2 (used so far) syn - wf       LANC   300-500 54  -1.7613 -4.0535 0.0002 -0.5516
+epoch2: critical + 2 (used so far) syn - wf       MID3   500-800 54  -1.1797 -2.4697 0.0168 -0.3361
+epoch2: critical + 2 (used so far) sem - wf       MID3   300-500 54  -0.2916 -0.6714 0.5049 -0.0914
+epoch2: critical + 2 (used so far) sem - wf       MID3   500-800 54  -0.4386 -0.7041 0.4844 -0.0958
+
+CHECK ROW: epoch2 / LANC / 300-500 / syn - wf should be about -1.76 uV, t -4.05, d -0.55 (row a).
+==========================================================================================

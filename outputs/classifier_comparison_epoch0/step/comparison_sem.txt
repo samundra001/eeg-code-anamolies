@@ -1,0 +1,15 @@
+============================================================================================
+CLASSIFIER COMPARISON (epoch0, LOSO) — well-formed vs semantic
+============================================================================================
+Set: step   Features: 13 (all)   Trials: 3369   Chance: 50.0%
+
+  Classifier                 Acc            95% CI  >chance   rec_wel  rec_sem   perm p          vs LogReg
+  Logistic regression     60.67% [58.38, 62.95]   42/45     62.2%    59.2%        -          reference
+  Linear SVM              60.32% [58.04, 62.61]   41/45     64.2%    56.4%   0.0050    -0.34pp p=0.131
+  RBF SVM                 58.28% [56.36, 60.20]   41/45     59.9%    56.7%        -    -2.38pp p=0.000
+  Random forest           57.66% [55.67, 59.66]   41/45     57.5%    57.8%   0.0050    -3.00pp p=0.005
+  Gradient boosting       57.12% [54.93, 59.32]   36/45     58.2%    56.1%        -    -3.54pp p=0.000
+
+  Spread across classifiers: 3.54 pp   Best: Logistic regression
+  'vs LogReg' = paired t-test on per-subject accuracies.
+============================================================================================

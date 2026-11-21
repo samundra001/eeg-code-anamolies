@@ -1,0 +1,40 @@
+==============================================================================
+ARTIFACT-CLEANED ROBUSTNESS (n = 44 participants)
+Trial-level rejection: ON, +-150 uV
+==============================================================================
+
+LAN  syn - wf
+  cleaned  n=44: diff=-1.463 uV  t(43)=-3.607  p=0.000801  d=-0.544  95% CI [-2.281, -0.645]
+  n=54   : diff=-1.76 uV  t(53)=-4.05  p=0.000166  d=-0.55
+  -> preserved (same direction, same significance)
+
+LAN  sem - wf
+  cleaned  n=44: diff=-0.178 uV  t(43)=-0.451  p=0.654150  d=-0.068  95% CI [-0.971, +0.616]
+  n=54   : diff=-0.05 uV  t(53)=-0.11  p=0.912000  d=-0.02
+  -> preserved (same direction, same significance)
+
+P600 syn - wf
+  cleaned  n=44: diff=-0.884 uV  t(43)=-2.212  p=0.032322  d=-0.333  95% CI [-1.690, -0.078]
+  n=54   : diff=-1.21 uV  t(53)=-2.51  p=0.015000  d=-0.34
+  -> preserved (same direction, same significance)
+
+P600 sem - wf
+  cleaned  n=44: diff=-0.187 uV  t(43)=-0.365  p=0.717225  d=-0.055  95% CI [-1.219, +0.845]
+  n=54   : diff=-0.15 uV  t(53)=-0.24  p=0.809000  d=-0.03
+  -> preserved (same direction, same significance)
+
+Pz   wf - syn
+  cleaned  n=44: diff=+1.033 uV  t(43)=+1.960  p=0.056499  d=+0.295  95% CI [-0.030, +2.096]
+  n=54   : diff=+1.44 uV  t(53)=+2.42  p=0.019000  d=+0.33
+  -> direction preserved, significance CHANGED (sig -> n.s.)
+
+Pz   wf - sem
+  cleaned  n=44: diff=+0.517 uV  t(43)=+0.945  p=0.349748  d=+0.143  95% CI [-0.585, +1.619]
+  n=54   : diff=+0.66 uV  t(53)=+0.89  p=0.377000  d=+0.12
+  -> preserved (same direction, same significance)
+
+CHECK: the LAN row should match the earlier n=44 LAN result
+(diff -1.49 uV, t(43) -3.55, p 0.000959, d -0.53). If it differs, the
+earlier run did not apply the same trial-level rejection; report the
+numbers from THIS script for all rows so the section is internally consistent.
+==============================================================================

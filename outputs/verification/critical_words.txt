@@ -1,0 +1,676 @@
+====================================================================================================
+CRITICAL WORDS AND TRIGGERED vs SKIPPED WORDS
+====================================================================================================
+
+Stimulus lines: 640   (4 lists x 160)
+Critical word found from differing versions: 560   from declared number: 80
+Declared-number check (on lines where versions differ):
+   num2 as 1-based    matches 560/560
+   num2 as 0-based    matches 0/560
+   num1 as 0-based    matches 0/560
+   num1 as 1-based    matches 0/560
+   -> using 'num2 as 1-based' for lines without differing versions
+Lines where versions differ at more than one word: 308 (first differing word taken as critical; usually the variable is reused later, e.g. print(animal))
+Lines with fewer than 3 triggered words (critical near the end): 0
+Words per line: 5-9   skipped (no trigger) per line: 2-6, total 2796
+Critical position (1-based): {2: 300, 3: 280, 4: 60}
+
+----------------------------------------------------------------------------------------------------
+LIST 1
+----------------------------------------------------------------------------------------------------
+  # code condition         crit  critical             +1             +2             line
+  0  110 well_formed          3  fruit                in             orchard        ["yum" for fruit in orchard if fruit == "apple"]
+  1  130 semantic             3  sunshine             in             jewelry        ["wear" for sunshine in jewelry if sunshine == "necklace"]  (declared)
+  2  130 semantic             3  design               in             swamp          ["avoid" for design in swamp if design == "alligator"]  (declared)
+  3  245 doubly_anomalous     2  up                   email          ==             print("reply") up email == "unread" else print("archive")
+  4  225 syntactic            2  supposing            offer          >              print("sell") supposing offer > 100 else print("keep")
+  5  110 well_formed          3  color                in             palette        ["paint" for color in palette if palette[color] == "warm"]
+  6  240 doubly_anomalous     2  "marathon"           in             forces:        for "marathon" in forces: print(marathon)
+  7  130 semantic             2  alarm                in             recipe:        for alarm in recipe: grams += recipe[alarm]
+  8  245 doubly_anomalous     4  versus               wall           if             [artwork for artwork versus wall if "p" in artwork]
+  9  130 semantic             2  case                 in             geometry:      for case in geometry: print(case)  (declared)
+ 10  130 semantic             3  scholar              in             garden         ["pull" for scholar in garden if garden[scholar] == "weed"]
+ 11  115 well_formed          2  if                   mail           ==             ["delete" if mail == "spam" else "read"]
+ 12  240 doubly_anomalous     2  "farmhouse"          in             band:          for "farmhouse" in band: print(farmhouse)
+ 13  240 doubly_anomalous     3  "failure"            in             accessories    ["wear" for "failure" in accessories if accessories[failure] == "gold"]
+ 14  220 syntactic            3  "animal"             in             shelter        ["adopt" for "animal" in shelter if shelter[animal] == "tamed"]
+ 15  220 syntactic            3  "student"            in             class          ["graduate" for "student" in class if class[student] == "senior"]
+ 16  240 doubly_anomalous     3  "cream"              in             interviews     ["hire" for "cream" in interviews if interviews[cream] == "pass"]
+ 17  225 syntactic            2  presuming            license        ==             ["renew" presuming license == "expired" else "use"]
+ 18  220 syntactic            2  "suit"               in             cards:         for "suit" in cards: print(suit)
+ 19  220 syntactic            2  "seasoning"          in             spices:        for "seasoning" in spices: print(seasoning)
+ 20  220 syntactic            3  "plant"              in             crops          ["harvest" for "plant" in crops if plant == "cabbage"]
+ 21  115 well_formed          4  in                   interest       if             [rate for rate in interest if rate < 0.15]
+ 22  225 syntactic            4  within               proceeds       if             [earnings for earnings within proceeds if earnings > 150]
+ 23  225 syntactic            3  within               produce:       print(fruit)   for fruit within produce: print(fruit)
+ 24  110 well_formed          2  job                  in             occupations:   for job in occupations: print(job)
+ 25  110 well_formed          3  button               in             keys           ["jump" for button in keys if keys[button] == "up"]
+ 26  130 semantic             3  yeast                in             grades         ["pass" for yeast in grades if grades[yeast] >= 70]  (declared)
+ 27  245 doubly_anomalous     3  than                 bouquet:       print(flower)  for flower than bouquet: print(flower)
+ 28  130 semantic             2  pocket               in             emotions:      for pocket in emotions: print(pocket)  (declared)
+ 29  225 syntactic            4  inside               garage         if             [car for car inside garage if "e" in car]
+ 30  115 well_formed          2  if                   inbox          ==             print("read") if inbox == "full" else print("done")
+ 31  115 well_formed          3  in                   kitchen:       print(appliance) for appliance in kitchen: print(appliance)
+ 32  110 well_formed          2  supply               in             backpack:      for supply in backpack: print(supply)
+ 33  115 well_formed          4  in                   ocean          if             [creature for creature in ocean if "o" in creature]
+ 34  245 doubly_anomalous     4  near                 probabilities  if             [odds for odds near probabilities if odds > 0.70]
+ 35  240 doubly_anomalous     3  "wheel"              in             felines        ["purr" for "wheel" in felines if wheel == "tiger"]
+ 36  130 semantic             3  brown                in             income         ["raise" for brown in income if income[brown] == "low"]  (declared)
+ 37  130 semantic             3  snake                in             calories       ["burn" for snake in calories if snake > 250]
+ 38  130 semantic             2  charter              in             condiments:    for charter in condiments: print(charter)
+ 39  245 doubly_anomalous     2  ordering             time           ==             ["morning" ordering time == "AM" else "night"]
+ 40  225 syntactic            2  whenever             fahrenheit     <              ["freezing" whenever fahrenheit < 32 else "rain"]
+ 41  130 semantic             3  rabbit               in             ruler          ["convert" for rabbit in ruler if ruler[rabbit] == "imperial"]  (declared)
+ 42  245 doubly_anomalous     2  throughout           battery        <              print("charge") throughout battery < 50 else print("use")
+ 43  130 semantic             2  cuisine              in             yards:         for cuisine in yards: feet = yards[cuisine] / 3
+ 44  115 well_formed          2  if                   placement      ==             ["winner" if placement == "first" else "other"]
+ 45  240 doubly_anomalous     2  "mutter"             in             dances:        for "mutter" in dances: print(mutter)
+ 46  115 well_formed          4  in                   offers         if             [amount for amount in offers if amount > 100]
+ 47  115 well_formed          3  in                   tracklist:     runtime        for song in tracklist: runtime += tracklist[song]
+ 48  240 doubly_anomalous     3  "tendency"           in             museum         ["view" for "tendency" in museum if tendency == "painting"]
+ 49  240 doubly_anomalous     2  "bathroom"           in             browser:       for "bathroom" in browser: pageviews += browser[bathroom]
+ 50  110 well_formed          2  direction            in             compass:       for direction in compass: print(direction)
+ 51  110 well_formed          3  centimeters          in             heights        ["tall" for centimeters in heights if centimeters > 180]
+ 52  245 doubly_anomalous     4  behind               paycut         if             [decrease for decrease behind paycut if decrease > -125]
+ 53  115 well_formed          2  if                   GPA            >              print("pass") if GPA > 2.0 else print("fail")
+ 54  220 syntactic            2  "utensil"            in             silverware:    for "utensil" in silverware: print(utensil)
+ 55  130 semantic             2  honor                in             aviary:        for honor in aviary: print(honor)  (declared)
+ 56  130 semantic             3  ally                 in             rack           ["wear" for ally in rack if ally == "cap"]
+ 57  115 well_formed          3  in                   colors:        print(hue)     for hue in colors: print(hue)
+ 58  240 doubly_anomalous     2  "neck"               in             measurement:   for "neck" in measurement: print(neck)
+ 59  130 semantic             3  teacup               in             cash           ["exchange" for teacup in cash if teacup == "euros"]  (declared)
+ 60  220 syntactic            2  "field"              in             science:       for "field" in science: print(field)
+ 61  245 doubly_anomalous     3  against              schedule:      minutes        for chore against schedule: minutes += schedule[chore]
+ 62  130 semantic             3  baseball             in             tardiness      ["penalize" for baseball in tardiness if tardiness[baseball] == "late"]  (declared)
+ 63  240 doubly_anomalous     3  "creed"              in             grades         ["fail" for "creed" in grades if creed < 70]
+ 64  225 syntactic            3  on                   cabinet:       print(liquor)  for liquor on cabinet: print(liquor)
+ 65  245 doubly_anomalous     2  beyond               train          ==             ["wait" beyond train == "late" else "board"]
+ 66  220 syntactic            3  "pounds"             in             weights        ["heavy" for "pounds" in weights if pounds > 200]
+ 67  130 semantic             3  speaker              in             bank           ["withdraw" for speaker in bank if bank[speaker] > 1000]  (declared)
+ 68  225 syntactic            2  presuming            forecast       <=             print("snow") presuming forecast <= 32 else print("rain")
+ 69  220 syntactic            2  "hours"              in             commute:       for "hours" in commute: minutes = commute[hours] * 60
+ 70  245 doubly_anomalous     3  under                forest:        print(tree)    for tree under forest: print(tree)
+ 71  225 syntactic            4  from                 savings        if             [funds for funds from savings if funds > 3000]
+ 72  110 well_formed          2  register             in             store:         for register in store: profit += store[register]
+ 73  130 semantic             3  ferry                in             garden         ["grow" for ferry in garden if garden[ferry] == "green"]
+ 74  110 well_formed          3  food                 in             lunch          ["eat" for food in lunch if lunch[food] == "pizza"]
+ 75  220 syntactic            3  "title"              in             books          ["keep" for "title" in books if books[title] == "new"]
+ 76  110 well_formed          2  game                 in             sports:        for game in sports: print(game)
+ 77  225 syntactic            3  from                 shop:          shelves        for aisle from shop: shelves += shop[aisle]
+ 78  130 semantic             3  message              in             furniture      ["sell" for message in furniture if furniture[message] == "glass"]  (declared)
+ 79  130 semantic             2  witch                in             dressings:     for witch in dressings: print(witch)
+ 80  110 well_formed          2  brew                 in             tea:           for brew in tea: print(brew)
+ 81  110 well_formed          2  animal               in             pets:          for animal in pets: print(animal)
+ 82  115 well_formed          2  if                   toss           ==             print("win") if toss == "heads" else print("loss")
+ 83  130 semantic             3  mice                 in             shapes         ["quadrilateral" for mice in shapes if shapes[mice] == 4]  (declared)
+ 84  240 doubly_anomalous     3  "taste"              in             pages          ["read" for "taste" in pages if taste < 100]
+ 85  240 doubly_anomalous     2  "plant"              in             theater:       for "plant" in theater: seats += theater[plant]
+ 86  245 doubly_anomalous     2  without              restroom       ==             print("enter") without restroom == "open" else print("wait")
+ 87  130 semantic             3  pulse                in             staff          ["promote" for pulse in staff if staff[pulse] == "secretary"]  (declared)
+ 88  240 doubly_anomalous     2  "dignity"            in             aquarium:      for "dignity" in aquarium: print(dignity)
+ 89  225 syntactic            4  from                 cast           if             [actor for actor from cast if "a" in actor]
+ 90  220 syntactic            2  "device"             in             electronics:   for "device" in electronics: print(device)
+ 91  115 well_formed          4  in                   jackpot        if             [winnings for winnings in jackpot if winnings > 1500]
+ 92  240 doubly_anomalous     2  "singer"             in             tank:          for "singer" in tank: print(singer)
+ 93  115 well_formed          2  if                   price          <              print("buy") if price < 50 else print("save")
+ 94  130 semantic             2  conscience           in             accomodations: for conscience in accomodations: print(conscience)
+ 95  110 well_formed          2  liquid               in             fridge:        for liquid in fridge: ounces += fridge[liquid]
+ 96  110 well_formed          3  beverage             in             caffeine       ["drink" for beverage in caffeine if caffeine[beverage] == "low"]
+ 97  115 well_formed          3  in                   calendar:      meetings       for day in calendar: meetings += calendar[day]
+ 98  130 semantic             3  bartender            in             pizza          ["add" for bartender in pizza if bartender == "cheese"]  (declared)
+ 99  225 syntactic            3  on                   menu:          calories       for meal on menu: calories += menu[meal]
+100  220 syntactic            3  "month"              in             seasons        ["warm" for "month" in seasons if seasons[month] != "winter"]
+101  225 syntactic            2  whenever             traffic        ==             print("drive") whenever traffic == "light" else print("detour")
+102  220 syntactic            2  "service"            in             fees:          for "service" in fees: expenses += fees[service]
+103  245 doubly_anomalous     2  backward             jackpot        >              print("gamble") backward jackpot > 50000 else print("skip")
+104  220 syntactic            2  "rate"               in             speed:         for "rate" in speed: print(rate)
+105  130 semantic             3  bottle               in             canine         ["howl" for bottle in canine if bottle == "wolf"]
+106  240 doubly_anomalous     3  "lightning"          in             closet         ["wear" for "lightning" in closet if lightning == "boots"]
+107  130 semantic             3  juice                in             people         ["single" for juice in people if people[juice] != "married"]
+108  110 well_formed          3  creature             in             zoo            ["roar" for creature in zoo if creature == "lion"]
+109  130 semantic             2  stove                in             bids:          for stove in bids: print(stove)
+110  245 doubly_anomalous     2  onward               length         >              ["long" onward length > 150 else "short"]
+111  130 semantic             2  brook                in             galaxy:        for brook in galaxy: print(brook)  (declared)
+112  245 doubly_anomalous     3  but                  counter:       total          for dishware but counter: total += counter[dishware]
+113  220 syntactic            3  "location"           in             countries      ["visit" for "location" in countries if location == "France"]
+114  225 syntactic            2  assuming             floors         <=             ["walk" assuming floors <= 5 else "elevator"]
+115  245 doubly_anomalous     4  underneath           computer       if             [folder for folder underneath computer if "s" in folder]
+116  115 well_formed          2  if                   number         >              ["positive" if number > 0 else "negative"]
+117  225 syntactic            2  whenever             fare           <=             print("ride") whenever fare <= 50 else print("pass")
+118  130 semantic             3  shout                in             shed           ["use" for shout in shed if shout == "shovel"]
+119  130 semantic             2  sail                 in             vocals:        for sail in vocals: print(sail)
+120  220 syntactic            2  "meat"               in             protein:       for "meat" in protein: print(meat)
+121  245 doubly_anomalous     4  plus                 field          if             [plant for plant plus field if "e" in plant]
+122  220 syntactic            3  "language"           in             subtitles      ["use" for "language" in subtitles if language == "English"]
+123  225 syntactic            2  assuming             words          <              ["read" assuming words < 1000 else "skim"]
+124  130 semantic             3  spill                in             officers       ["salute" for spill in officers if officers[spill] == "colonel"]  (declared)
+125  240 doubly_anomalous     2  "fight"              in             deck:          for "fight" in deck: points += deck[fight]
+126  110 well_formed          3  bird                 in             animals        ["fly" for bird in animals if animals[bird] == "air"]
+127  130 semantic             3  juggle               in             ages           ["adult" for juggle in ages if ages[juggle] >= 18]  (declared)
+128  110 well_formed          2  instrument           in             orchestra:     for instrument in orchestra: print(instrument)
+129  115 well_formed          2  if                   material       ==             ["recycle" if material == "wood" else "trash"]
+130  110 well_formed          3  herb                 in             seasonings     ["sprinkle" for herb in seasonings if herb == "thyme"]
+131  240 doubly_anomalous     2  "deposit"            in             transportation: for "deposit" in transportation: print(deposit)
+132  115 well_formed          2  if                   insect         ==             print("catch") if insect == "butterfly" else print("release")
+133  130 semantic             3  riot                 in             vehicles       ["rent" for riot in vehicles if riot == "van"]
+134  220 syntactic            2  "clothing"           in             wardrobe:      for "clothing" in wardrobe: print(clothing)
+135  110 well_formed          3  toy                  in             toybox         ["play" for toy in toybox if toybox[toy] == "soft"]
+136  115 well_formed          4  in                   payroll        if             [employee for employee in payroll if "i" in employee]
+137  130 semantic             2  conductor            in             amenities:     for conductor in amenities: print(conductor)  (declared)
+138  110 well_formed          2  sauce                in             pasta:         for sauce in pasta: print(sauce)
+139  130 semantic             2  purple               in             math:          for purple in math: print(purple)
+140  245 doubly_anomalous     3  beside               book:          pages          for chapter beside book: pages += book[chapter]
+141  225 syntactic            3  inside               pantry:        print(food)    for food inside pantry: print(food)
+142  240 doubly_anomalous     3  "hanger"             in             wallet         ["pay" for "hanger" in wallet if wallet[hanger] == "credit"]
+143  115 well_formed          3  in                   event:         people         for day in event: people += event[day]
+144  220 syntactic            3  "temperature"        in             drinks         ["sip" for "temperature" in drinks if drinks[temperature] == "hot"]
+145  225 syntactic            4  on                   body           if             [part for part on body if "a" in part]
+146  220 syntactic            3  "store"              in             mall           ["enter" for "store" in mall if mall[store] == "open"]
+147  130 semantic             3  mountain             in             book           ["read" for mountain in book if mountain == "introduction"]  (declared)
+148  115 well_formed          2  if                   distance       >              ["far" if distance > 50 else "close"]
+149  245 doubly_anomalous     2  around               bus            ==             print("sit") around bus == "empty" else print("stand")
+150  240 doubly_anomalous     3  "fixture"            in             bakery         ["buy" for "fixture" in bakery if fixture == "scone"]
+151  245 doubly_anomalous     2  yet                  dessert        ==             ["eat" yet dessert == "pie" else "skip"]
+152  225 syntactic            2  supposing            flower         ==             ["smell" supposing flower == "rose" else "skip"]
+153  245 doubly_anomalous     2  out                  caffeine       >              ["high" out caffeine > 400 else "low"]
+154  130 semantic             2  remote               in             mailbox:       for remote in mailbox: postage += mailbox[remote]
+155  130 semantic             3  trial                in             sweets         ["eat" for trial in sweets if trial == "caramel"]
+156  130 semantic             3  dress                in             freezer        ["cook" for dress in freezer if freezer[dress] == "raw"]
+157  225 syntactic            2  assuming             hotel          ==             print("stay") assuming hotel == "vacant" else print("skip")
+158  130 semantic             2  scheme               in             fabrics:       for scheme in fabrics: print(scheme)
+159  240 doubly_anomalous     3  "gravity"            in             snacks         ["eat" for "gravity" in snacks if snacks[gravity] == "salty"]
+
+----------------------------------------------------------------------------------------------------
+LIST 2
+----------------------------------------------------------------------------------------------------
+  # code condition         crit  critical             +1             +2             line
+  0  240 doubly_anomalous     3  "kick"               in             palette        ["paint" for "kick" in palette if palette[kick] == "warm"]
+  1  240 doubly_anomalous     3  "vinyl"              in             keys           ["jump" for "vinyl" in keys if keys[vinyl] == "up"]
+  2  110 well_formed          2  suit                 in             cards:         for suit in cards: print(suit)
+  3  220 syntactic            3  "dog"                in             canine         ["howl" for "dog" in canine if dog == "wolf"]
+  4  115 well_formed          4  in                   proceeds       if             [earnings for earnings in proceeds if earnings > 150]
+  5  240 doubly_anomalous     2  "irony"              in             occupations:   for "irony" in occupations: print(irony)
+  6  245 doubly_anomalous     2  without              mail           ==             ["delete" without mail == "spam" else "read"]
+  7  115 well_formed          3  in                   produce:       print(fruit)   for fruit in produce: print(fruit)
+  8  225 syntactic            3  from                 beverages:     print(drink)   for drink from beverages: print(drink)
+  9  225 syntactic            4  inside               runtime        if             [duration for duration inside runtime if duration < 110]
+ 10  130 semantic             2  pocket               in             emotions:      for pocket in emotions: print(pocket)  (declared)
+ 11  115 well_formed          2  if                   license        ==             ["renew" if license == "expired" else "use"]
+ 12  240 doubly_anomalous     2  "window"             in             backpack:      for "window" in backpack: print(window)
+ 13  245 doubly_anomalous     4  aboard               interest       if             [rate for rate aboard interest if rate < 0.15]
+ 14  130 semantic             2  plant                in             theater:       for plant in theater: seats += theater[plant]
+ 15  245 doubly_anomalous     4  minus                ocean          if             [creature for creature minus ocean if "o" in creature]
+ 16  220 syntactic            3  "status"             in             people         ["single" for "status" in people if people[status] != "married"]
+ 17  130 semantic             3  design               in             swamp          ["avoid" for design in swamp if design == "alligator"]  (declared)
+ 18  130 semantic             3  yeast                in             grades         ["pass" for yeast in grades if grades[yeast] >= 70]  (declared)
+ 19  130 semantic             2  case                 in             geometry:      for case in geometry: print(case)  (declared)
+ 20  110 well_formed          3  plant                in             crops          ["harvest" for plant in crops if plant == "cabbage"]
+ 21  115 well_formed          4  in                   garage         if             [car for car in garage if "e" in car]
+ 22  115 well_formed          2  if                   offer          >              print("sell") if offer > 100 else print("keep")
+ 23  130 semantic             3  brown                in             income         ["raise" for brown in income if income[brown] == "low"]  (declared)
+ 24  225 syntactic            2  supposing            medal          ==             ["first" supposing medal == "gold" else "other"]
+ 25  220 syntactic            2  "spread"             in             condiments:    for "spread" in condiments: print(spread)
+ 26  225 syntactic            2  assuming             budget         >              print("buy") assuming budget > 2000 else print("stop")
+ 27  130 semantic             3  taste                in             pages          ["read" for taste in pages if taste < 100]
+ 28  110 well_formed          3  student              in             class          ["graduate" for student in class if class[student] == "senior"]
+ 29  240 doubly_anomalous     3  "thesis"             in             orchard        ["yum" for "thesis" in orchard if thesis == "apple"]
+ 30  245 doubly_anomalous     3  underneath           kitchen:       print(appliance) for appliance underneath kitchen: print(appliance)
+ 31  130 semantic             3  failure              in             accessories    ["wear" for failure in accessories if accessories[failure] == "gold"]
+ 32  220 syntactic            2  "amount"             in             bids:          for "amount" in bids: print(amount)
+ 33  110 well_formed          2  seasoning            in             spices:        for seasoning in spices: print(seasoning)
+ 34  130 semantic             2  marathon             in             forces:        for marathon in forces: print(marathon)
+ 35  225 syntactic            4  within               team           if             [player for player within team if "n" in player]
+ 36  130 semantic             3  sunshine             in             jewelry        ["wear" for sunshine in jewelry if sunshine == "necklace"]  (declared)
+ 37  110 well_formed          3  animal               in             shelter        ["adopt" for animal in shelter if shelter[animal] == "tamed"]
+ 38  245 doubly_anomalous     2  beyond               inbox          ==             print("read") beyond inbox == "full" else print("done")
+ 39  220 syntactic            3  "plant"              in             garden         ["pull" for "plant" in garden if garden[plant] == "weed"]
+ 40  115 well_formed          3  in                   shop:          shelves        for aisle in shop: shelves += shop[aisle]
+ 41  245 doubly_anomalous     3  opposite             tracklist:     runtime        for song opposite tracklist: runtime += tracklist[song]
+ 42  110 well_formed          2  utensil              in             silverware:    for utensil in silverware: print(utensil)
+ 43  130 semantic             3  teacup               in             cash           ["exchange" for teacup in cash if teacup == "euros"]  (declared)
+ 44  240 doubly_anomalous     2  "bird"               in             store:         for "bird" in store: profit += store[bird]
+ 45  130 semantic             3  gravity              in             snacks         ["eat" for gravity in snacks if snacks[gravity] == "salty"]
+ 46  115 well_formed          3  in                   cabinet:       print(liquor)  for liquor in cabinet: print(liquor)
+ 47  110 well_formed          3  title                in             books          ["keep" for title in books if books[title] == "new"]
+ 48  115 well_formed          2  if                   forecast       <=             print("snow") if forecast <= 32 else print("rain")
+ 49  225 syntactic            3  within               mileage:       total          for year within mileage: total += mileage[year]
+ 50  240 doubly_anomalous     3  "ideology"           in             heights        ["tall" for "ideology" in heights if ideology > 180]
+ 51  130 semantic             3  speaker              in             bank           ["withdraw" for speaker in bank if bank[speaker] > 1000]  (declared)
+ 52  225 syntactic            3  from                 family:        print(member)  for member from family: print(member)
+ 53  220 syntactic            3  "car"                in             vehicles       ["rent" for "car" in vehicles if car == "van"]
+ 54  225 syntactic            2  presuming            discount       <=             print("purchase") presuming discount <= -100 else print("pass")
+ 55  110 well_formed          2  field                in             science:       for field in science: print(field)
+ 56  130 semantic             2  mutter               in             dances:        for mutter in dances: print(mutter)
+ 57  220 syntactic            2  "operation"          in             math:          for "operation" in math: print(operation)
+ 58  245 doubly_anomalous     2  concerning           GPA            >              print("pass") concerning GPA > 2.0 else print("fail")
+ 59  130 semantic             3  rabbit               in             ruler          ["convert" for rabbit in ruler if ruler[rabbit] == "imperial"]  (declared)
+ 60  240 doubly_anomalous     2  "patient"            in             sports:        for "patient" in sports: print(patient)
+ 61  130 semantic             3  message              in             furniture      ["sell" for message in furniture if furniture[message] == "glass"]  (declared)
+ 62  130 semantic             3  baseball             in             tardiness      ["penalize" for baseball in tardiness if tardiness[baseball] == "late"]  (declared)
+ 63  110 well_formed          2  hours                in             commute:       for hours in commute: minutes = commute[hours] * 60
+ 64  240 doubly_anomalous     3  "catch"              in             lunch          ["eat" for "catch" in lunch if lunch[catch] == "pizza"]
+ 65  245 doubly_anomalous     3  by                   colors:        print(hue)     for hue by colors: print(hue)
+ 66  245 doubly_anomalous     4  about                offers         if             [amount for amount about offers if amount > 100]
+ 67  225 syntactic            4  on                   clock          if             [hour for hour on clock if hour <= 6]
+ 68  130 semantic             3  tendency             in             museum         ["view" for tendency in museum if tendency == "painting"]
+ 69  220 syntactic            3  "hat"                in             rack           ["wear" for "hat" in rack if hat == "cap"]
+ 70  225 syntactic            2  supposing            days           ==             ["February" supposing days == 28 else "other"]
+ 71  130 semantic             2  honor                in             aviary:        for honor in aviary: print(honor)  (declared)
+ 72  115 well_formed          4  in                   savings        if             [funds for funds in savings if funds > 3000]
+ 73  220 syntactic            2  "sauce"              in             dressings:     for "sauce" in dressings: print(sauce)
+ 74  110 well_formed          3  pounds               in             weights        ["heavy" for pounds in weights if pounds > 200]
+ 75  130 semantic             2  fight                in             deck:          for fight in deck: points += deck[fight]
+ 76  115 well_formed          2  if                   fahrenheit     <              ["freezing" if fahrenheit < 32 else "rain"]
+ 77  245 doubly_anomalous     2  among                placement      ==             ["winner" among placement == "first" else "other"]
+ 78  220 syntactic            2  "letter"             in             mailbox:       for "letter" in mailbox: postage += mailbox[letter]
+ 79  240 doubly_anomalous     2  "drumstick"          in             compass:       for "drumstick" in compass: print(drumstick)
+ 80  110 well_formed          3  month                in             seasons        ["warm" for month in seasons if seasons[month] != "winter"]
+ 81  240 doubly_anomalous     2  "cotton"             in             pets:          for "cotton" in pets: print(animal)
+ 82  115 well_formed          2  if                   fare           <=             print("ride") if fare <= 50 else print("pass")
+ 83  225 syntactic            2  supposing            flight         ==             print("wait") supposing flight == "delayed" else print("board")
+ 84  115 well_formed          3  in                   menu:          calories       for meal in menu: calories += menu[meal]
+ 85  110 well_formed          2  service              in             fees:          for service in fees: expenses += fees[service]
+ 86  130 semantic             3  bartender            in             pizza          ["add" for bartender in pizza if bartender == "cheese"]  (declared)
+ 87  225 syntactic            3  on                   desk:          weight         for item on desk: weight += desk[item]
+ 88  220 syntactic            2  "lodging"            in             accomodations: for "lodging" in accomodations: print(lodging)
+ 89  240 doubly_anomalous     3  "excuse"             in             caffeine       ["drink" for "excuse" in caffeine if caffeine[excuse] == "low"]
+ 90  245 doubly_anomalous     2  through              number         >              ["positive" through number > 0 else "negative"]
+ 91  220 syntactic            2  "range"              in             vocals:        for "range" in vocals: print(range)
+ 92  130 semantic             2  singer               in             tank:          for singer in tank: print(singer)
+ 93  245 doubly_anomalous     4  between              jackpot        if             [winnings for winnings between jackpot if winnings > 1500]
+ 94  220 syntactic            3  "tool"               in             shed           ["use" for "tool" in shed if tool == "shovel"]
+ 95  130 semantic             3  lightning            in             closet         ["wear" for lightning in closet if lightning == "boots"]
+ 96  240 doubly_anomalous     2  "justice"            in             tea:           for "justice" in tea: print(brew)
+ 97  130 semantic             2  brook                in             galaxy:        for brook in galaxy: print(brook)  (declared)
+ 98  220 syntactic            2  "spice"              in             recipe:        for "spice" in recipe: grams += recipe[spice]
+ 99  245 doubly_anomalous     2  like                 toss           ==             print("win") like toss == "heads" else print("loss")
+100  130 semantic             3  mice                 in             shapes         ["quadrilateral" for mice in shapes if shapes[mice] == 4]  (declared)
+101  130 semantic             3  wheel                in             felines        ["purr" for wheel in felines if wheel == "tiger"]
+102  110 well_formed          3  location             in             countries      ["visit" for location in countries if location == "France"]
+103  130 semantic             2  farmhouse            in             band:          for farmhouse in band: print(farmhouse)
+104  225 syntactic            2  whenever             years          ==             ["decade" whenever years == 10 else "other"]
+105  130 semantic             3  pulse                in             staff          ["promote" for pulse in staff if staff[pulse] == "secretary"]  (declared)
+106  115 well_formed          4  in                   cast           if             [actor for actor in cast if "a" in actor]
+107  225 syntactic            4  within               humidity       if             [level for level within humidity if level < 60]
+108  225 syntactic            2  assuming             tickets        >=             print("exchange") assuming tickets >= 150 else print("wait")
+109  110 well_formed          2  device               in             electronics:   for device in electronics: print(device)
+110  245 doubly_anomalous     3  behind               calendar:      meetings       for day behind calendar: meetings += calendar[day]
+111  130 semantic             2  dignity              in             aquarium:      for dignity in aquarium: print(dignity)
+112  110 well_formed          2  rate                 in             speed:         for rate in speed: print(rate)
+113  115 well_formed          2  if                   traffic        ==             print("drive") if traffic == "light" else print("detour")
+114  240 doubly_anomalous     2  "bicycles"           in             fridge:        for "bicycles" in fridge: ounces += fridge[bicycles]
+115  130 semantic             3  cream                in             interviews     ["hire" for cream in interviews if interviews[cream] == "pass"]
+116  220 syntactic            3  "quantity"           in             calories       ["burn" for "quantity" in calories if quantity > 250]
+117  245 doubly_anomalous     2  down                 price          <              print("buy") down price < 50 else print("save")
+118  115 well_formed          2  if                   floors         <=             ["walk" if floors <= 5 else "elevator"]
+119  240 doubly_anomalous     3  "lounge"             in             zoo            ["roar" for "lounge" in zoo if lounge == "lion"]
+120  220 syntactic            2  "length"             in             yards:         for "length" in yards: feet = yards[length] / 3
+121  130 semantic             2  conductor            in             amenities:     for conductor in amenities: print(conductor)  (declared)
+122  245 doubly_anomalous     4  against              payroll        if             [employee for employee against payroll if "i" in employee]
+123  240 doubly_anomalous     3  "race"               in             seasonings     ["sprinkle" for "race" in seasonings if race == "thyme"]
+124  110 well_formed          3  store                in             mall           ["enter" for store in mall if mall[store] == "open"]
+125  245 doubly_anomalous     2  forward              distance       >              ["far" forward distance > 50 else "close"]
+126  110 well_formed          3  language             in             subtitles      ["use" for language in subtitles if language == "English"]
+127  240 doubly_anomalous     3  "strap"              in             animals        ["fly" for "strap" in animals if animals[strap] == "air"]
+128  115 well_formed          2  if                   flower         ==             ["smell" if flower == "rose" else "skip"]
+129  130 semantic             3  mountain             in             book           ["read" for mountain in book if mountain == "introduction"]  (declared)
+130  130 semantic             3  fixture              in             bakery         ["buy" for fixture in bakery if fixture == "scone"]
+131  240 doubly_anomalous     3  "visit"              in             toybox         ["play" for "visit" in toybox if toybox[visit] == "soft"]
+132  110 well_formed          2  clothing             in             wardrobe:      for clothing in wardrobe: print(clothing)
+133  220 syntactic            3  "vegetable"          in             garden         ["grow" for "vegetable" in garden if garden[vegetable] == "green"]
+134  220 syntactic            2  "cloth"              in             fabrics:       for "cloth" in fabrics: print(cloth)
+135  130 semantic             3  hanger               in             wallet         ["pay" for hanger in wallet if wallet[hanger] == "credit"]
+136  225 syntactic            4  from                 playground     if             [equipment for equipment from playground if "s" in equipment]
+137  240 doubly_anomalous     2  "dragon"             in             orchestra:     for "dragon" in orchestra: print(dragon)
+138  225 syntactic            2  assuming             refreshments   ==             ["eat" assuming refreshments == "crackers" else "skip"]
+139  130 semantic             3  juggle               in             ages           ["adult" for juggle in ages if ages[juggle] >= 18]  (declared)
+140  220 syntactic            3  "candy"              in             sweets         ["eat" for "candy" in sweets if candy == "caramel"]
+141  115 well_formed          2  if                   words          <              ["read" if words < 1000 else "skim"]
+142  130 semantic             3  spill                in             officers       ["salute" for spill in officers if officers[spill] == "colonel"]  (declared)
+143  115 well_formed          2  if                   hotel          ==             print("stay") if hotel == "vacant" else print("skip")
+144  245 doubly_anomalous     2  toward               material       ==             ["recycle" toward material == "wood" else "trash"]
+145  245 doubly_anomalous     2  yet                  insect         ==             print("catch") yet insect == "butterfly" else print("release")
+146  130 semantic             2  neck                 in             measurement:   for neck in measurement: print(neck)
+147  115 well_formed          4  in                   body           if             [part for part in body if "a" in part]
+148  130 semantic             2  deposit              in             transportation: for deposit in transportation: print(deposit)
+149  245 doubly_anomalous     3  off                  event:         people         for day off event: people += event[day]
+150  130 semantic             3  creed                in             grades         ["fail" for creed in grades if creed < 70]
+151  110 well_formed          3  temperature          in             drinks         ["sip" for temperature in drinks if drinks[temperature] == "hot"]
+152  225 syntactic            2  whenever             glass          ==             print("refill") whenever glass == "empty" else print("drink")
+153  110 well_formed          2  meat                 in             protein:       for meat in protein: print(meat)
+154  240 doubly_anomalous     2  "note"               in             pasta:         for "note" in pasta: print(note)
+155  225 syntactic            3  inside               cakes:         print(flavor)  for flavor inside cakes: print(flavor)
+156  115 well_formed          3  in                   pantry:        print(food)    for food in pantry: print(food)
+157  220 syntactic            3  "meat"               in             freezer        ["cook" for "meat" in freezer if freezer[meat] == "raw"]
+158  130 semantic             2  bathroom             in             browser:       for bathroom in browser: pageviews += browser[bathroom]
+159  225 syntactic            2  presuming            height         >              ["tall" presuming height > 180 else "short"]
+
+----------------------------------------------------------------------------------------------------
+LIST 3
+----------------------------------------------------------------------------------------------------
+  # code condition         crit  critical             +1             +2             line
+  0  245 doubly_anomalous     4  beside               proceeds       if             [earnings for earnings beside proceeds if earnings > 150]
+  1  115 well_formed          4  in                   runtime        if             [duration for duration in runtime if duration < 110]
+  2  130 semantic             3  kick                 in             palette        ["paint" for kick in palette if palette[kick] == "warm"]
+  3  130 semantic             2  bicycles             in             fridge:        for bicycles in fridge: ounces += fridge[bicycles]
+  4  110 well_formed          3  plant                in             garden         ["pull" for plant in garden if garden[plant] == "weed"]
+  5  110 well_formed          2  spread               in             condiments:    for spread in condiments: print(spread)
+  6  225 syntactic            2  presuming            email          ==             print("reply") presuming email == "unread" else print("archive")
+  7  245 doubly_anomalous     2  through              offer          >              print("sell") through offer > 100 else print("keep")
+  8  220 syntactic            3  "person"             in             interviews     ["hire" for "person" in interviews if interviews[person] == "pass"]
+  9  130 semantic             2  pocket               in             emotions:      for pocket in emotions: print(pocket)  (declared)
+ 10  130 semantic             3  brown                in             income         ["raise" for brown in income if income[brown] == "low"]  (declared)
+ 11  245 doubly_anomalous     2  like                 license        ==             ["renew" like license == "expired" else "use"]
+ 12  130 semantic             3  sunshine             in             jewelry        ["wear" for sunshine in jewelry if sunshine == "necklace"]  (declared)
+ 13  110 well_formed          3  dog                  in             canine         ["howl" for dog in canine if dog == "wolf"]
+ 14  115 well_formed          2  if                   medal          ==             ["first" if medal == "gold" else "other"]
+ 15  225 syntactic            4  on                   wall           if             [artwork for artwork on wall if "p" in artwork]
+ 16  240 doubly_anomalous     3  "trumpet"            in             class          ["graduate" for "trumpet" in class if class[trumpet] == "senior"]
+ 17  220 syntactic            2  "instrument"         in             band:          for "instrument" in band: print(instrument)
+ 18  115 well_formed          2  if                   budget         >              print("buy") if budget > 2000 else print("stop")
+ 19  240 doubly_anomalous     2  "disaster"           in             spices:        for "disaster" in spices: print(seasoning)
+ 20  110 well_formed          2  amount               in             bids:          for amount in bids: print(amount)
+ 21  130 semantic             2  case                 in             geometry:      for case in geometry: print(case)  (declared)
+ 22  130 semantic             3  design               in             swamp          ["avoid" for design in swamp if design == "alligator"]  (declared)
+ 23  115 well_formed          4  in                   team           if             [player for player in team if "n" in player]
+ 24  245 doubly_anomalous     4  despite              garage         if             [car for car despite garage if "e" in car]
+ 25  240 doubly_anomalous     2  "bush"               in             cards:         for "bush" in cards: print(bush)
+ 26  225 syntactic            2  supposing            time           ==             ["morning" supposing time == "AM" else "night"]
+ 27  115 well_formed          3  in                   beverages:     print(drink)   for drink in beverages: print(drink)
+ 28  220 syntactic            2  "service"            in             forces:        for "service" in forces: print(service)
+ 29  130 semantic             3  excuse               in             caffeine       ["drink" for excuse in caffeine if caffeine[excuse] == "low"]
+ 30  130 semantic             3  yeast                in             grades         ["pass" for yeast in grades if grades[yeast] >= 70]  (declared)
+ 31  220 syntactic            3  "cat"                in             felines        ["purr" for "cat" in felines if cat == "tiger"]
+ 32  225 syntactic            3  from                 bouquet:       print(flower)  for flower from bouquet: print(flower)
+ 33  225 syntactic            4  from                 probabilities  if             [odds for odds from probabilities if odds > 0.70]
+ 34  110 well_formed          3  status               in             people         ["single" for status in people if people[status] != "married"]
+ 35  240 doubly_anomalous     3  "hockey"             in             crops          ["harvest" for "hockey" in crops if hockey == "cabbage"]
+ 36  130 semantic             2  window               in             backpack:      for window in backpack: print(window)
+ 37  245 doubly_anomalous     3  minus                produce:       print(fruit)   for fruit minus produce: print(fruit)
+ 38  240 doubly_anomalous     3  "lilac"              in             shelter        ["adopt" for "lilac" in shelter if shelter[lilac] == "tamed"]
+ 39  220 syntactic            3  "jewelry"            in             accessories    ["wear" for "jewelry" in accessories if accessories[jewelry] == "gold"]
+ 40  130 semantic             3  strap                in             animals        ["fly" for strap in animals if animals[strap] == "air"]
+ 41  225 syntactic            3  within               forest:        print(tree)    for tree within forest: print(tree)
+ 42  110 well_formed          3  hat                  in             rack           ["wear" for hat in rack if hat == "cap"]
+ 43  240 doubly_anomalous     3  "knock"              in             books          ["keep" for "knock" in books if books[knock] == "new"]
+ 44  130 semantic             3  teacup               in             cash           ["exchange" for teacup in cash if teacup == "euros"]  (declared)
+ 45  130 semantic             3  catch                in             lunch          ["eat" for catch in lunch if lunch[catch] == "pizza"]
+ 46  115 well_formed          2  if                   days           ==             ["February" if days == 28 else "other"]
+ 47  130 semantic             3  speaker              in             bank           ["withdraw" for speaker in bank if bank[speaker] > 1000]  (declared)
+ 48  130 semantic             3  baseball             in             tardiness      ["penalize" for baseball in tardiness if tardiness[baseball] == "late"]  (declared)
+ 49  115 well_formed          4  in                   clock          if             [hour for hour in clock if hour <= 6]
+ 50  225 syntactic            2  presuming            train          ==             ["wait" presuming train == "late" else "board"]
+ 51  130 semantic             2  honor                in             aviary:        for honor in aviary: print(honor)  (declared)
+ 52  110 well_formed          2  operation            in             math:          for operation in math: print(operation)
+ 53  245 doubly_anomalous     3  unlike               shop:          shelves        for aisle unlike shop: shelves += shop[aisle]
+ 54  110 well_formed          2  letter               in             mailbox:       for letter in mailbox: postage += mailbox[letter]
+ 55  225 syntactic            4  within               paycut         if             [decrease for decrease within paycut if decrease > -125]
+ 56  245 doubly_anomalous     4  by                   savings        if             [funds for funds by savings if funds > 3000]
+ 57  240 doubly_anomalous     2  "cape"               in             science:       for "cape" in science: print(cape)
+ 58  110 well_formed          3  car                  in             vehicles       ["rent" for car in vehicles if car == "van"]
+ 59  130 semantic             2  patient              in             sports:        for patient in sports: print(patient)
+ 60  245 doubly_anomalous     3  about                cabinet:       print(liquor)  for liquor about cabinet: print(liquor)
+ 61  240 doubly_anomalous     2  "hostility"          in             silverware:    for "hostility" in silverware: print(hostility)
+ 62  220 syntactic            2  "unit"               in             measurement:   for "unit" in measurement: print(unit)
+ 63  245 doubly_anomalous     2  up                   fahrenheit     <              ["freezing" up fahrenheit < 32 else "rain"]
+ 64  220 syntactic            2  "website"            in             browser:       for "website" in browser: pageviews += browser[website]
+ 65  110 well_formed          2  sauce                in             dressings:     for sauce in dressings: print(sauce)
+ 66  220 syntactic            2  "style"              in             dances:        for "style" in dances: print(style)
+ 67  115 well_formed          3  in                   mileage:       total          for year in mileage: total += mileage[year]
+ 68  115 well_formed          3  in                   family:        print(member)  for member in family: print(member)
+ 69  115 well_formed          2  if                   discount       <=             print("purchase") if discount <= -100 else print("pass")
+ 70  130 semantic             3  message              in             furniture      ["sell" for message in furniture if furniture[message] == "glass"]  (declared)
+ 71  240 doubly_anomalous     3  "sunset"             in             weights        ["heavy" for "sunset" in weights if sunset > 200]
+ 72  130 semantic             3  rabbit               in             ruler          ["convert" for rabbit in ruler if ruler[rabbit] == "imperial"]  (declared)
+ 73  225 syntactic            3  inside               schedule:      minutes        for chore inside schedule: minutes += schedule[chore]
+ 74  225 syntactic            2  whenever             battery        <              print("charge") whenever battery < 50 else print("use")
+ 75  220 syntactic            3  "artwork"            in             museum         ["view" for "artwork" in museum if artwork == "painting"]
+ 76  240 doubly_anomalous     2  "glass"              in             commute:       for "glass" in commute: minutes = commute[glass] * 60
+ 77  130 semantic             2  note                 in             pasta:         for note in pasta: print(note)
+ 78  220 syntactic            3  "score"              in             grades         ["fail" for "score" in grades if score < 70]
+ 79  245 doubly_anomalous     2  to                   forecast       <=             print("snow") to forecast <= 32 else print("rain")
+ 80  115 well_formed          2  if                   years          ==             ["decade" if years == 10 else "other"]
+ 81  130 semantic             2  cotton               in             pets:          for cotton in pets: print(animal)
+ 82  245 doubly_anomalous     2  concerning           floors         <=             ["walk" concerning floors <= 5 else "elevator"]
+ 83  115 well_formed          2  if                   flight         ==             print("wait") if flight == "delayed" else print("board")
+ 84  245 doubly_anomalous     2  out                  fare           <=             print("ride") out fare <= 50 else print("pass")
+ 85  130 semantic             3  bartender            in             pizza          ["add" for bartender in pizza if bartender == "cheese"]  (declared)
+ 86  110 well_formed          2  lodging              in             accomodations: for lodging in accomodations: print(lodging)
+ 87  220 syntactic            3  "shoes"              in             closet         ["wear" for "shoes" in closet if shoes == "boots"]
+ 88  110 well_formed          2  spice                in             recipe:        for spice in recipe: grams += recipe[spice]
+ 89  225 syntactic            2  supposing            jackpot        >              print("gamble") supposing jackpot > 50000 else print("skip")
+ 90  130 semantic             3  lounge               in             zoo            ["roar" for lounge in zoo if lounge == "lion"]
+ 91  225 syntactic            2  whenever             length         >              ["long" whenever length > 150 else "short"]
+ 92  220 syntactic            3  "length"             in             pages          ["read" for "length" in pages if length < 100]
+ 93  220 syntactic            2  "room"               in             theater:       for "room" in theater: seats += theater[room]
+ 94  245 doubly_anomalous     4  onto                 cast           if             [actor for actor onto cast if "a" in actor]
+ 95  115 well_formed          3  in                   desk:          weight         for item in desk: weight += desk[item]
+ 96  225 syntactic            2  presuming            restroom       ==             print("enter") presuming restroom == "open" else print("wait")
+ 97  240 doubly_anomalous     3  "publication"        in             countries      ["visit" for "publication" in countries if publication == "France"]
+ 98  225 syntactic            3  on                   counter:       total          for dishware on counter: total += counter[dishware]
+ 99  130 semantic             2  justice              in             tea:           for justice in tea: print(brew)
+100  130 semantic             2  brook                in             galaxy:        for brook in galaxy: print(brook)  (declared)
+101  240 doubly_anomalous     3  "poster"             in             seasons        ["warm" for "poster" in seasons if seasons[poster] != "winter"]
+102  130 semantic             3  pulse                in             staff          ["promote" for pulse in staff if staff[pulse] == "secretary"]  (declared)
+103  115 well_formed          2  if                   tickets        >=             print("exchange") if tickets >= 150 else print("wait")
+104  245 doubly_anomalous     3  between              menu:          calories       for meal between menu: calories += menu[meal]
+105  110 well_formed          3  quantity             in             calories       ["burn" for quantity in calories if quantity > 250]
+106  220 syntactic            2  "mammal"             in             aquarium:      for "mammal" in aquarium: print(mammal)
+107  110 well_formed          3  tool                 in             shed           ["use" for tool in shed if tool == "shovel"]
+108  240 doubly_anomalous     2  "feather"            in             speed:         for "feather" in speed: print(feather)
+109  110 well_formed          2  range                in             vocals:        for range in vocals: print(range)
+110  115 well_formed          4  in                   humidity       if             [level for level in humidity if level < 60]
+111  130 semantic             2  irony                in             occupations:   for irony in occupations: print(irony)
+112  240 doubly_anomalous     2  "caterpillar"        in             electronics:   for "caterpillar" in electronics: print(caterpillar)
+113  245 doubly_anomalous     2  holding              traffic        ==             print("drive") holding traffic == "light" else print("detour")
+114  130 semantic             3  vinyl                in             keys           ["jump" for vinyl in keys if keys[vinyl] == "up"]
+115  240 doubly_anomalous     2  "salute"             in             fees:          for "salute" in fees: expenses += fees[salute]
+116  130 semantic             3  thesis               in             orchard        ["yum" for thesis in orchard if thesis == "apple"]
+117  130 semantic             3  mice                 in             shapes         ["quadrilateral" for mice in shapes if shapes[mice] == 4]  (declared)
+118  220 syntactic            2  "fish"               in             tank:          for "fish" in tank: print(fish)
+119  225 syntactic            4  on                   computer       if             [folder for folder on computer if "s" in folder]
+120  115 well_formed          2  if                   height         >              ["tall" if height > 180 else "short"]
+121  130 semantic             2  drumstick            in             compass:       for drumstick in compass: print(drumstick)
+122  225 syntactic            3  inside               book:          pages          for chapter inside book: pages += book[chapter]
+123  115 well_formed          2  if                   refreshments   ==             ["eat" if refreshments == "crackers" else "skip"]
+124  110 well_formed          3  vegetable            in             garden         ["grow" for vegetable in garden if garden[vegetable] == "green"]
+125  240 doubly_anomalous     2  "poetry"             in             wardrobe:      for "poetry" in wardrobe: print(poetry)
+126  130 semantic             3  spill                in             officers       ["salute" for spill in officers if officers[spill] == "colonel"]  (declared)
+127  130 semantic             3  mountain             in             book           ["read" for mountain in book if mountain == "introduction"]  (declared)
+128  130 semantic             3  juggle               in             ages           ["adult" for juggle in ages if ages[juggle] >= 18]  (declared)
+129  115 well_formed          2  if                   glass          ==             print("refill") if glass == "empty" else print("drink")
+130  130 semantic             3  race                 in             seasonings     ["sprinkle" for race in seasonings if race == "thyme"]
+131  110 well_formed          2  length               in             yards:         for length in yards: feet = yards[length] / 3
+132  130 semantic             2  dragon               in             orchestra:     for dragon in orchestra: print(dragon)
+133  245 doubly_anomalous     2  ordering             hotel          ==             print("stay") ordering hotel == "vacant" else print("skip")
+134  115 well_formed          3  in                   cakes:         print(flavor)  for flavor in cakes: print(flavor)
+135  110 well_formed          3  meat                 in             freezer        ["cook" for meat in freezer if freezer[meat] == "raw"]
+136  225 syntactic            4  inside               field          if             [plant for plant inside field if "e" in plant]
+137  240 doubly_anomalous     3  "experiment"         in             subtitles      ["use" for "experiment" in subtitles if experiment == "English"]
+138  245 doubly_anomalous     2  past                 flower         ==             ["smell" past flower == "rose" else "skip"]
+139  220 syntactic            3  "flavor"             in             snacks         ["eat" for "flavor" in snacks if snacks[flavor] == "salty"]
+140  130 semantic             3  visit                in             toybox         ["play" for visit in toybox if toybox[visit] == "soft"]
+141  220 syntactic            2  "mode"               in             transportation: for "mode" in transportation: print(mode)
+142  225 syntactic            2  whenever             dessert        ==             ["eat" whenever dessert == "pie" else "skip"]
+143  240 doubly_anomalous     2  "sky"                in             protein:       for "sky" in protein: print(sky)
+144  240 doubly_anomalous     3  "lung"               in             mall           ["enter" for "lung" in mall if mall[lung] == "open"]
+145  115 well_formed          4  in                   playground     if             [equipment for equipment in playground if "s" in equipment]
+146  130 semantic             3  ideology             in             heights        ["tall" for ideology in heights if ideology > 180]
+147  220 syntactic            2  "card"               in             deck:          for "card" in deck: points += deck[card]
+148  130 semantic             2  conductor            in             amenities:     for conductor in amenities: print(conductor)  (declared)
+149  220 syntactic            3  "card"               in             wallet         ["pay" for "card" in wallet if wallet[card] == "credit"]
+150  130 semantic             2  bird                 in             store:         for bird in store: profit += store[bird]
+151  245 doubly_anomalous     4  but                  body           if             [part for part but body if "a" in part]
+152  110 well_formed          3  candy                in             sweets         ["eat" for candy in sweets if candy == "caramel"]
+153  220 syntactic            3  "pastry"             in             bakery         ["buy" for "pastry" in bakery if pastry == "scone"]
+154  245 doubly_anomalous     3  plus                 pantry:        print(food)    for food plus pantry: print(food)
+155  245 doubly_anomalous     2  throughout           words          <              ["read" throughout words < 1000 else "skim"]
+156  240 doubly_anomalous     3  "farewell"           in             drinks         ["sip" for "farewell" in drinks if drinks[farewell] == "hot"]
+157  225 syntactic            2  assuming             caffeine       >              ["high" assuming caffeine > 400 else "low"]
+158  110 well_formed          2  cloth                in             fabrics:       for cloth in fabrics: print(cloth)
+159  225 syntactic            2  assuming             bus            ==             print("sit") assuming bus == "empty" else print("stand")
+
+----------------------------------------------------------------------------------------------------
+LIST 4
+----------------------------------------------------------------------------------------------------
+  # code condition         crit  critical             +1             +2             line
+  0  245 doubly_anomalous     2  around               medal          ==             ["first" around medal == "gold" else "other"]
+  1  110 well_formed          3  cat                  in             felines        ["purr" for cat in felines if cat == "tiger"]
+  2  110 well_formed          3  person               in             interviews     ["hire" for person in interviews if interviews[person] == "pass"]
+  3  220 syntactic            3  "color"              in             palette        ["paint" for "color" in palette if palette[color] == "warm"]
+  4  130 semantic             3  brown                in             income         ["raise" for brown in income if income[brown] == "low"]  (declared)
+  5  225 syntactic            4  within               interest       if             [rate for rate within interest if rate < 0.15]
+  6  220 syntactic            3  "button"             in             keys           ["jump" for "button" in keys if keys[button] == "up"]
+  7  130 semantic             3  poster               in             seasons        ["warm" for poster in seasons if seasons[poster] != "winter"]
+  8  130 semantic             2  case                 in             geometry:      for case in geometry: print(case)  (declared)
+  9  225 syntactic            2  supposing            inbox          ==             print("read") supposing inbox == "full" else print("done")
+ 10  240 doubly_anomalous     3  "juice"              in             people         ["single" for "juice" in people if people[juice] != "married"]
+ 11  110 well_formed          2  service              in             forces:        for service in forces: print(service)
+ 12  220 syntactic            2  "supply"             in             backpack:      for "supply" in backpack: print(supply)
+ 13  245 doubly_anomalous     3  versus               beverages:     print(drink)   for drink versus beverages: print(drink)
+ 14  130 semantic             3  lilac                in             shelter        ["adopt" for lilac in shelter if shelter[lilac] == "tamed"]
+ 15  245 doubly_anomalous     2  forward              budget         >              print("buy") forward budget > 2000 else print("stop")
+ 16  225 syntactic            4  inside               ocean          if             [creature for creature inside ocean if "o" in creature]
+ 17  220 syntactic            2  "job"                in             occupations:   for "job" in occupations: print(job)
+ 18  130 semantic             2  pocket               in             emotions:      for pocket in emotions: print(pocket)  (declared)
+ 19  110 well_formed          2  instrument           in             band:          for instrument in band: print(instrument)
+ 20  245 doubly_anomalous     4  than                 team           if             [player for player than team if "n" in player]
+ 21  115 well_formed          2  if                   time           ==             ["morning" if time == "AM" else "night"]
+ 22  115 well_formed          3  in                   bouquet:       print(flower)  for flower in bouquet: print(flower)
+ 23  130 semantic             3  yeast                in             grades         ["pass" for yeast in grades if grades[yeast] >= 70]  (declared)
+ 24  245 doubly_anomalous     4  unlike               runtime        if             [duration for duration unlike runtime if duration < 110]
+ 25  225 syntactic            3  inside               kitchen:       print(appliance) for appliance inside kitchen: print(appliance)
+ 26  130 semantic             2  salute               in             fees:          for salute in fees: expenses += fees[salute]
+ 27  220 syntactic            3  "fruit"              in             orchard        ["yum" for "fruit" in orchard if fruit == "apple"]
+ 28  130 semantic             2  disaster             in             spices:        for disaster in spices: print(seasoning)
+ 29  115 well_formed          2  if                   email          ==             print("reply") if email == "unread" else print("archive")
+ 30  130 semantic             3  design               in             swamp          ["avoid" for design in swamp if design == "alligator"]  (declared)
+ 31  240 doubly_anomalous     2  "stove"              in             bids:          for "stove" in bids: print(stove)
+ 32  115 well_formed          4  in                   wall           if             [artwork for artwork in wall if "p" in artwork]
+ 33  225 syntactic            2  whenever             mail           ==             ["delete" whenever mail == "spam" else "read"]
+ 34  130 semantic             3  sunshine             in             jewelry        ["wear" for sunshine in jewelry if sunshine == "necklace"]  (declared)
+ 35  240 doubly_anomalous     3  "bottle"             in             canine         ["howl" for "bottle" in canine if bottle == "wolf"]
+ 36  110 well_formed          3  jewelry              in             accessories    ["wear" for jewelry in accessories if accessories[jewelry] == "gold"]
+ 37  240 doubly_anomalous     2  "charter"            in             condiments:    for "charter" in condiments: print(charter)
+ 38  240 doubly_anomalous     3  "scholar"            in             garden         ["pull" for "scholar" in garden if garden[scholar] == "weed"]
+ 39  115 well_formed          4  in                   probabilities  if             [odds for odds in probabilities if odds > 0.70]
+ 40  220 syntactic            2  "direction"          in             compass:       for "direction" in compass: print(direction)
+ 41  130 semantic             3  knock                in             books          ["keep" for knock in books if books[knock] == "new"]
+ 42  220 syntactic            3  "food"               in             lunch          ["eat" for "food" in lunch if lunch[food] == "pizza"]
+ 43  225 syntactic            3  within               colors:        print(hue)     for hue within colors: print(hue)
+ 44  110 well_formed          2  website              in             browser:       for website in browser: pageviews += browser[website]
+ 45  240 doubly_anomalous     2  "remote"             in             mailbox:       for "remote" in mailbox: postage += mailbox[remote]
+ 46  115 well_formed          3  in                   forest:        print(tree)    for tree in forest: print(tree)
+ 47  225 syntactic            4  from                 offers         if             [amount for amount from offers if amount > 100]
+ 48  115 well_formed          3  in                   schedule:      minutes        for chore in schedule: minutes += schedule[chore]
+ 49  240 doubly_anomalous     2  "purple"             in             math:          for "purple" in math: print(purple)
+ 50  110 well_formed          3  artwork              in             museum         ["view" for artwork in museum if artwork == "painting"]
+ 51  220 syntactic            2  "game"               in             sports:        for "game" in sports: print(game)
+ 52  130 semantic             2  honor                in             aviary:        for honor in aviary: print(honor)  (declared)
+ 53  245 doubly_anomalous     2  past                 discount       <=             print("purchase") past discount <= -100 else print("pass")
+ 54  130 semantic             2  hostility            in             silverware:    for hostility in silverware: print(hostility)
+ 55  130 semantic             3  speaker              in             bank           ["withdraw" for speaker in bank if bank[speaker] > 1000]  (declared)
+ 56  225 syntactic            2  whenever             GPA            >              print("pass") whenever GPA > 2.0 else print("fail")
+ 57  115 well_formed          4  in                   paycut         if             [decrease for decrease in paycut if decrease > -125]
+ 58  225 syntactic            2  assuming             placement      ==             ["winner" assuming placement == "first" else "other"]
+ 59  110 well_formed          2  unit                 in             measurement:   for unit in measurement: print(unit)
+ 60  130 semantic             3  teacup               in             cash           ["exchange" for teacup in cash if teacup == "euros"]  (declared)
+ 61  240 doubly_anomalous     3  "ally"               in             rack           ["wear" for "ally" in rack if ally == "cap"]
+ 62  130 semantic             3  message              in             furniture      ["sell" for message in furniture if furniture[message] == "glass"]  (declared)
+ 63  220 syntactic            3  "centimeters"        in             heights        ["tall" for "centimeters" in heights if centimeters > 180]
+ 64  245 doubly_anomalous     3  onto                 family:        print(member)  for member onto family: print(member)
+ 65  220 syntactic            2  "register"           in             store:         for "register" in store: profit += store[register]
+ 66  115 well_formed          2  if                   train          ==             ["wait" if train == "late" else "board"]
+ 67  245 doubly_anomalous     4  opposite             clock          if             [hour for hour opposite clock if hour <= 6]
+ 68  240 doubly_anomalous     2  "witch"              in             dressings:     for "witch" in dressings: print(witch)
+ 69  245 doubly_anomalous     2  down                 days           ==             ["February" down days == 28 else "other"]
+ 70  130 semantic             2  sky                  in             protein:       for sky in protein: print(sky)
+ 71  115 well_formed          2  if                   battery        <              print("charge") if battery < 50 else print("use")
+ 72  130 semantic             3  lung                 in             mall           ["enter" for lung in mall if mall[lung] == "open"]
+ 73  245 doubly_anomalous     3  near                 mileage:       total          for year near mileage: total += mileage[year]
+ 74  130 semantic             3  baseball             in             tardiness      ["penalize" for baseball in tardiness if tardiness[baseball] == "late"]  (declared)
+ 75  130 semantic             3  rabbit               in             ruler          ["convert" for rabbit in ruler if ruler[rabbit] == "imperial"]  (declared)
+ 76  110 well_formed          2  style                in             dances:        for style in dances: print(style)
+ 77  110 well_formed          3  score                in             grades         ["fail" for score in grades if score < 70]
+ 78  240 doubly_anomalous     3  "riot"               in             vehicles       ["rent" for "riot" in vehicles if riot == "van"]
+ 79  225 syntactic            3  from                 tracklist:     runtime        for song from tracklist: runtime += tracklist[song]
+ 80  220 syntactic            2  "animal"             in             pets:          for "animal" in pets: print(animal)
+ 81  115 well_formed          2  if                   restroom       ==             print("enter") if restroom == "open" else print("wait")
+ 82  220 syntactic            3  "beverage"           in             caffeine       ["drink" for "beverage" in caffeine if caffeine[beverage] == "low"]
+ 83  110 well_formed          3  shoes                in             closet         ["wear" for shoes in closet if shoes == "boots"]
+ 84  240 doubly_anomalous     3  "snake"              in             calories       ["burn" for "snake" in calories if snake > 250]
+ 85  115 well_formed          3  in                   counter:       total          for dishware in counter: total += counter[dishware]
+ 86  110 well_formed          2  mammal               in             aquarium:      for mammal in aquarium: print(mammal)
+ 87  130 semantic             2  brook                in             galaxy:        for brook in galaxy: print(brook)  (declared)
+ 88  130 semantic             2  bush                 in             cards:         for bush in cards: print(bush)
+ 89  245 doubly_anomalous     2  toward               flight         ==             print("wait") toward flight == "delayed" else print("board")
+ 90  115 well_formed          4  in                   computer       if             [folder for folder in computer if "s" in folder]
+ 91  245 doubly_anomalous     2  to                   years          ==             ["decade" to years == 10 else "other"]
+ 92  110 well_formed          3  length               in             pages          ["read" for length in pages if length < 100]
+ 93  130 semantic             3  hockey               in             crops          ["harvest" for hockey in crops if hockey == "cabbage"]
+ 94  130 semantic             2  feather              in             speed:         for feather in speed: print(feather)
+ 95  240 doubly_anomalous     3  "shout"              in             shed           ["use" for "shout" in shed if shout == "shovel"]
+ 96  225 syntactic            2  assuming             price          <              print("buy") assuming price < 50 else print("save")
+ 97  240 doubly_anomalous     2  "sail"               in             vocals:        for "sail" in vocals: print(sail)
+ 98  115 well_formed          2  if                   length         >              ["long" if length > 150 else "short"]
+ 99  220 syntactic            2  "liquid"             in             fridge:        for "liquid" in fridge: ounces += fridge[liquid]
+100  225 syntactic            2  presuming            number         >              ["positive" presuming number > 0 else "negative"]
+101  225 syntactic            4  between              jackpot        if             [winnings for winnings between jackpot if winnings > 1500]
+102  240 doubly_anomalous     2  "alarm"              in             recipe:        for "alarm" in recipe: grams += recipe[alarm]
+103  240 doubly_anomalous     2  "conscience"         in             accomodations: for "conscience" in accomodations: print(conscience)
+104  110 well_formed          2  room                 in             theater:       for room in theater: seats += theater[room]
+105  225 syntactic            3  on                   calendar:      meetings       for day on calendar: meetings += calendar[day]
+106  130 semantic             3  mice                 in             shapes         ["quadrilateral" for mice in shapes if shapes[mice] == 4]  (declared)
+107  130 semantic             3  publication          in             countries      ["visit" for publication in countries if publication == "France"]
+108  225 syntactic            2  supposing            toss           ==             print("win") supposing toss == "heads" else print("loss")
+109  115 well_formed          2  if                   jackpot        >              print("gamble") if jackpot > 50000 else print("skip")
+110  130 semantic             3  pulse                in             staff          ["promote" for pulse in staff if staff[pulse] == "secretary"]  (declared)
+111  245 doubly_anomalous     3  despite              desk:          weight         for item despite desk: weight += desk[item]
+112  130 semantic             3  bartender            in             pizza          ["add" for bartender in pizza if bartender == "cheese"]  (declared)
+113  110 well_formed          2  fish                 in             tank:          for fish in tank: print(fish)
+114  245 doubly_anomalous     4  off                  humidity       if             [level for level off humidity if level < 60]
+115  220 syntactic            3  "creature"           in             zoo            ["roar" for "creature" in zoo if creature == "lion"]
+116  245 doubly_anomalous     2  onward               tickets        >=             print("exchange") onward tickets >= 150 else print("wait")
+117  130 semantic             3  trumpet              in             class          ["graduate" for trumpet in class if class[trumpet] == "senior"]
+118  130 semantic             2  caterpillar          in             electronics:   for caterpillar in electronics: print(caterpillar)
+119  220 syntactic            2  "brew"               in             tea:           for "brew" in tea: print(brew)
+120  225 syntactic            4  on                   payroll        if             [employee for employee on payroll if "i" in employee]
+121  245 doubly_anomalous     2  backward             height         >              ["tall" backward height > 180 else "short"]
+122  225 syntactic            2  presuming            insect         ==             print("catch") presuming insect == "butterfly" else print("release")
+123  110 well_formed          3  card                 in             wallet         ["pay" for card in wallet if wallet[card] == "credit"]
+124  130 semantic             2  conductor            in             amenities:     for conductor in amenities: print(conductor)  (declared)
+125  130 semantic             3  experiment           in             subtitles      ["use" for experiment in subtitles if experiment == "English"]
+126  240 doubly_anomalous     2  "scheme"             in             fabrics:       for "scheme" in fabrics: print(scheme)
+127  225 syntactic            3  within               event:         people         for day within event: people += event[day]
+128  220 syntactic            3  "herb"               in             seasonings     ["sprinkle" for "herb" in seasonings if herb == "thyme"]
+129  220 syntactic            2  "instrument"         in             orchestra:     for "instrument" in orchestra: print(instrument)
+130  130 semantic             2  cape                 in             science:       for cape in science: print(cape)
+131  110 well_formed          2  card                 in             deck:          for card in deck: points += deck[card]
+132  130 semantic             3  spill                in             officers       ["salute" for spill in officers if officers[spill] == "colonel"]  (declared)
+133  115 well_formed          4  in                   field          if             [plant for plant in field if "e" in plant]
+134  130 semantic             2  poetry               in             wardrobe:      for poetry in wardrobe: print(poetry)
+135  240 doubly_anomalous     3  "trial"              in             sweets         ["eat" for "trial" in sweets if trial == "caramel"]
+136  245 doubly_anomalous     2  among                glass          ==             print("refill") among glass == "empty" else print("drink")
+137  130 semantic             3  mountain             in             book           ["read" for mountain in book if mountain == "introduction"]  (declared)
+138  115 well_formed          2  if                   dessert        ==             ["eat" if dessert == "pie" else "skip"]
+139  245 doubly_anomalous     3  aboard               cakes:         print(flavor)  for flavor aboard cakes: print(flavor)
+140  220 syntactic            2  "sauce"              in             pasta:         for "sauce" in pasta: print(sauce)
+141  225 syntactic            2  presuming            material       ==             ["recycle" presuming material == "wood" else "trash"]
+142  110 well_formed          2  mode                 in             transportation: for mode in transportation: print(mode)
+143  115 well_formed          2  if                   bus            ==             print("sit") if bus == "empty" else print("stand")
+144  130 semantic             3  farewell             in             drinks         ["sip" for farewell in drinks if drinks[farewell] == "hot"]
+145  225 syntactic            2  supposing            distance       >              ["far" supposing distance > 50 else "close"]
+146  130 semantic             2  glass                in             commute:       for glass in commute: minutes = commute[glass] * 60
+147  110 well_formed          3  flavor               in             snacks         ["eat" for flavor in snacks if snacks[flavor] == "salty"]
+148  220 syntactic            3  "toy"                in             toybox         ["play" for "toy" in toybox if toybox[toy] == "soft"]
+149  240 doubly_anomalous     3  "dress"              in             freezer        ["cook" for "dress" in freezer if freezer[dress] == "raw"]
+150  115 well_formed          2  if                   caffeine       >              ["high" if caffeine > 400 else "low"]
+151  220 syntactic            3  "bird"               in             animals        ["fly" for "bird" in animals if animals[bird] == "air"]
+152  245 doubly_anomalous     2  holding              refreshments   ==             ["eat" holding refreshments == "crackers" else "skip"]
+153  130 semantic             3  sunset               in             weights        ["heavy" for sunset in weights if sunset > 200]
+154  240 doubly_anomalous     3  "ferry"              in             garden         ["grow" for "ferry" in garden if garden[ferry] == "green"]
+155  110 well_formed          3  pastry               in             bakery         ["buy" for pastry in bakery if pastry == "scone"]
+156  245 doubly_anomalous     4  under                playground     if             [equipment for equipment under playground if "s" in equipment]
+157  115 well_formed          3  in                   book:          pages          for chapter in book: pages += book[chapter]
+158  130 semantic             3  juggle               in             ages           ["adult" for juggle in ages if ages[juggle] >= 18]  (declared)
+159  240 doubly_anomalous     2  "cuisine"            in             yards:         for "cuisine" in yards: feet = yards[cuisine] / 3

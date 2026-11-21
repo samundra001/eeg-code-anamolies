@@ -1,0 +1,16 @@
+========================================================================
+EEGNET (simple) — task: 3class
+========================================================================
+Input        : 32 scalp channels x 232 samples (-100 to 800 ms)
+Tuning       : 10 participants, 8 random configs
+Best config  : {'lr': 0.001, 'dropout': 0.5, 'F1': 16, 'kern': 32, 'patience': 15}
+Evaluated on : 35 participants (not used for tuning)
+Chance       : 33.3%
+
+  Mean balanced accuracy : 44.68%
+  95% CI (across folds)  : [42.16%, 47.20%]
+  Above chance           : 33/35 participants
+  t-test vs chance       : one-sided p = 5.24e-11
+  Binomial test (pooled) : 1767/3943 correct, one-sided p = 1.01e-50
+  Experts 46.09% (n=21) vs Novices 42.56% (n=14): Welch t = 1.28, p = 0.2153
+========================================================================

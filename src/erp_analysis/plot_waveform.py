@@ -156,8 +156,8 @@ def main():
 
     fig.suptitle("Grand Average ERP Waveforms (n=54)", fontsize=14, fontweight="bold", y=1.02)
     plt.tight_layout()
-    out_path = OUT_DIR / "erp_waveforms.png"
-    plt.savefig(out_path, dpi=150, bbox_inches="tight")
+    out_path = OUT_DIR / "erp_waveforms.tiff"
+    plt.savefig(out_path,format = "tiff", dpi=300, bbox_inches="tight")
     plt.close()
     print(f"\nSaved: {out_path}")
 

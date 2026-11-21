@@ -1,0 +1,54 @@
+src/deep_learning/eegnet.py:85:            idx = int(row["epoch2_id"])
+src/data_processing/triplet_builder.py:253:            "epoch2_id":            int(e2["epoch_id"]),   # THE ONE THAT MATTERS FOR EEGNet
+src/data_processing/triplet_builder.py:258:            "epoch2_mne_string":    str(e2.get("mne_raw_string", "")),
+src/data_processing/verify_stimulus_trigger_mapping.py:278:#   - Trial ID, onset time, C_code, condition, manipulation, item_id, epoch2_id
+src/data_processing/verify_stimulus_trigger_mapping.py:317:    lines.append("The epoch2_id is the MNE epoch index to use for EEG signal extraction.")
+src/data_processing/verify_stimulus_trigger_mapping.py:341:            epoch2_id = int(row["epoch2_id"]) if pd.notna(row.get("epoch2_id")) else "?"
+src/data_processing/verify_stimulus_trigger_mapping.py:347:                f"{condition:<30} {manip:<12} {str(item_id):<9} {epoch2_id}"
+src/data_processing/verify_stimulus_trigger_mapping.py:362:            epoch2_id = int(row["epoch2_id"]) if pd.notna(row.get("epoch2_id")) else "?"
+src/data_processing/verify_stimulus_trigger_mapping.py:370:                         f"  |  item_id={item_id}  |  epoch2_id={epoch2_id}")
+src/data_processing/visual_and_label.py:162:# The epoch2_id column is preserved exactly as Script 2 produced it — it
+src/data_processing/visual_and_label.py:211:# epoch2_id, labels) come first so the file is readable without scrolling.
+src/data_processing/visual_and_label.py:213:# epoch2_id is the single most important column in this table. It is the
+src/data_processing/visual_and_label.py:214:# integer you pass to epochs[epoch2_id] to extract the EEG signal tensor
+src/data_processing/visual_and_label.py:241:        "epoch2_id",           # <- index into MNE epochs for EEG signal
+src/data_processing/visual_and_label.py:386:# Fig 7 — epoch2_id coverage across the full recording
+src/data_processing/visual_and_label.py:552:def make_figure_7_epoch2id_coverage(df: pd.DataFrame, subject: str) -> plt.Figure:
+src/data_processing/visual_and_label.py:556:        epoch2_id = int(row["epoch2_id"]) if pd.notna(row.get("epoch2_id")) else 0
+src/data_processing/visual_and_label.py:560:        ax.scatter(epoch2_id, trial_id, color=color, alpha=0.6, s=15)
+src/data_processing/visual_and_label.py:565:    ax.set_xlabel("epoch2_id (MNE epoch index for EEG signal extraction)")
+src/data_processing/visual_and_label.py:568:        f"{subject} — epoch2_id coverage across full recording\n"
+src/data_processing/visual_and_label.py:700:    fig7 = make_figure_7_epoch2id_coverage(labeled_df, subject)
+src/data_processing/visual_and_label.py:701:    save_fig(fig7, fig_dir / f"{subject}_fig7_epoch2id_coverage.png")
+src/data_processing/visual_and_label.py:720:    print(f"    -> use epoch2_id column to index MNE epochs for EEG signal extraction")
+src/erp_analysis/expertise_condition_interaction_test.py:117:        trial_idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/temporal_dynamics.py:124:            syn_idx = df[df["condition"] == COND_SYN]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/temporal_dynamics.py:125:            wf_idx  = df[df["condition"] == COND_WF ]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/topo_by_expert.py:98:        syn_idx = df[df["condition"] == COND_SYN]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/topo_by_expert.py:99:        wf_idx  = df[df["condition"] == COND_WF ]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/plot_waveform.py:83:                idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/verify_labels_by_parsing.py:6:Syntactically invalid lines (222/227) and doubly anomalous lines (242/247)
+src/erp_analysis/verify_labels_by_parsing.py:7:should fail to parse; well-formed (112/117) and semantic (132) lines should
+src/erp_analysis/verify_labels_by_parsing.py:22:     (112:20, 117:20, 132:40, 222:20, 227:20, 242:20, 247:20).
+src/erp_analysis/verify_labels_by_parsing.py:55:    112: "well_formed", 117: "well_formed", 132: "semantically_implausible",
+src/erp_analysis/verify_labels_by_parsing.py:56:    222: "syntactically_invalid", 227: "syntactically_invalid",
+src/erp_analysis/verify_labels_by_parsing.py:57:    242: "doubly_anomalous", 247: "doubly_anomalous",
+src/erp_analysis/verify_labels_by_parsing.py:60:EEG_PROFILE = {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}
+src/erp_analysis/lan_artifact_robustness_check.py:113:        trial_idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/lan_artifact_robustness_check.py:151:        ids = df[df["condition"] == cond]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/plot_topo.py:73:        syn_idx = df[df["condition"] == COND_SYN]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/plot_topo.py:74:        wf_idx  = df[df["condition"] == COND_WF ]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/statistical_table.py:165:            idx = df[df["condition"]==cond]["epoch2_id"]\
+src/erp_analysis/lan_window_and_reference_robustness.py:109:    wf_idx  = df[df["condition"] == "well_formed"]["epoch2_id"].values.astype(int)
+src/erp_analysis/lan_window_and_reference_robustness.py:110:    syn_idx = df[df["condition"] == "syntactically_invalid"]["epoch2_id"].values.astype(int)
+src/erp_analysis/cluster_permutation.py:86:            syn_idx = df[df["condition"]==COND_SYN]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/cluster_permutation.py:87:            wf_idx  = df[df["condition"]==COND_WF ]["epoch2_id"].dropna().astype(int).tolist()
+src/erp_analysis/pz_suppression_test.py:133:            idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/artifact_robustness_all_effects.py:119:        idx = df[df["condition"] == cond]["epoch2_id"].dropna().astype(int).values
+src/erp_analysis/expert_analysis.py:145:            idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/reference_audit_and_fix.py:160:        idx = df[df["condition"] == cond]["epoch2_id"].values.astype(int)
+src/erp_analysis/average_erp_analysis.py:123:#      a. Select the epoch2_id rows for that condition
+src/erp_analysis/average_erp_analysis.py:177:            epoch_idx  = cond_df["epoch2_id"].values.astype(int)
+src/classification/feature_extraction.py:188:        epoch_idx = df["epoch2_id"].values.astype(int)
+src/classification/feature_extraction.py:191:            print(f"    WARNING: {(~valid).sum()} epoch2_id out of range")
+src/classification/feature_extraction.py:255:            "epoch2_id": df["epoch2_id"].values,

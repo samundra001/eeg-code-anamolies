@@ -1,0 +1,32 @@
+======================================================================
+FORMAL EXPERTISE x CONDITION INTERACTION TEST
+======================================================================
+
+Expert  n=31: mean diff = -2.211 uV (SD=3.427)
+Novice  n=23: mean diff = -1.155 uV (SD=2.806)
+
+METHOD 1 — Independent-samples t-test on difference scores
+(this IS the group x condition interaction test)
+  Welch's t = -1.2445, p = 0.2190, d = -0.3324
+  NO significant interaction
+
+METHOD 2 — Full 2x2 mixed ANOVA (cross-check)
+  Columns returned by this pingouin version: ['Source', 'SS', 'DF1', 'DF2', 'MS', 'F', 'p_unc', 'np2', 'eps']
+     Source        SS  DF1  DF2        MS         F    p_unc      np2  eps
+      group 23.099846    1   52 23.099846  1.295752 0.260208 0.024312  NaN
+  condition 83.755245    1   52 83.755245 16.573477 0.000160 0.241689  1.0
+Interaction  7.373791    1   52  7.373791  1.459125 0.232535 0.027294  NaN
+
+  Could not auto-detect the p-value column for this pingouin version. See the full table above and read the interaction row's p-value manually.
+
+======================================================================
+INTERPRETATION
+======================================================================
+If Method 1 (and Method 2, if run) show a NON-significant
+interaction, this means: the LAN effect size difference between
+Expert and Novice groups is not itself statistically reliable,
+even though the effect reached significance in Experts alone and
+not in Novices. This is the correct, conservative conclusion --
+'significant in one group, not the other' does NOT by itself
+demonstrate a true group difference, and should not be reported
+as if it does.

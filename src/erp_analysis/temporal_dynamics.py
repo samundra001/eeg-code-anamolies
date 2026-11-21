@@ -244,7 +244,7 @@ ax2.legend(fontsize=9, loc="upper right")
 ax2.grid(alpha=0.3)
 
 plt.tight_layout()
-plt.savefig(OUT_DIR / "temporal_dynamics_expert_vs_novice_v2.png", dpi=150, bbox_inches="tight")
+plt.savefig(OUT_DIR / "temporal_dynamics_expert_vs_novice_v2.tiff", format='tiff', dpi=300, bbox_inches="tight")
 plt.close()
 print(f"\nSaved: temporal_dynamics_expert_vs_novice_v2.png")
 

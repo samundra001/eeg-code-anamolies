@@ -1,0 +1,641 @@
+list,start_line,file_code,critical_line,critical_parses,whole_parses,c_code,condition
+1,16,110,"[""yum"" for fruit in orchard if fruit == ""apple""]",True,True,112,well_formed
+1,21,130,"[""wear"" for sunshine in jewelry if sunshine == ""necklace""]",True,True,132,semantically_implausible
+1,26,130,"[""avoid"" for design in swamp if design == ""alligator""]",True,True,132,semantically_implausible
+1,31,245,"print(""reply"") up email == ""unread"" else print(""archive"")",False,False,247,doubly_anomalous
+1,36,225,"print(""sell"") supposing offer > 100 else print(""keep"")",False,False,227,syntactically_invalid
+1,41,110,"[""paint"" for color in palette if palette[color] == ""warm""]",True,True,112,well_formed
+1,46,240,"for ""marathon"" in forces: print(marathon)",False,False,242,doubly_anomalous
+1,51,130,for alarm in recipe: grams += recipe[alarm],True,True,132,semantically_implausible
+1,56,245,"[artwork for artwork versus wall if ""p"" in artwork]",False,False,247,doubly_anomalous
+1,61,130,for case in geometry: print(case),True,True,132,semantically_implausible
+1,66,130,"[""pull"" for scholar in garden if garden[scholar] == ""weed""]",True,True,132,semantically_implausible
+1,71,115,"[""delete"" if mail == ""spam"" else ""read""]",True,True,117,well_formed
+1,76,240,"for ""farmhouse"" in band: print(farmhouse)",False,False,242,doubly_anomalous
+1,81,240,"[""wear"" for ""failure"" in accessories if accessories[failure] == ""gold""]",False,False,242,doubly_anomalous
+1,86,220,"[""adopt"" for ""animal"" in shelter if shelter[animal] == ""tamed""]",False,False,222,syntactically_invalid
+1,91,220,"[""graduate"" for ""student"" in class if class[student] == ""senior""]",False,False,222,syntactically_invalid
+1,96,240,"[""hire"" for ""cream"" in interviews if interviews[cream] == ""pass""]",False,False,242,doubly_anomalous
+1,101,225,"[""renew"" presuming license == ""expired"" else ""use""]",False,False,227,syntactically_invalid
+1,106,220,"for ""suit"" in cards: print(suit)",False,False,222,syntactically_invalid
+1,111,220,"for ""seasoning"" in spices: print(seasoning)",False,False,222,syntactically_invalid
+1,116,220,"[""harvest"" for ""plant"" in crops if plant == ""cabbage""]",False,False,222,syntactically_invalid
+1,121,115,[rate for rate in interest if rate < 0.15],True,True,117,well_formed
+1,126,225,[earnings for earnings within proceeds if earnings > 150],False,False,227,syntactically_invalid
+1,131,225,for fruit within produce: print(fruit),False,False,227,syntactically_invalid
+1,136,110,for job in occupations: print(job),True,True,112,well_formed
+1,141,110,"[""jump"" for button in keys if keys[button] == ""up""]",True,True,112,well_formed
+1,146,130,"[""pass"" for yeast in grades if grades[yeast] >= 70]",True,True,132,semantically_implausible
+1,151,245,for flower than bouquet: print(flower),False,False,247,doubly_anomalous
+1,156,130,for pocket in emotions: print(pocket),True,True,132,semantically_implausible
+1,161,225,"[car for car inside garage if ""e"" in car]",False,False,227,syntactically_invalid
+1,166,115,"print(""read"") if inbox == ""full"" else print(""done"")",True,True,117,well_formed
+1,171,115,for appliance in kitchen: print(appliance),True,True,117,well_formed
+1,176,110,for supply in backpack: print(supply),True,True,112,well_formed
+1,181,115,"[creature for creature in ocean if ""o"" in creature]",True,True,117,well_formed
+1,186,245,[odds for odds near probabilities if odds > 0.70],False,False,247,doubly_anomalous
+1,191,240,"[""purr"" for ""wheel"" in felines if wheel == ""tiger""]",False,False,242,doubly_anomalous
+1,196,130,"[""raise"" for brown in income if income[brown] == ""low""]",True,True,132,semantically_implausible
+1,201,130,"[""burn"" for snake in calories if snake > 250]",True,True,132,semantically_implausible
+1,206,130,for charter in condiments: print(charter),True,True,132,semantically_implausible
+1,211,245,"[""morning"" ordering time == ""AM"" else ""night""]",False,False,247,doubly_anomalous
+1,216,225,"[""freezing"" whenever fahrenheit < 32 else ""rain""]",False,False,227,syntactically_invalid
+1,221,130,"[""convert"" for rabbit in ruler if ruler[rabbit] == ""imperial""]",True,True,132,semantically_implausible
+1,226,245,"print(""charge"") throughout battery < 50 else print(""use"")",False,False,247,doubly_anomalous
+1,231,130,for cuisine in yards: feet = yards[cuisine] / 3,True,True,132,semantically_implausible
+1,236,115,"[""winner"" if placement == ""first"" else ""other""]",True,True,117,well_formed
+1,241,240,"for ""mutter"" in dances: print(mutter)",False,False,242,doubly_anomalous
+1,246,115,[amount for amount in offers if amount > 100],True,True,117,well_formed
+1,251,115,for song in tracklist: runtime += tracklist[song],True,True,117,well_formed
+1,256,240,"[""view"" for ""tendency"" in museum if tendency == ""painting""]",False,False,242,doubly_anomalous
+1,261,240,"for ""bathroom"" in browser: pageviews += browser[bathroom]",False,False,242,doubly_anomalous
+1,266,110,for direction in compass: print(direction),True,True,112,well_formed
+1,271,110,"[""tall"" for centimeters in heights if centimeters > 180]",True,True,112,well_formed
+1,276,245,[decrease for decrease behind paycut if decrease > -125],False,False,247,doubly_anomalous
+1,281,115,"print(""pass"") if GPA > 2.0 else print(""fail"")",True,True,117,well_formed
+1,286,220,"for ""utensil"" in silverware: print(utensil)",False,False,222,syntactically_invalid
+1,291,130,for honor in aviary: print(honor),True,True,132,semantically_implausible
+1,296,130,"[""wear"" for ally in rack if ally == ""cap""]",True,True,132,semantically_implausible
+1,301,115,for hue in colors: print(hue),True,True,117,well_formed
+1,306,240,"for ""neck"" in measurement: print(neck)",False,False,242,doubly_anomalous
+1,311,130,"[""exchange"" for teacup in cash if teacup == ""euros""]",True,True,132,semantically_implausible
+1,316,220,"for ""field"" in science: print(field)",False,False,222,syntactically_invalid
+1,321,245,for chore against schedule: minutes += schedule[chore],False,False,247,doubly_anomalous
+1,326,130,"[""penalize"" for baseball in tardiness if tardiness[baseball] == ""late""]",True,True,132,semantically_implausible
+1,331,240,"[""fail"" for ""creed"" in grades if creed < 70]",False,False,242,doubly_anomalous
+1,336,225,for liquor on cabinet: print(liquor),False,False,227,syntactically_invalid
+1,341,245,"[""wait"" beyond train == ""late"" else ""board""]",False,False,247,doubly_anomalous
+1,346,220,"[""heavy"" for ""pounds"" in weights if pounds > 200]",False,False,222,syntactically_invalid
+1,351,130,"[""withdraw"" for speaker in bank if bank[speaker] > 1000]",True,True,132,semantically_implausible
+1,356,225,"print(""snow"") presuming forecast <= 32 else print(""rain"")",False,False,227,syntactically_invalid
+1,361,220,"for ""hours"" in commute: minutes = commute[hours] * 60",False,False,222,syntactically_invalid
+1,366,245,for tree under forest: print(tree),False,False,247,doubly_anomalous
+1,371,225,[funds for funds from savings if funds > 3000],False,False,227,syntactically_invalid
+1,376,110,for register in store: profit += store[register],True,True,112,well_formed
+1,381,130,"[""grow"" for ferry in garden if garden[ferry] == ""green""]",True,True,132,semantically_implausible
+1,386,110,"[""eat"" for food in lunch if lunch[food] == ""pizza""]",True,True,112,well_formed
+1,391,220,"[""keep"" for ""title"" in books if books[title] == ""new""]",False,False,222,syntactically_invalid
+1,396,110,for game in sports: print(game),True,True,112,well_formed
+1,401,225,for aisle from shop: shelves += shop[aisle],False,False,227,syntactically_invalid
+1,406,130,"[""sell"" for message in furniture if furniture[message] == ""glass""]",True,True,132,semantically_implausible
+1,411,130,for witch in dressings: print(witch),True,True,132,semantically_implausible
+1,416,110,for brew in tea: print(brew),True,True,112,well_formed
+1,421,110,for animal in pets: print(animal),True,True,112,well_formed
+1,426,115,"print(""win"") if toss == ""heads"" else print(""loss"")",True,True,117,well_formed
+1,431,130,"[""quadrilateral"" for mice in shapes if shapes[mice] == 4]",True,True,132,semantically_implausible
+1,436,240,"[""read"" for ""taste"" in pages if taste < 100]",False,False,242,doubly_anomalous
+1,441,240,"for ""plant"" in theater: seats += theater[plant]",False,False,242,doubly_anomalous
+1,446,245,"print(""enter"") without restroom == ""open"" else print(""wait"")",False,False,247,doubly_anomalous
+1,451,130,"[""promote"" for pulse in staff if staff[pulse] == ""secretary""]",True,True,132,semantically_implausible
+1,456,240,"for ""dignity"" in aquarium: print(dignity)",False,False,242,doubly_anomalous
+1,461,225,"[actor for actor from cast if ""a"" in actor]",False,False,227,syntactically_invalid
+1,466,220,"for ""device"" in electronics: print(device)",False,False,222,syntactically_invalid
+1,471,115,[winnings for winnings in jackpot if winnings > 1500],True,True,117,well_formed
+1,476,240,"for ""singer"" in tank: print(singer)",False,False,242,doubly_anomalous
+1,481,115,"print(""buy"") if price < 50 else print(""save"")",True,True,117,well_formed
+1,486,130,for conscience in accomodations: print(conscience),True,True,132,semantically_implausible
+1,491,110,for liquid in fridge: ounces += fridge[liquid],True,False,112,well_formed
+1,496,110,"[""drink"" for beverage in caffeine if caffeine[beverage] == ""low""]",True,True,112,well_formed
+1,501,115,for day in calendar: meetings += calendar[day],True,True,117,well_formed
+1,506,130,"[""add"" for bartender in pizza if bartender == ""cheese""]",True,True,132,semantically_implausible
+1,511,225,for meal on menu: calories += menu[meal],False,False,227,syntactically_invalid
+1,516,220,"[""warm"" for ""month"" in seasons if seasons[month] != ""winter""]",False,False,222,syntactically_invalid
+1,521,225,"print(""drive"") whenever traffic == ""light"" else print(""detour"")",False,False,227,syntactically_invalid
+1,526,220,"for ""service"" in fees: expenses += fees[service]",False,False,222,syntactically_invalid
+1,531,245,"print(""gamble"") backward jackpot > 50000 else print(""skip"")",False,False,247,doubly_anomalous
+1,536,220,"for ""rate"" in speed: print(rate)",False,False,222,syntactically_invalid
+1,541,130,"[""howl"" for bottle in canine if bottle == ""wolf""]",True,True,132,semantically_implausible
+1,546,240,"[""wear"" for ""lightning"" in closet if lightning == ""boots""]",False,False,242,doubly_anomalous
+1,551,130,"[""single"" for juice in people if people[juice] != ""married""]",True,True,132,semantically_implausible
+1,556,110,"[""roar"" for creature in zoo if creature == ""lion""]",True,True,112,well_formed
+1,561,130,for stove in bids: print(stove),True,True,132,semantically_implausible
+1,566,245,"[""long"" onward length > 150 else ""short""]",False,False,247,doubly_anomalous
+1,571,130,for brook in galaxy: print(brook),True,True,132,semantically_implausible
+1,576,245,for dishware but counter: total += counter[dishware],False,False,247,doubly_anomalous
+1,581,220,"[""visit"" for ""location"" in countries if location == ""France""]",False,False,222,syntactically_invalid
+1,586,225,"[""walk"" assuming floors <= 5 else ""elevator""]",False,False,227,syntactically_invalid
+1,591,245,"[folder for folder underneath computer if ""s"" in folder]",False,False,247,doubly_anomalous
+1,596,115,"[""positive"" if number > 0 else ""negative""]",True,True,117,well_formed
+1,601,225,"print(""ride"") whenever fare <= 50 else print(""pass"")",False,False,227,syntactically_invalid
+1,606,130,"[""use"" for shout in shed if shout == ""shovel""]",True,True,132,semantically_implausible
+1,611,130,for sail in vocals: print(sail),True,True,132,semantically_implausible
+1,616,220,"for ""meat"" in protein: print(meat)",False,False,222,syntactically_invalid
+1,621,245,"[plant for plant plus field if ""e"" in plant]",False,False,247,doubly_anomalous
+1,626,220,"[""use"" for ""language"" in subtitles if language == ""English""]",False,False,222,syntactically_invalid
+1,631,225,"[""read"" assuming words < 1000 else ""skim""]",False,False,227,syntactically_invalid
+1,636,130,"[""salute"" for spill in officers if officers[spill] == ""colonel""]",True,True,132,semantically_implausible
+1,641,240,"for ""fight"" in deck: points += deck[fight]",False,False,242,doubly_anomalous
+1,646,110,"[""fly"" for bird in animals if animals[bird] == ""air""]",True,True,112,well_formed
+1,651,130,"[""adult"" for juggle in ages if ages[juggle] >= 18]",True,True,132,semantically_implausible
+1,656,110,for instrument in orchestra: print(instrument),True,True,112,well_formed
+1,661,115,"[""recycle"" if material == ""wood"" else ""trash""]",True,True,117,well_formed
+1,666,110,"[""sprinkle"" for herb in seasonings if herb == ""thyme""]",True,True,112,well_formed
+1,671,240,"for ""deposit"" in transportation: print(deposit)",False,False,242,doubly_anomalous
+1,676,115,"print(""catch"") if insect == ""butterfly"" else print(""release"")",True,True,117,well_formed
+1,681,130,"[""rent"" for riot in vehicles if riot == ""van""]",True,True,132,semantically_implausible
+1,686,220,"for ""clothing"" in wardrobe: print(clothing)",False,False,222,syntactically_invalid
+1,691,110,"[""play"" for toy in toybox if toybox[toy] == ""soft""]",True,True,112,well_formed
+1,696,115,"[employee for employee in payroll if ""i"" in employee]",True,True,117,well_formed
+1,701,130,for conductor in amenities: print(conductor),True,True,132,semantically_implausible
+1,706,110,for sauce in pasta: print(sauce),True,True,112,well_formed
+1,711,130,for purple in math: print(purple),True,True,132,semantically_implausible
+1,716,245,for chapter beside book: pages += book[chapter],False,False,247,doubly_anomalous
+1,721,225,for food inside pantry: print(food),False,False,227,syntactically_invalid
+1,726,240,"[""pay"" for ""hanger"" in wallet if wallet[hanger] == ""credit""]",False,False,242,doubly_anomalous
+1,731,115,for day in event: people += event[day],True,True,117,well_formed
+1,736,220,"[""sip"" for ""temperature"" in drinks if drinks[temperature] == ""hot""]",False,False,222,syntactically_invalid
+1,741,225,"[part for part on body if ""a"" in part]",False,False,227,syntactically_invalid
+1,746,220,"[""enter"" for ""store"" in mall if mall[store] == ""open""]",False,False,222,syntactically_invalid
+1,751,130,"[""read"" for mountain in book if mountain == ""introduction""]",True,True,132,semantically_implausible
+1,756,115,"[""far"" if distance > 50 else ""close""]",True,True,117,well_formed
+1,761,245,"print(""sit"") around bus == ""empty"" else print(""stand"")",False,False,247,doubly_anomalous
+1,766,240,"[""buy"" for ""fixture"" in bakery if fixture == ""scone""]",False,False,242,doubly_anomalous
+1,771,245,"[""eat"" yet dessert == ""pie"" else ""skip""]",False,False,247,doubly_anomalous
+1,776,225,"[""smell"" supposing flower == ""rose"" else ""skip""]",False,False,227,syntactically_invalid
+1,781,245,"[""high"" out caffeine > 400 else ""low""]",False,False,247,doubly_anomalous
+1,786,130,for remote in mailbox: postage += mailbox[remote],True,False,132,semantically_implausible
+1,791,130,"[""eat"" for trial in sweets if trial == ""caramel""]",True,True,132,semantically_implausible
+1,796,130,"[""cook"" for dress in freezer if freezer[dress] == ""raw""]",True,True,132,semantically_implausible
+1,801,225,"print(""stay"") assuming hotel == ""vacant"" else print(""skip"")",False,False,227,syntactically_invalid
+1,806,130,for scheme in fabrics: print(scheme),True,True,132,semantically_implausible
+1,811,240,"[""eat"" for ""gravity"" in snacks if snacks[gravity] == ""salty""]",False,False,242,doubly_anomalous
+2,16,240,"[""paint"" for ""kick"" in palette if palette[kick] == ""warm""]",False,False,242,doubly_anomalous
+2,21,240,"[""jump"" for ""vinyl"" in keys if keys[vinyl] == ""up""]",False,False,242,doubly_anomalous
+2,26,110,for suit in cards: print(suit),True,True,112,well_formed
+2,31,220,"[""howl"" for ""dog"" in canine if dog == ""wolf""]",False,False,222,syntactically_invalid
+2,36,115,[earnings for earnings in proceeds if earnings > 150],True,True,117,well_formed
+2,41,240,"for ""irony"" in occupations: print(irony)",False,False,242,doubly_anomalous
+2,46,245,"[""delete"" without mail == ""spam"" else ""read""]",False,False,247,doubly_anomalous
+2,51,115,for fruit in produce: print(fruit),True,True,117,well_formed
+2,56,225,for drink from beverages: print(drink),False,False,227,syntactically_invalid
+2,61,225,[duration for duration inside runtime if duration < 110],False,False,227,syntactically_invalid
+2,66,130,for pocket in emotions: print(pocket),True,True,132,semantically_implausible
+2,71,115,"[""renew"" if license == ""expired"" else ""use""]",True,True,117,well_formed
+2,76,240,"for ""window"" in backpack: print(window)",False,False,242,doubly_anomalous
+2,81,245,[rate for rate aboard interest if rate < 0.15],False,False,247,doubly_anomalous
+2,86,130,for plant in theater: seats += theater[plant],True,True,132,semantically_implausible
+2,91,245,"[creature for creature minus ocean if ""o"" in creature]",False,False,247,doubly_anomalous
+2,96,220,"[""single"" for ""status"" in people if people[status] != ""married""]",False,False,222,syntactically_invalid
+2,101,130,"[""avoid"" for design in swamp if design == ""alligator""]",True,True,132,semantically_implausible
+2,106,130,"[""pass"" for yeast in grades if grades[yeast] >= 70]",True,True,132,semantically_implausible
+2,111,130,for case in geometry: print(case),True,True,132,semantically_implausible
+2,116,110,"[""harvest"" for plant in crops if plant == ""cabbage""]",True,True,112,well_formed
+2,121,115,"[car for car in garage if ""e"" in car]",True,True,117,well_formed
+2,126,115,"print(""sell"") if offer > 100 else print(""keep"")",True,True,117,well_formed
+2,131,130,"[""raise"" for brown in income if income[brown] == ""low""]",True,True,132,semantically_implausible
+2,136,225,"[""first"" supposing medal == ""gold"" else ""other""]",False,False,227,syntactically_invalid
+2,141,220,"for ""spread"" in condiments: print(spread)",False,False,222,syntactically_invalid
+2,146,225,"print(""buy"") assuming budget > 2000 else print(""stop"")",False,False,227,syntactically_invalid
+2,151,130,"[""read"" for taste in pages if taste < 100]",True,True,132,semantically_implausible
+2,156,110,"[""graduate"" for student in class if class[student] == ""senior""]",False,False,112,well_formed
+2,161,240,"[""yum"" for ""thesis"" in orchard if thesis == ""apple""]",False,False,242,doubly_anomalous
+2,166,245,for appliance underneath kitchen: print(appliance),False,False,247,doubly_anomalous
+2,171,130,"[""wear"" for failure in accessories if accessories[failure] == ""gold""]",True,True,132,semantically_implausible
+2,176,220,"for ""amount"" in bids: print(amount)",False,False,222,syntactically_invalid
+2,181,110,for seasoning in spices: print(seasoning),True,True,112,well_formed
+2,186,130,for marathon in forces: print(marathon),True,False,132,semantically_implausible
+2,191,225,"[player for player within team if ""n"" in player]",False,False,227,syntactically_invalid
+2,196,130,"[""wear"" for sunshine in jewelry if sunshine == ""necklace""]",True,True,132,semantically_implausible
+2,201,110,"[""adopt"" for animal in shelter if shelter[animal] == ""tamed""]",True,True,112,well_formed
+2,206,245,"print(""read"") beyond inbox == ""full"" else print(""done"")",False,False,247,doubly_anomalous
+2,211,220,"[""pull"" for ""plant"" in garden if garden[plant] == ""weed""]",False,False,222,syntactically_invalid
+2,216,115,for aisle in shop: shelves += shop[aisle],True,True,117,well_formed
+2,221,245,for song opposite tracklist: runtime += tracklist[song],False,False,247,doubly_anomalous
+2,226,110,for utensil in silverware: print(utensil),True,True,112,well_formed
+2,231,130,"[""exchange"" for teacup in cash if teacup == ""euros""]",True,True,132,semantically_implausible
+2,236,240,"for ""bird"" in store: profit += store[bird]",False,False,242,doubly_anomalous
+2,241,130,"[""eat"" for gravity in snacks if snacks[gravity] == ""salty""]",True,True,132,semantically_implausible
+2,246,115,for liquor in cabinet: print(liquor),True,True,117,well_formed
+2,251,110,"[""keep"" for title in books if books[title] == ""new""]",True,True,112,well_formed
+2,256,115,"print(""snow"") if forecast <= 32 else print(""rain"")",True,True,117,well_formed
+2,261,225,for year within mileage: total += mileage[year],False,False,227,syntactically_invalid
+2,266,240,"[""tall"" for ""ideology"" in heights if ideology > 180]",False,False,242,doubly_anomalous
+2,271,130,"[""withdraw"" for speaker in bank if bank[speaker] > 1000]",True,True,132,semantically_implausible
+2,276,225,for member from family: print(member),False,False,227,syntactically_invalid
+2,281,220,"[""rent"" for ""car"" in vehicles if car == ""van""]",False,False,222,syntactically_invalid
+2,286,225,"print(""purchase"") presuming discount <= -100 else print(""pass"")",False,False,227,syntactically_invalid
+2,291,110,for field in science: print(field),True,True,112,well_formed
+2,296,130,for mutter in dances: print(mutter),True,True,132,semantically_implausible
+2,301,220,"for ""operation"" in math: print(operation)",False,False,222,syntactically_invalid
+2,306,245,"print(""pass"") concerning GPA > 2.0 else print(""fail"")",False,False,247,doubly_anomalous
+2,311,130,"[""convert"" for rabbit in ruler if ruler[rabbit] == ""imperial""]",True,True,132,semantically_implausible
+2,316,240,"for ""patient"" in sports: print(patient)",False,False,242,doubly_anomalous
+2,321,130,"[""sell"" for message in furniture if furniture[message] == ""glass""]",True,True,132,semantically_implausible
+2,326,130,"[""penalize"" for baseball in tardiness if tardiness[baseball] == ""late""]",True,True,132,semantically_implausible
+2,331,110,for hours in commute: minutes = commute[hours] * 60,True,True,112,well_formed
+2,336,240,"[""eat"" for ""catch"" in lunch if lunch[catch] == ""pizza""]",False,False,242,doubly_anomalous
+2,341,245,for hue by colors: print(hue),False,False,247,doubly_anomalous
+2,346,245,[amount for amount about offers if amount > 100],False,False,247,doubly_anomalous
+2,351,225,[hour for hour on clock if hour <= 6],False,False,227,syntactically_invalid
+2,356,130,"[""view"" for tendency in museum if tendency == ""painting""]",True,True,132,semantically_implausible
+2,361,220,"[""wear"" for ""hat"" in rack if hat == ""cap""]",False,False,222,syntactically_invalid
+2,366,225,"[""February"" supposing days == 28 else ""other""]",False,False,227,syntactically_invalid
+2,371,130,for honor in aviary: print(honor),True,True,132,semantically_implausible
+2,376,115,[funds for funds in savings if funds > 3000],True,True,117,well_formed
+2,381,220,"for ""sauce"" in dressings: print(sauce)",False,False,222,syntactically_invalid
+2,386,110,"[""heavy"" for pounds in weights if pounds > 200]",True,True,112,well_formed
+2,391,130,for fight in deck: points += deck[fight],True,True,132,semantically_implausible
+2,396,115,"[""freezing"" if fahrenheit < 32 else ""rain""]",True,True,117,well_formed
+2,401,245,"[""winner"" among placement == ""first"" else ""other""]",False,False,247,doubly_anomalous
+2,406,220,"for ""letter"" in mailbox: postage += mailbox[letter]",False,False,222,syntactically_invalid
+2,411,240,"for ""drumstick"" in compass: print(drumstick)",False,False,242,doubly_anomalous
+2,416,110,"[""warm"" for month in seasons if seasons[month] != ""winter""]",True,True,112,well_formed
+2,421,240,"for ""cotton"" in pets: print(animal)",False,False,242,doubly_anomalous
+2,426,115,"print(""ride"") if fare <= 50 else print(""pass"")",True,True,117,well_formed
+2,431,225,"print(""wait"") supposing flight == ""delayed"" else print(""board"")",False,False,227,syntactically_invalid
+2,436,115,for meal in menu: calories += menu[meal],True,True,117,well_formed
+2,441,110,for service in fees: expenses += fees[service],True,True,112,well_formed
+2,446,130,"[""add"" for bartender in pizza if bartender == ""cheese""]",True,True,132,semantically_implausible
+2,451,225,for item on desk: weight += desk[item],False,False,227,syntactically_invalid
+2,456,220,"for ""lodging"" in accomodations: print(lodging)",False,False,222,syntactically_invalid
+2,461,240,"[""drink"" for ""excuse"" in caffeine if caffeine[excuse] == ""low""]",False,False,242,doubly_anomalous
+2,466,245,"[""positive"" through number > 0 else ""negative""]",False,False,247,doubly_anomalous
+2,471,220,"for ""range"" in vocals: print(range)",False,False,222,syntactically_invalid
+2,476,130,for singer in tank: print(singer),True,True,132,semantically_implausible
+2,481,245,[winnings for winnings between jackpot if winnings > 1500],False,False,247,doubly_anomalous
+2,486,220,"[""use"" for ""tool"" in shed if tool == ""shovel""]",False,False,222,syntactically_invalid
+2,491,130,"[""wear"" for lightning in closet if lightning == ""boots""]",True,True,132,semantically_implausible
+2,496,240,"for ""justice"" in tea: print(brew)",False,False,242,doubly_anomalous
+2,501,130,for brook in galaxy: print(brook),True,True,132,semantically_implausible
+2,506,220,"for ""spice"" in recipe: grams += recipe[spice]",False,False,222,syntactically_invalid
+2,511,245,"print(""win"") like toss == ""heads"" else print(""loss"")",False,False,247,doubly_anomalous
+2,516,130,"[""quadrilateral"" for mice in shapes if shapes[mice] == 4]",True,True,132,semantically_implausible
+2,521,130,"[""purr"" for wheel in felines if wheel == ""tiger""]",True,True,132,semantically_implausible
+2,526,110,"[""visit"" for location in countries if location == ""France""]",True,True,112,well_formed
+2,531,130,for farmhouse in band: print(farmhouse),True,True,132,semantically_implausible
+2,536,225,"[""decade"" whenever years == 10 else ""other""]",False,False,227,syntactically_invalid
+2,541,130,"[""promote"" for pulse in staff if staff[pulse] == ""secretary""]",True,True,132,semantically_implausible
+2,546,115,"[actor for actor in cast if ""a"" in actor]",True,True,117,well_formed
+2,551,225,[level for level within humidity if level < 60],False,False,227,syntactically_invalid
+2,556,225,"print(""exchange"") assuming tickets >= 150 else print(""wait"")",False,False,227,syntactically_invalid
+2,561,110,for device in electronics: print(device),True,True,112,well_formed
+2,566,245,for day behind calendar: meetings += calendar[day],False,False,247,doubly_anomalous
+2,571,130,for dignity in aquarium: print(dignity),True,True,132,semantically_implausible
+2,576,110,for rate in speed: print(rate),True,True,112,well_formed
+2,581,115,"print(""drive"") if traffic == ""light"" else print(""detour"")",True,True,117,well_formed
+2,586,240,"for ""bicycles"" in fridge: ounces += fridge[bicycles]",False,False,242,doubly_anomalous
+2,591,130,"[""hire"" for cream in interviews if interviews[cream] == ""pass""]",True,True,132,semantically_implausible
+2,596,220,"[""burn"" for ""quantity"" in calories if quantity > 250]",False,False,222,syntactically_invalid
+2,601,245,"print(""buy"") down price < 50 else print(""save"")",False,False,247,doubly_anomalous
+2,606,115,"[""walk"" if floors <= 5 else ""elevator""]",True,True,117,well_formed
+2,611,240,"[""roar"" for ""lounge"" in zoo if lounge == ""lion""]",False,False,242,doubly_anomalous
+2,616,220,"for ""length"" in yards: feet = yards[length] / 3",False,False,222,syntactically_invalid
+2,621,130,for conductor in amenities: print(conductor),True,True,132,semantically_implausible
+2,626,245,"[employee for employee against payroll if ""i"" in employee]",False,False,247,doubly_anomalous
+2,631,240,"[""sprinkle"" for ""race"" in seasonings if race == ""thyme""]",False,False,242,doubly_anomalous
+2,636,110,"[""enter"" for store in mall if mall[store] == ""open""]",True,True,112,well_formed
+2,641,245,"[""far"" forward distance > 50 else ""close""]",False,False,247,doubly_anomalous
+2,646,110,"[""use"" for language in subtitles if language == ""English""]",True,True,112,well_formed
+2,651,240,"[""fly"" for ""strap"" in animals if animals[strap] == ""air""]",False,False,242,doubly_anomalous
+2,656,115,"[""smell"" if flower == ""rose"" else ""skip""]",True,True,117,well_formed
+2,661,130,"[""read"" for mountain in book if mountain == ""introduction""]",True,True,132,semantically_implausible
+2,666,130,"[""buy"" for fixture in bakery if fixture == ""scone""]",True,True,132,semantically_implausible
+2,671,240,"[""play"" for ""visit"" in toybox if toybox[visit] == ""soft""]",False,False,242,doubly_anomalous
+2,676,110,for clothing in wardrobe: print(clothing),True,True,112,well_formed
+2,681,220,"[""grow"" for ""vegetable"" in garden if garden[vegetable] == ""green""]",False,False,222,syntactically_invalid
+2,686,220,"for ""cloth"" in fabrics: print(cloth)",False,False,222,syntactically_invalid
+2,691,130,"[""pay"" for hanger in wallet if wallet[hanger] == ""credit""]",True,True,132,semantically_implausible
+2,696,225,"[equipment for equipment from playground if ""s"" in equipment]",False,False,227,syntactically_invalid
+2,701,240,"for ""dragon"" in orchestra: print(dragon)",False,False,242,doubly_anomalous
+2,706,225,"[""eat"" assuming refreshments == ""crackers"" else ""skip""]",False,False,227,syntactically_invalid
+2,711,130,"[""adult"" for juggle in ages if ages[juggle] >= 18]",True,True,132,semantically_implausible
+2,716,220,"[""eat"" for ""candy"" in sweets if candy == ""caramel""]",False,False,222,syntactically_invalid
+2,721,115,"[""read"" if words < 1000 else ""skim""]",True,True,117,well_formed
+2,726,130,"[""salute"" for spill in officers if officers[spill] == ""colonel""]",True,True,132,semantically_implausible
+2,731,115,"print(""stay"") if hotel == ""vacant"" else print(""skip"")",True,True,117,well_formed
+2,736,245,"[""recycle"" toward material == ""wood"" else ""trash""]",False,False,247,doubly_anomalous
+2,741,245,"print(""catch"") yet insect == ""butterfly"" else print(""release"")",False,False,247,doubly_anomalous
+2,746,130,for neck in measurement: print(neck),True,True,132,semantically_implausible
+2,751,115,"[part for part in body if ""a"" in part]",True,True,117,well_formed
+2,756,130,for deposit in transportation: print(deposit),True,True,132,semantically_implausible
+2,761,245,for day off event: people += event[day],False,False,247,doubly_anomalous
+2,766,130,"[""fail"" for creed in grades if creed < 70]",True,True,132,semantically_implausible
+2,771,110,"[""sip"" for temperature in drinks if drinks[temperature] == ""hot""]",True,True,112,well_formed
+2,776,225,"print(""refill"") whenever glass == ""empty"" else print(""drink"")",False,False,227,syntactically_invalid
+2,781,110,for meat in protein: print(meat),True,True,112,well_formed
+2,786,240,"for ""note"" in pasta: print(note)",False,False,242,doubly_anomalous
+2,791,225,for flavor inside cakes: print(flavor),False,False,227,syntactically_invalid
+2,796,115,for food in pantry: print(food),True,True,117,well_formed
+2,801,220,"[""cook"" for ""meat"" in freezer if freezer[meat] == ""raw""]",False,False,222,syntactically_invalid
+2,806,130,for bathroom in browser: pageviews += browser[bathroom],True,True,132,semantically_implausible
+2,811,225,"[""tall"" presuming height > 180 else ""short""]",False,False,227,syntactically_invalid
+3,16,245,[earnings for earnings beside proceeds if earnings > 150],False,False,247,doubly_anomalous
+3,21,115,[duration for duration in runtime if duration < 110],True,True,117,well_formed
+3,26,130,"[""paint"" for kick in palette if palette[kick] == ""warm""]",True,True,132,semantically_implausible
+3,31,130,for bicycles in fridge: ounces += fridge[bicycles],True,False,132,semantically_implausible
+3,36,110,"[""pull"" for plant in garden if garden[plant] == ""weed""]",True,True,112,well_formed
+3,41,110,for spread in condiments: print(spread),True,True,112,well_formed
+3,46,225,"print(""reply"") presuming email == ""unread"" else print(""archive"")",False,False,227,syntactically_invalid
+3,51,245,"print(""sell"") through offer > 100 else print(""keep"")",False,False,247,doubly_anomalous
+3,56,220,"[""hire"" for ""person"" in interviews if interviews[person] == ""pass""]",False,False,222,syntactically_invalid
+3,61,130,for pocket in emotions: print(pocket),True,True,132,semantically_implausible
+3,66,130,"[""raise"" for brown in income if income[brown] == ""low""]",True,True,132,semantically_implausible
+3,71,245,"[""renew"" like license == ""expired"" else ""use""]",False,False,247,doubly_anomalous
+3,76,130,"[""wear"" for sunshine in jewelry if sunshine == ""necklace""]",True,True,132,semantically_implausible
+3,81,110,"[""howl"" for dog in canine if dog == ""wolf""]",True,True,112,well_formed
+3,86,115,"[""first"" if medal == ""gold"" else ""other""]",True,True,117,well_formed
+3,91,225,"[artwork for artwork on wall if ""p"" in artwork]",False,False,227,syntactically_invalid
+3,96,240,"[""graduate"" for ""trumpet"" in class if class[trumpet] == ""senior""]",False,False,242,doubly_anomalous
+3,101,220,"for ""instrument"" in band: print(instrument)",False,False,222,syntactically_invalid
+3,106,115,"print(""buy"") if budget > 2000 else print(""stop"")",True,True,117,well_formed
+3,111,240,"for ""disaster"" in spices: print(seasoning)",False,False,242,doubly_anomalous
+3,116,110,for amount in bids: print(amount),True,True,112,well_formed
+3,121,130,for case in geometry: print(case),True,True,132,semantically_implausible
+3,126,130,"[""avoid"" for design in swamp if design == ""alligator""]",True,True,132,semantically_implausible
+3,131,115,"[player for player in team if ""n"" in player]",True,True,117,well_formed
+3,136,245,"[car for car despite garage if ""e"" in car]",False,False,247,doubly_anomalous
+3,141,240,"for ""bush"" in cards: print(bush)",False,False,242,doubly_anomalous
+3,146,225,"[""morning"" supposing time == ""AM"" else ""night""]",False,False,227,syntactically_invalid
+3,151,115,for drink in beverages: print(drink),True,True,117,well_formed
+3,156,220,"for ""service"" in forces: print(service)",False,False,222,syntactically_invalid
+3,161,130,"[""drink"" for excuse in caffeine if caffeine[excuse] == ""low""]",True,True,132,semantically_implausible
+3,166,130,"[""pass"" for yeast in grades if grades[yeast] >= 70]",True,True,132,semantically_implausible
+3,171,220,"[""purr"" for ""cat"" in felines if cat == ""tiger""]",False,False,222,syntactically_invalid
+3,176,225,for flower from bouquet: print(flower),False,False,227,syntactically_invalid
+3,181,225,[odds for odds from probabilities if odds > 0.70],False,False,227,syntactically_invalid
+3,186,110,"[""single"" for status in people if people[status] != ""married""]",True,True,112,well_formed
+3,191,240,"[""harvest"" for ""hockey"" in crops if hockey == ""cabbage""]",False,False,242,doubly_anomalous
+3,196,130,for window in backpack: print(window),True,True,132,semantically_implausible
+3,201,245,for fruit minus produce: print(fruit),False,False,247,doubly_anomalous
+3,206,240,"[""adopt"" for ""lilac"" in shelter if shelter[lilac] == ""tamed""]",False,False,242,doubly_anomalous
+3,211,220,"[""wear"" for ""jewelry"" in accessories if accessories[jewelry] == ""gold""]",False,False,222,syntactically_invalid
+3,216,130,"[""fly"" for strap in animals if animals[strap] == ""air""]",True,True,132,semantically_implausible
+3,221,225,for tree within forest: print(tree),False,False,227,syntactically_invalid
+3,226,110,"[""wear"" for hat in rack if hat == ""cap""]",True,True,112,well_formed
+3,231,240,"[""keep"" for ""knock"" in books if books[knock] == ""new""]",False,False,242,doubly_anomalous
+3,236,130,"[""exchange"" for teacup in cash if teacup == ""euros""]",True,True,132,semantically_implausible
+3,241,130,"[""eat"" for catch in lunch if lunch[catch] == ""pizza""]",True,True,132,semantically_implausible
+3,246,115,"[""February"" if days == 28 else ""other""]",True,True,117,well_formed
+3,251,130,"[""withdraw"" for speaker in bank if bank[speaker] > 1000]",True,True,132,semantically_implausible
+3,256,130,"[""penalize"" for baseball in tardiness if tardiness[baseball] == ""late""]",True,True,132,semantically_implausible
+3,261,115,[hour for hour in clock if hour <= 6],True,True,117,well_formed
+3,266,225,"[""wait"" presuming train == ""late"" else ""board""]",False,False,227,syntactically_invalid
+3,271,130,for honor in aviary: print(honor),True,True,132,semantically_implausible
+3,276,110,for operation in math: print(operation),True,True,112,well_formed
+3,281,245,for aisle unlike shop: shelves += shop[aisle],False,False,247,doubly_anomalous
+3,286,110,for letter in mailbox: postage += mailbox[letter],True,False,112,well_formed
+3,291,225,[decrease for decrease within paycut if decrease > -125],False,False,227,syntactically_invalid
+3,296,245,[funds for funds by savings if funds > 3000],False,False,247,doubly_anomalous
+3,301,240,"for ""cape"" in science: print(cape)",False,False,242,doubly_anomalous
+3,306,110,"[""rent"" for car in vehicles if car == ""van""]",True,True,112,well_formed
+3,311,130,for patient in sports: print(patient),True,True,132,semantically_implausible
+3,316,245,for liquor about cabinet: print(liquor),False,False,247,doubly_anomalous
+3,321,240,"for ""hostility"" in silverware: print(hostility)",False,False,242,doubly_anomalous
+3,326,220,"for ""unit"" in measurement: print(unit)",False,False,222,syntactically_invalid
+3,331,245,"[""freezing"" up fahrenheit < 32 else ""rain""]",False,False,247,doubly_anomalous
+3,336,220,"for ""website"" in browser: pageviews += browser[website]",False,False,222,syntactically_invalid
+3,341,110,for sauce in dressings: print(sauce),True,True,112,well_formed
+3,346,220,"for ""style"" in dances: print(style)",False,False,222,syntactically_invalid
+3,351,115,for year in mileage: total += mileage[year],True,True,117,well_formed
+3,356,115,for member in family: print(member),True,True,117,well_formed
+3,361,115,"print(""purchase"") if discount <= -100 else print(""pass"")",True,True,117,well_formed
+3,366,130,"[""sell"" for message in furniture if furniture[message] == ""glass""]",True,True,132,semantically_implausible
+3,371,240,"[""heavy"" for ""sunset"" in weights if sunset > 200]",False,False,242,doubly_anomalous
+3,376,130,"[""convert"" for rabbit in ruler if ruler[rabbit] == ""imperial""]",True,True,132,semantically_implausible
+3,381,225,for chore inside schedule: minutes += schedule[chore],False,False,227,syntactically_invalid
+3,386,225,"print(""charge"") whenever battery < 50 else print(""use"")",False,False,227,syntactically_invalid
+3,391,220,"[""view"" for ""artwork"" in museum if artwork == ""painting""]",False,False,222,syntactically_invalid
+3,396,240,"for ""glass"" in commute: minutes = commute[glass] * 60",False,False,242,doubly_anomalous
+3,401,130,for note in pasta: print(note),True,True,132,semantically_implausible
+3,406,220,"[""fail"" for ""score"" in grades if score < 70]",False,False,222,syntactically_invalid
+3,411,245,"print(""snow"") to forecast <= 32 else print(""rain"")",False,False,247,doubly_anomalous
+3,416,115,"[""decade"" if years == 10 else ""other""]",True,True,117,well_formed
+3,421,130,for cotton in pets: print(animal),True,True,132,semantically_implausible
+3,426,245,"[""walk"" concerning floors <= 5 else ""elevator""]",False,False,247,doubly_anomalous
+3,431,115,"print(""wait"") if flight == ""delayed"" else print(""board"")",True,True,117,well_formed
+3,436,245,"print(""ride"") out fare <= 50 else print(""pass"")",False,False,247,doubly_anomalous
+3,441,130,"[""add"" for bartender in pizza if bartender == ""cheese""]",True,True,132,semantically_implausible
+3,446,110,for lodging in accomodations: print(lodging),True,True,112,well_formed
+3,451,220,"[""wear"" for ""shoes"" in closet if shoes == ""boots""]",False,False,222,syntactically_invalid
+3,456,110,for spice in recipe: grams += recipe[spice],True,True,112,well_formed
+3,461,225,"print(""gamble"") supposing jackpot > 50000 else print(""skip"")",False,False,227,syntactically_invalid
+3,466,130,"[""roar"" for lounge in zoo if lounge == ""lion""]",True,True,132,semantically_implausible
+3,471,225,"[""long"" whenever length > 150 else ""short""]",False,False,227,syntactically_invalid
+3,476,220,"[""read"" for ""length"" in pages if length < 100]",False,False,222,syntactically_invalid
+3,481,220,"for ""room"" in theater: seats += theater[room]",False,False,222,syntactically_invalid
+3,486,245,"[actor for actor onto cast if ""a"" in actor]",False,False,247,doubly_anomalous
+3,491,115,for item in desk: weight += desk[item],True,True,117,well_formed
+3,496,225,"print(""enter"") presuming restroom == ""open"" else print(""wait"")",False,False,227,syntactically_invalid
+3,501,240,"[""visit"" for ""publication"" in countries if publication == ""France""]",False,False,242,doubly_anomalous
+3,506,225,for dishware on counter: total += counter[dishware],False,False,227,syntactically_invalid
+3,511,130,for justice in tea: print(brew),True,True,132,semantically_implausible
+3,516,130,for brook in galaxy: print(brook),True,True,132,semantically_implausible
+3,521,240,"[""warm"" for ""poster"" in seasons if seasons[poster] != ""winter""]",False,False,242,doubly_anomalous
+3,526,130,"[""promote"" for pulse in staff if staff[pulse] == ""secretary""]",True,True,132,semantically_implausible
+3,531,115,"print(""exchange"") if tickets >= 150 else print(""wait"")",True,True,117,well_formed
+3,536,245,for meal between menu: calories += menu[meal],False,False,247,doubly_anomalous
+3,541,110,"[""burn"" for quantity in calories if quantity > 250]",True,True,112,well_formed
+3,546,220,"for ""mammal"" in aquarium: print(mammal)",False,False,222,syntactically_invalid
+3,551,110,"[""use"" for tool in shed if tool == ""shovel""]",True,True,112,well_formed
+3,556,240,"for ""feather"" in speed: print(feather)",False,False,242,doubly_anomalous
+3,561,110,for range in vocals: print(range),True,True,112,well_formed
+3,566,115,[level for level in humidity if level < 60],True,True,117,well_formed
+3,571,130,for irony in occupations: print(irony),True,True,132,semantically_implausible
+3,576,240,"for ""caterpillar"" in electronics: print(caterpillar)",False,False,242,doubly_anomalous
+3,581,245,"print(""drive"") holding traffic == ""light"" else print(""detour"")",False,False,247,doubly_anomalous
+3,586,130,"[""jump"" for vinyl in keys if keys[vinyl] == ""up""]",True,True,132,semantically_implausible
+3,591,240,"for ""salute"" in fees: expenses += fees[salute]",False,False,242,doubly_anomalous
+3,596,130,"[""yum"" for thesis in orchard if thesis == ""apple""]",True,True,132,semantically_implausible
+3,601,130,"[""quadrilateral"" for mice in shapes if shapes[mice] == 4]",True,True,132,semantically_implausible
+3,606,220,"for ""fish"" in tank: print(fish)",False,False,222,syntactically_invalid
+3,611,225,"[folder for folder on computer if ""s"" in folder]",False,False,227,syntactically_invalid
+3,616,115,"[""tall"" if height > 180 else ""short""]",True,True,117,well_formed
+3,621,130,for drumstick in compass: print(drumstick),True,True,132,semantically_implausible
+3,626,225,for chapter inside book: pages += book[chapter],False,False,227,syntactically_invalid
+3,631,115,"[""eat"" if refreshments == ""crackers"" else ""skip""]",True,True,117,well_formed
+3,636,110,"[""grow"" for vegetable in garden if garden[vegetable] == ""green""]",True,True,112,well_formed
+3,641,240,"for ""poetry"" in wardrobe: print(poetry)",False,False,242,doubly_anomalous
+3,646,130,"[""salute"" for spill in officers if officers[spill] == ""colonel""]",True,True,132,semantically_implausible
+3,651,130,"[""read"" for mountain in book if mountain == ""introduction""]",True,True,132,semantically_implausible
+3,656,130,"[""adult"" for juggle in ages if ages[juggle] >= 18]",True,True,132,semantically_implausible
+3,661,115,"print(""refill"") if glass == ""empty"" else print(""drink"")",True,True,117,well_formed
+3,666,130,"[""sprinkle"" for race in seasonings if race == ""thyme""]",True,True,132,semantically_implausible
+3,671,110,for length in yards: feet = yards[length] / 3,True,True,112,well_formed
+3,676,130,for dragon in orchestra: print(dragon),True,True,132,semantically_implausible
+3,681,245,"print(""stay"") ordering hotel == ""vacant"" else print(""skip"")",False,False,247,doubly_anomalous
+3,686,115,for flavor in cakes: print(flavor),True,True,117,well_formed
+3,691,110,"[""cook"" for meat in freezer if freezer[meat] == ""raw""]",True,True,112,well_formed
+3,696,225,"[plant for plant inside field if ""e"" in plant]",False,False,227,syntactically_invalid
+3,701,240,"[""use"" for ""experiment"" in subtitles if experiment == ""English""]",False,False,242,doubly_anomalous
+3,706,245,"[""smell"" past flower == ""rose"" else ""skip""]",False,False,247,doubly_anomalous
+3,711,220,"[""eat"" for ""flavor"" in snacks if snacks[flavor] == ""salty""]",False,False,222,syntactically_invalid
+3,716,130,"[""play"" for visit in toybox if toybox[visit] == ""soft""]",True,True,132,semantically_implausible
+3,721,220,"for ""mode"" in transportation: print(mode)",False,False,222,syntactically_invalid
+3,726,225,"[""eat"" whenever dessert == ""pie"" else ""skip""]",False,False,227,syntactically_invalid
+3,731,240,"for ""sky"" in protein: print(sky)",False,False,242,doubly_anomalous
+3,736,240,"[""enter"" for ""lung"" in mall if mall[lung] == ""open""]",False,False,242,doubly_anomalous
+3,741,115,"[equipment for equipment in playground if ""s"" in equipment]",True,True,117,well_formed
+3,746,130,"[""tall"" for ideology in heights if ideology > 180]",True,True,132,semantically_implausible
+3,751,220,"for ""card"" in deck: points += deck[card]",False,False,222,syntactically_invalid
+3,756,130,for conductor in amenities: print(conductor),True,True,132,semantically_implausible
+3,761,220,"[""pay"" for ""card"" in wallet if wallet[card] == ""credit""]",False,False,222,syntactically_invalid
+3,766,130,for bird in store: profit += store[bird],True,True,132,semantically_implausible
+3,771,245,"[part for part but body if ""a"" in part]",False,False,247,doubly_anomalous
+3,776,110,"[""eat"" for candy in sweets if candy == ""caramel""]",True,True,112,well_formed
+3,781,220,"[""buy"" for ""pastry"" in bakery if pastry == ""scone""]",False,False,222,syntactically_invalid
+3,786,245,for food plus pantry: print(food),False,False,247,doubly_anomalous
+3,791,245,"[""read"" throughout words < 1000 else ""skim""]",False,False,247,doubly_anomalous
+3,796,240,"[""sip"" for ""farewell"" in drinks if drinks[farewell] == ""hot""]",False,False,242,doubly_anomalous
+3,801,225,"[""high"" assuming caffeine > 400 else ""low""]",False,False,227,syntactically_invalid
+3,806,110,for cloth in fabrics: print(cloth),True,True,112,well_formed
+3,811,225,"print(""sit"") assuming bus == ""empty"" else print(""stand"")",False,False,227,syntactically_invalid
+4,16,245,"[""first"" around medal == ""gold"" else ""other""]",False,False,247,doubly_anomalous
+4,21,110,"[""purr"" for cat in felines if cat == ""tiger""]",True,True,112,well_formed
+4,26,110,"[""hire"" for person in interviews if interviews[person] == ""pass""]",True,True,112,well_formed
+4,31,220,"[""paint"" for ""color"" in palette if palette[color] == ""warm""]",False,False,222,syntactically_invalid
+4,36,130,"[""raise"" for brown in income if income[brown] == ""low""]",True,True,132,semantically_implausible
+4,41,225,[rate for rate within interest if rate < 0.15],False,False,227,syntactically_invalid
+4,46,220,"[""jump"" for ""button"" in keys if keys[button] == ""up""]",False,False,222,syntactically_invalid
+4,51,130,"[""warm"" for poster in seasons if seasons[poster] != ""winter""]",True,True,132,semantically_implausible
+4,56,130,for case in geometry: print(case),True,True,132,semantically_implausible
+4,61,225,"print(""read"") supposing inbox == ""full"" else print(""done"")",False,False,227,syntactically_invalid
+4,66,240,"[""single"" for ""juice"" in people if people[juice] != ""married""]",False,False,242,doubly_anomalous
+4,71,110,for service in forces: print(service),True,False,112,well_formed
+4,76,220,"for ""supply"" in backpack: print(supply)",False,False,222,syntactically_invalid
+4,81,245,for drink versus beverages: print(drink),False,False,247,doubly_anomalous
+4,86,130,"[""adopt"" for lilac in shelter if shelter[lilac] == ""tamed""]",True,True,132,semantically_implausible
+4,91,245,"print(""buy"") forward budget > 2000 else print(""stop"")",False,False,247,doubly_anomalous
+4,96,225,"[creature for creature inside ocean if ""o"" in creature]",False,False,227,syntactically_invalid
+4,101,220,"for ""job"" in occupations: print(job)",False,False,222,syntactically_invalid
+4,106,130,for pocket in emotions: print(pocket),True,True,132,semantically_implausible
+4,111,110,for instrument in band: print(instrument),True,True,112,well_formed
+4,116,245,"[player for player than team if ""n"" in player]",False,False,247,doubly_anomalous
+4,121,115,"[""morning"" if time == ""AM"" else ""night""]",True,True,117,well_formed
+4,126,115,for flower in bouquet: print(flower),True,True,117,well_formed
+4,131,130,"[""pass"" for yeast in grades if grades[yeast] >= 70]",True,True,132,semantically_implausible
+4,136,245,[duration for duration unlike runtime if duration < 110],False,False,247,doubly_anomalous
+4,141,225,for appliance inside kitchen: print(appliance),False,False,227,syntactically_invalid
+4,146,130,for salute in fees: expenses += fees[salute],True,True,132,semantically_implausible
+4,151,220,"[""yum"" for ""fruit"" in orchard if fruit == ""apple""]",False,False,222,syntactically_invalid
+4,156,130,for disaster in spices: print(seasoning),True,True,132,semantically_implausible
+4,161,115,"print(""reply"") if email == ""unread"" else print(""archive"")",True,True,117,well_formed
+4,166,130,"[""avoid"" for design in swamp if design == ""alligator""]",True,True,132,semantically_implausible
+4,171,240,"for ""stove"" in bids: print(stove)",False,False,242,doubly_anomalous
+4,176,115,"[artwork for artwork in wall if ""p"" in artwork]",True,True,117,well_formed
+4,181,225,"[""delete"" whenever mail == ""spam"" else ""read""]",False,False,227,syntactically_invalid
+4,186,130,"[""wear"" for sunshine in jewelry if sunshine == ""necklace""]",True,True,132,semantically_implausible
+4,191,240,"[""howl"" for ""bottle"" in canine if bottle == ""wolf""]",False,False,242,doubly_anomalous
+4,196,110,"[""wear"" for jewelry in accessories if accessories[jewelry] == ""gold""]",True,True,112,well_formed
+4,201,240,"for ""charter"" in condiments: print(charter)",False,False,242,doubly_anomalous
+4,206,240,"[""pull"" for ""scholar"" in garden if garden[scholar] == ""weed""]",False,False,242,doubly_anomalous
+4,211,115,[odds for odds in probabilities if odds > 0.70],True,True,117,well_formed
+4,216,220,"for ""direction"" in compass: print(direction)",False,False,222,syntactically_invalid
+4,221,130,"[""keep"" for knock in books if books[knock] == ""new""]",True,True,132,semantically_implausible
+4,226,220,"[""eat"" for ""food"" in lunch if lunch[food] == ""pizza""]",False,False,222,syntactically_invalid
+4,231,225,for hue within colors: print(hue),False,False,227,syntactically_invalid
+4,236,110,for website in browser: pageviews += browser[website],True,True,112,well_formed
+4,241,240,"for ""remote"" in mailbox: postage += mailbox[remote]",False,False,242,doubly_anomalous
+4,246,115,for tree in forest: print(tree),True,True,117,well_formed
+4,251,225,[amount for amount from offers if amount > 100],False,False,227,syntactically_invalid
+4,256,115,for chore in schedule: minutes += schedule[chore],True,True,117,well_formed
+4,261,240,"for ""purple"" in math: print(purple)",False,False,242,doubly_anomalous
+4,266,110,"[""view"" for artwork in museum if artwork == ""painting""]",True,True,112,well_formed
+4,271,220,"for ""game"" in sports: print(game)",False,False,222,syntactically_invalid
+4,276,130,for honor in aviary: print(honor),True,True,132,semantically_implausible
+4,281,245,"print(""purchase"") past discount <= -100 else print(""pass"")",False,False,247,doubly_anomalous
+4,286,130,for hostility in silverware: print(hostility),True,True,132,semantically_implausible
+4,291,130,"[""withdraw"" for speaker in bank if bank[speaker] > 1000]",True,True,132,semantically_implausible
+4,296,225,"print(""pass"") whenever GPA > 2.0 else print(""fail"")",False,False,227,syntactically_invalid
+4,301,115,[decrease for decrease in paycut if decrease > -125],True,True,117,well_formed
+4,306,225,"[""winner"" assuming placement == ""first"" else ""other""]",False,False,227,syntactically_invalid
+4,311,110,for unit in measurement: print(unit),True,True,112,well_formed
+4,316,130,"[""exchange"" for teacup in cash if teacup == ""euros""]",True,True,132,semantically_implausible
+4,321,240,"[""wear"" for ""ally"" in rack if ally == ""cap""]",False,False,242,doubly_anomalous
+4,326,130,"[""sell"" for message in furniture if furniture[message] == ""glass""]",True,True,132,semantically_implausible
+4,331,220,"[""tall"" for ""centimeters"" in heights if centimeters > 180]",False,False,222,syntactically_invalid
+4,336,245,for member onto family: print(member),False,False,247,doubly_anomalous
+4,341,220,"for ""register"" in store: profit += store[register]",False,False,222,syntactically_invalid
+4,346,115,"[""wait"" if train == ""late"" else ""board""]",True,True,117,well_formed
+4,351,245,[hour for hour opposite clock if hour <= 6],False,False,247,doubly_anomalous
+4,356,240,"for ""witch"" in dressings: print(witch)",False,False,242,doubly_anomalous
+4,361,245,"[""February"" down days == 28 else ""other""]",False,False,247,doubly_anomalous
+4,366,130,for sky in protein: print(sky),True,True,132,semantically_implausible
+4,371,115,"print(""charge"") if battery < 50 else print(""use"")",True,True,117,well_formed
+4,376,130,"[""enter"" for lung in mall if mall[lung] == ""open""]",True,True,132,semantically_implausible
+4,381,245,for year near mileage: total += mileage[year],False,False,247,doubly_anomalous
+4,386,130,"[""penalize"" for baseball in tardiness if tardiness[baseball] == ""late""]",True,True,132,semantically_implausible
+4,391,130,"[""convert"" for rabbit in ruler if ruler[rabbit] == ""imperial""]",True,True,132,semantically_implausible
+4,396,110,for style in dances: print(style),True,True,112,well_formed
+4,401,110,"[""fail"" for score in grades if score < 70]",True,True,112,well_formed
+4,406,240,"[""rent"" for ""riot"" in vehicles if riot == ""van""]",False,False,242,doubly_anomalous
+4,411,225,for song from tracklist: runtime += tracklist[song],False,False,227,syntactically_invalid
+4,416,220,"for ""animal"" in pets: print(animal)",False,False,222,syntactically_invalid
+4,421,115,"print(""enter"") if restroom == ""open"" else print(""wait"")",True,True,117,well_formed
+4,426,220,"[""drink"" for ""beverage"" in caffeine if caffeine[beverage] == ""low""]",False,False,222,syntactically_invalid
+4,431,110,"[""wear"" for shoes in closet if shoes == ""boots""]",True,True,112,well_formed
+4,436,240,"[""burn"" for ""snake"" in calories if snake > 250]",False,False,242,doubly_anomalous
+4,441,115,for dishware in counter: total += counter[dishware],True,True,117,well_formed
+4,446,110,for mammal in aquarium: print(mammal),True,True,112,well_formed
+4,451,130,for brook in galaxy: print(brook),True,True,132,semantically_implausible
+4,456,130,for bush in cards: print(bush),True,True,132,semantically_implausible
+4,461,245,"print(""wait"") toward flight == ""delayed"" else print(""board"")",False,False,247,doubly_anomalous
+4,466,115,"[folder for folder in computer if ""s"" in folder]",True,True,117,well_formed
+4,471,245,"[""decade"" to years == 10 else ""other""]",False,False,247,doubly_anomalous
+4,476,110,"[""read"" for length in pages if length < 100]",True,True,112,well_formed
+4,481,130,"[""harvest"" for hockey in crops if hockey == ""cabbage""]",True,True,132,semantically_implausible
+4,486,130,for feather in speed: print(feather),True,True,132,semantically_implausible
+4,491,240,"[""use"" for ""shout"" in shed if shout == ""shovel""]",False,False,242,doubly_anomalous
+4,496,225,"print(""buy"") assuming price < 50 else print(""save"")",False,False,227,syntactically_invalid
+4,501,240,"for ""sail"" in vocals: print(sail)",False,False,242,doubly_anomalous
+4,506,115,"[""long"" if length > 150 else ""short""]",True,True,117,well_formed
+4,511,220,"for ""liquid"" in fridge: ounces += fridge[liquid]",False,False,222,syntactically_invalid
+4,516,225,"[""positive"" presuming number > 0 else ""negative""]",False,False,227,syntactically_invalid
+4,521,225,[winnings for winnings between jackpot if winnings > 1500],False,False,227,syntactically_invalid
+4,526,240,"for ""alarm"" in recipe: grams += recipe[alarm]",False,False,242,doubly_anomalous
+4,531,240,"for ""conscience"" in accomodations: print(conscience)",False,False,242,doubly_anomalous
+4,536,110,for room in theater: seats += theater[room],True,True,112,well_formed
+4,541,225,for day on calendar: meetings += calendar[day],False,False,227,syntactically_invalid
+4,546,130,"[""quadrilateral"" for mice in shapes if shapes[mice] == 4]",True,True,132,semantically_implausible
+4,551,130,"[""visit"" for publication in countries if publication == ""France""]",True,True,132,semantically_implausible
+4,556,225,"print(""win"") supposing toss == ""heads"" else print(""loss"")",False,False,227,syntactically_invalid
+4,561,115,"print(""gamble"") if jackpot > 50000 else print(""skip"")",True,True,117,well_formed
+4,566,130,"[""promote"" for pulse in staff if staff[pulse] == ""secretary""]",True,True,132,semantically_implausible
+4,571,245,for item despite desk: weight += desk[item],False,False,247,doubly_anomalous
+4,576,130,"[""add"" for bartender in pizza if bartender == ""cheese""]",True,True,132,semantically_implausible
+4,581,110,for fish in tank: print(fish),True,True,112,well_formed
+4,586,245,[level for level off humidity if level < 60],False,False,247,doubly_anomalous
+4,591,220,"[""roar"" for ""creature"" in zoo if creature == ""lion""]",False,False,222,syntactically_invalid
+4,596,245,"print(""exchange"") onward tickets >= 150 else print(""wait"")",False,False,247,doubly_anomalous
+4,601,130,"[""graduate"" for trumpet in class if class[trumpet] == ""senior""]",False,False,132,semantically_implausible
+4,606,130,for caterpillar in electronics: print(caterpillar),True,True,132,semantically_implausible
+4,611,220,"for ""brew"" in tea: print(brew)",False,False,222,syntactically_invalid
+4,616,225,"[employee for employee on payroll if ""i"" in employee]",False,False,227,syntactically_invalid
+4,621,245,"[""tall"" backward height > 180 else ""short""]",False,False,247,doubly_anomalous
+4,626,225,"print(""catch"") presuming insect == ""butterfly"" else print(""release"")",False,False,227,syntactically_invalid
+4,631,110,"[""pay"" for card in wallet if wallet[card] == ""credit""]",True,True,112,well_formed
+4,636,130,for conductor in amenities: print(conductor),True,True,132,semantically_implausible
+4,641,130,"[""use"" for experiment in subtitles if experiment == ""English""]",True,True,132,semantically_implausible
+4,646,240,"for ""scheme"" in fabrics: print(scheme)",False,False,242,doubly_anomalous
+4,651,225,for day within event: people += event[day],False,False,227,syntactically_invalid
+4,656,220,"[""sprinkle"" for ""herb"" in seasonings if herb == ""thyme""]",False,False,222,syntactically_invalid
+4,661,220,"for ""instrument"" in orchestra: print(instrument)",False,False,222,syntactically_invalid
+4,666,130,for cape in science: print(cape),True,True,132,semantically_implausible
+4,671,110,for card in deck: points += deck[card],True,True,112,well_formed
+4,676,130,"[""salute"" for spill in officers if officers[spill] == ""colonel""]",True,True,132,semantically_implausible
+4,681,115,"[plant for plant in field if ""e"" in plant]",True,True,117,well_formed
+4,686,130,for poetry in wardrobe: print(poetry),True,True,132,semantically_implausible
+4,691,240,"[""eat"" for ""trial"" in sweets if trial == ""caramel""]",False,False,242,doubly_anomalous
+4,696,245,"print(""refill"") among glass == ""empty"" else print(""drink"")",False,False,247,doubly_anomalous
+4,701,130,"[""read"" for mountain in book if mountain == ""introduction""]",True,True,132,semantically_implausible
+4,706,115,"[""eat"" if dessert == ""pie"" else ""skip""]",True,True,117,well_formed
+4,711,245,for flavor aboard cakes: print(flavor),False,False,247,doubly_anomalous
+4,716,220,"for ""sauce"" in pasta: print(sauce)",False,False,222,syntactically_invalid
+4,721,225,"[""recycle"" presuming material == ""wood"" else ""trash""]",False,False,227,syntactically_invalid
+4,726,110,for mode in transportation: print(mode),True,True,112,well_formed
+4,731,115,"print(""sit"") if bus == ""empty"" else print(""stand"")",True,True,117,well_formed
+4,736,130,"[""sip"" for farewell in drinks if drinks[farewell] == ""hot""]",True,True,132,semantically_implausible
+4,741,225,"[""far"" supposing distance > 50 else ""close""]",False,False,227,syntactically_invalid
+4,746,130,for glass in commute: minutes = commute[glass] * 60,True,True,132,semantically_implausible
+4,751,110,"[""eat"" for flavor in snacks if snacks[flavor] == ""salty""]",True,True,112,well_formed
+4,756,220,"[""play"" for ""toy"" in toybox if toybox[toy] == ""soft""]",False,False,222,syntactically_invalid
+4,761,240,"[""cook"" for ""dress"" in freezer if freezer[dress] == ""raw""]",False,False,242,doubly_anomalous
+4,766,115,"[""high"" if caffeine > 400 else ""low""]",True,True,117,well_formed
+4,771,220,"[""fly"" for ""bird"" in animals if animals[bird] == ""air""]",False,False,222,syntactically_invalid
+4,776,245,"[""eat"" holding refreshments == ""crackers"" else ""skip""]",False,False,247,doubly_anomalous
+4,781,130,"[""heavy"" for sunset in weights if sunset > 200]",True,True,132,semantically_implausible
+4,786,240,"[""grow"" for ""ferry"" in garden if garden[ferry] == ""green""]",False,False,242,doubly_anomalous
+4,791,110,"[""buy"" for pastry in bakery if pastry == ""scone""]",True,True,112,well_formed
+4,796,245,"[equipment for equipment under playground if ""s"" in equipment]",False,False,247,doubly_anomalous
+4,801,115,for chapter in book: pages += book[chapter],True,True,117,well_formed
+4,806,130,"[""adult"" for juggle in ages if ages[juggle] >= 18]",True,True,132,semantically_implausible
+4,811,240,"for ""cuisine"" in yards: feet = yards[cuisine] / 3",False,False,242,doubly_anomalous

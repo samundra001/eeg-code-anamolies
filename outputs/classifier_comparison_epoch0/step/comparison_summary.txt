@@ -1,0 +1,8 @@
+Balanced accuracy (%) by classifier and task
+task                 3class    sem    syn
+classifier                               
+Logistic regression   43.50  60.67  59.66
+Linear SVM            43.45  60.32  59.80
+RBF SVM               42.72  58.28  58.67
+Random forest         40.41  57.66  56.15
+Gradient boosting     41.61  57.12  57.00

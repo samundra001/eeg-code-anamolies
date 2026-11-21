@@ -1,0 +1,27 @@
+============================================================================
+LABEL CHECK BY PARSING STIMULUS LINES
+============================================================================
+
+Count per C-code in each list vs EEG profile {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}
+  List 1: {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}   MATCHES
+  List 2: {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}   MATCHES
+  List 3: {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}   MATCHES
+  List 4: {112: 20, 117: 20, 132: 40, 222: 20, 227: 20, 242: 20, 247: 20}   MATCHES
+
+Parse rate by code (critical line alone | whole block):
+ c_code   n                condition  critical_parse_rate  whole_parse_rate  expected_rate
+    112  80              well_formed                0.988             0.950          1.000
+    117  80              well_formed                1.000             1.000          1.000
+    132 160 semantically_implausible                0.994             0.975          1.000
+    222  80    syntactically_invalid                0.000             0.000          0.000
+    227  80    syntactically_invalid                0.000             0.000          0.000
+    242  80         doubly_anomalous                0.000             0.000          0.000
+    247  80         doubly_anomalous                0.000             0.000          0.000
+
+Lines whose parse result contradicts their label: 2
+  List 2 line 156 C=112 (well_formed), parses=False: ["graduate" for student in class if class[student] == "senior"]
+  List 4 line 601 C=132 (semantically_implausible), parses=False: ["graduate" for trumpet in class if class[trumpet] == "senior"]
+
+VERDICT
+  PARTIAL: 2 lines contradict their labels (wf+sem parse rate 0.994, syn+dbl parse rate 0.000). Inspect the lines listed above before drawing a conclusion.
+============================================================================
